@@ -1,0 +1,282 @@
+{
+  "source_id": "spm_2021",
+  "input_questions": 40,
+  "merged": [
+    {
+      "question_id": "physics_p1_spm_2021_q01",
+      "question_number": 1,
+      "confidence": 0.99,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q02",
+      "question_number": 2,
+      "confidence": 0.99,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q03",
+      "question_number": 3,
+      "confidence": 0.99,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q04",
+      "question_number": 4,
+      "confidence": 0.97,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q05",
+      "question_number": 5,
+      "confidence": 0.99,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q06",
+      "question_number": 6,
+      "confidence": 0.99,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q07",
+      "question_number": 7,
+      "confidence": 0.95,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q08",
+      "question_number": 8,
+      "confidence": 0.98,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q09",
+      "question_number": 9,
+      "confidence": 0.99,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q10",
+      "question_number": 10,
+      "confidence": 0.94,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q11",
+      "question_number": 11,
+      "confidence": 0.96,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q12",
+      "question_number": 12,
+      "confidence": 0.99,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q14",
+      "question_number": 14,
+      "confidence": 0.99,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q15",
+      "question_number": 15,
+      "confidence": 0.99,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q16",
+      "question_number": 16,
+      "confidence": 0.99,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q18",
+      "question_number": 18,
+      "confidence": 0.95,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q20",
+      "question_number": 20,
+      "confidence": 0.99,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q22",
+      "question_number": 22,
+      "confidence": 0.99,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q23",
+      "question_number": 23,
+      "confidence": 0.96,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q24",
+      "question_number": 24,
+      "confidence": 0.99,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q25",
+      "question_number": 25,
+      "confidence": 0.99,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q26",
+      "question_number": 26,
+      "confidence": 0.99,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q27",
+      "question_number": 27,
+      "confidence": 0.96,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q29",
+      "question_number": 29,
+      "confidence": 0.99,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q31",
+      "question_number": 31,
+      "confidence": 0.93,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q33",
+      "question_number": 33,
+      "confidence": 0.9,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q34",
+      "question_number": 34,
+      "confidence": 0.97,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q35",
+      "question_number": 35,
+      "confidence": 0.94,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q36",
+      "question_number": 36,
+      "confidence": 0.99,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q37",
+      "question_number": 37,
+      "confidence": 0.99,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q38",
+      "question_number": 38,
+      "confidence": 0.99,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q39",
+      "question_number": 39,
+      "confidence": 0.91,
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "question_id": "physics_p1_spm_2021_q40",
+      "question_number": 40,
+      "confidence": 0.99,
+      "needs_review": false,
+      "review_note": null
+    }
+  ],
+  "skipped": [
+    {
+      "question_number": 13,
+      "reason": "No matching question in bank for source_id + question_number"
+    },
+    {
+      "question_number": 17,
+      "reason": "No matching question in bank for source_id + question_number"
+    },
+    {
+      "question_number": 19,
+      "reason": "No matching question in bank for source_id + question_number"
+    },
+    {
+      "question_number": 21,
+      "reason": "No matching question in bank for source_id + question_number"
+    },
+    {
+      "question_number": 28,
+      "reason": "No matching question in bank for source_id + question_number"
+    },
+    {
+      "question_number": 30,
+      "reason": "No matching question in bank for source_id + question_number"
+    },
+    {
+      "question_number": 32,
+      "reason": "No matching question in bank for source_id + question_number"
+    }
+  ],
+  "needs_review": [
+    {
+      "question_id": "physics_p1_spm_2021_q22",
+      "question_number": 22,
+      "confidence": 0.99,
+      "needs_review": true,
+      "review_note": "The visible annotation marks D, but this is incompatible with the stated forces. Resolving forces along the slope gives 850 - 150 - 1000 sin 30° = 200 N, so A is used instead. "
+    }
+  ],
+  "summary": {
+    "merged_count": 33,
+    "skipped_count": 7,
+    "needs_review_count": 1
+  },
+  "dry_run": true
+}

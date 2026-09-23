@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0",
+  "subject": "physics",
+  "paper": 1,
+  "source": {
+    "source_id": "kedah_2025",
+    "source_name": "Kedah Trial 2025",
+    "year": 2025,
+    "source_type": "trial",
+    "state": "Kedah",
+    "answer_source_pdf": "data/raw/physics/TRIALS_SPM/2025/Kedah_answers.pdf"
+  },
+  "answers": {
+    "1": {
+      "correct_option": "B",
+      "verified": true
+    },
+    "2": {
+      "correct_option": "A",
+      "verified": true
+    },
+    "3": {
+      "correct_option": "C",
+      "verified": true
+    },
+    "5": {
+      "correct_option": "C",
+      "verified": true
+    },
+    "6": {
+      "correct_option": "C",
+      "verified": true
+    },
+    "7": {
+      "correct_option": "B",
+      "verified": true
+    },
+    "8": {
+      "correct_option": "D",
+      "verified": true
+    },
+    "9": {
+      "correct_option": "C",
+      "verified": true
+    },
+    "10": {
+      "correct_option": "C",
+      "verified": true
+    },
+    "11": {
+      "correct_option": "D",
+      "verified": true
+    },
+    "12": {
+      "correct_option": "C",
+      "verified": true
+    },
+    "14": {
+      "correct_option": "A",
+      "verified": true
+    },
+    "15": {
+      "correct_option": "D",
+      "verified": true
+    },
+    "16": {
+      "correct_option": "D",
+      "verified": true
+    },
+    "17": {
+      "correct_option": "B",
+      "verified": true
+    },
+    "18": {
+      "correct_option": "C",
+      "verified": true
+    },
+    "19": {
+      "correct_option": "A",
+      "verified": true
+    },
+    "20": {
+      "correct_option": "A",
+      "verified": true
+    },
+    "21": {
+      "correct_option": "C",
+      "verified": true
+    },
+    "22": {
+      "correct_option": "D",
+      "verified": true
+    },
+    "23": {
+      "correct_option": "D",
+      "verified": true
+    },
+    "24": {
+      "correct_option": "B",
+      "verified": true
+    },
+    "25": {
+      "correct_option": "C",
+      "verified": true
+    },
+    "26": {
+      "correct_option": "D",
+      "verified": true
+    },
+    "27": {
+      "correct_option": "B",
+      "verified": true
+    },
+    "28": {
+      "correct_option": "C",
+      "verified": true
+    },
+    "29": {
+      "correct_option": "D",
+      "verified": true
+    },
+    "30": {
+      "correct_option": "B",
+      "verified": true
+    },
+    "31": {
+      "correct_option": "B",
+      "verified": true
+    },
+    "32": {
+      "correct_option": "A",
+      "verified": true
+    },
+    "33": {
+      "correct_option": "C",
+      "verified": true
+    },
+    "34": {
+      "correct_option": "A",
+      "verified": true
+    },
+    "35": {
+      "correct_option": "D",
+      "verified": true
+    },
+    "36": {
+      "correct_option": "A",
+      "verified": true
+    },
+    "37": {
+      "correct_option": "A",
+      "verified": true
+    },
+    "38": {
+      "correct_option": "B",
+      "verified": true
+    },
+    "39": {
+      "correct_option": "D",
+      "verified": true
+    },
+    "40": {
+      "correct_option": "A",
+      "verified": true
+    }
+  }
+}

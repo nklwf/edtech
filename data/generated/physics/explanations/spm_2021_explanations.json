@@ -1,0 +1,728 @@
+{
+"source_id": "spm_2021",
+"subject": "physics",
+"paper": 1,
+"language": "english",
+"questions": [
+{
+"question_number": 1,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Electric current is one of the seven SI base quantities.",
+"option_explanations": {
+"A": "Power is a derived quantity, measured in watts.",
+"B": "Energy is a derived quantity, measured in joules.",
+"C": "Electric current is a base quantity, measured in amperes.",
+"D": "Potential difference is a derived quantity, measured in volts."
+},
+"exam_tip": "Recall the seven SI base quantities rather than their derived combinations."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 2,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "When a moving car stops suddenly, the occupants tend to continue moving forward because of inertia. A seat belt restrains this motion.",
+"option_explanations": {
+"A": "Force is involved in stopping the passenger, but the forward tendency being reduced is caused by inertia.",
+"B": "Inertia causes the passenger's body to resist the change in motion.",
+"C": "The passenger's mass does not decrease when a seat belt is worn.",
+"D": "The passenger's weight is not the cause of the forward motion."
+},
+"exam_tip": "Think about which property makes an object resist a change in its state of motion."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 3,
+"correct_option": "A",
+"explanation": {
+"working": "For free fall, t = sqrt(2h/g). The Moon has a smaller gravitational field strength, so the same falling distance takes a longer time.",
+"correct_answer_explanation": "The box takes longer to reach the surface on the Moon because the Moon's gravitational field strength is smaller than Earth's.",
+"option_explanations": {
+"A": "The falling time increases because gravitational acceleration is smaller.",
+"B": "Gravitational field strength is smaller on the Moon, not larger.",
+"C": "Weight W = mg decreases because g is smaller.",
+"D": "Mass is an intrinsic property of the box and remains unchanged."
+},
+"exam_tip": "Compare what happens to mass, weight and free-fall acceleration when moving from Earth to the Moon."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 4,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The gradient of a displacement-time graph gives velocity. Mei Mei first moves in the positive direction, stops, then moves in the negative direction towards the grocery store and stops again.",
+"option_explanations": {
+"A": "This graph does not correctly represent the change to negative velocity on the return journey.",
+"B": "It correctly shows positive velocity, a stationary interval, negative velocity and a final stop.",
+"C": "The timing or sign of the velocity intervals does not match the displacement-time graph.",
+"D": "The positive and negative velocity intervals do not match the journey shown."
+},
+"exam_tip": "Find the gradient of each straight section of the displacement-time graph."
+},
+"confidence": 0.97,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 5,
+"correct_option": "A",
+"explanation": {
+"working": "v² = u² + 2gh = 0 + 2(9.81)(5) = 98.1, so v = sqrt(98.1) = 9.90 m s^-1.",
+"correct_answer_explanation": "The durian begins from rest and accelerates under gravity through a vertical distance of 5 m, giving a final speed of about 9.90 m s^-1.",
+"option_explanations": {
+"A": "9.90 m s^-1 agrees with the free-fall calculation.",
+"B": "10.15 m s^-1 is higher than the value obtained from the given height.",
+"C": "11.10 m s^-1 is too high for a 5 m free fall.",
+"D": "13.94 m s^-1 would require a substantially greater falling distance."
+},
+"exam_tip": "For an object dropped from rest, try v² = 2gh."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 6,
+"correct_option": "C",
+"explanation": {
+"working": "Escape velocity is v = sqrt(2GM/r), where r is the distance from the centre of the Earth.",
+"correct_answer_explanation": "Escape velocity depends on the Earth's mass and the object's distance from the Earth's centre, but not on the mass of the rocket.",
+"option_explanations": {
+"A": "The rocket's mass cancels from the escape-velocity equation.",
+"B": "The Earth's mass matters, but the rocket's mass does not.",
+"C": "The radial distance from the centre of the Earth appears directly in the escape-velocity equation.",
+"D": "The required distance is measured from the Earth's centre, not merely from its surface."
+},
+"exam_tip": "Recall the variables in the escape-velocity equation."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 7,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Inside the Earth, gravitational acceleration increases from zero at the centre towards the surface. Outside the Earth, it decreases approximately according to g = GM/r².",
+"option_explanations": {
+"A": "The variation shown does not correctly describe both the region inside and outside the Earth.",
+"B": "It shows g increasing towards the surface and then decreasing with increasing distance outside the Earth.",
+"C": "The graph does not show the correct change of gravitational acceleration with distance.",
+"D": "The trend outside or inside the Earth is inconsistent with gravitational theory."
+},
+"exam_tip": "Treat the regions inside and outside the Earth separately."
+},
+"confidence": 0.95,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 8,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "A non-geostationary satellite is not restricted to a 24-hour orbital period, so its period may be shorter or longer than 24 hours.",
+"option_explanations": {
+"A": "A non-geostationary satellite does not necessarily rotate in the same direction as the Earth.",
+"B": "Its orbital period can be either less than or greater than 24 hours.",
+"C": "Worldwide communication is commonly associated with geostationary communication satellites.",
+"D": "Remaining above the same geographical location is the defining feature of a geostationary satellite."
+},
+"exam_tip": "Compare each statement with the defining conditions for a geostationary satellite."
+},
+"confidence": 0.98,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 9,
+"correct_option": "C",
+"explanation": {
+"working": "F = GMm/r² = (6.67 × 10^-11)(5.97 × 10^24)(54)/(6.37 × 10^6)² ≈ 5.30 × 10^2 N.",
+"correct_answer_explanation": "Using Newton's law of universal gravitation gives a gravitational force of approximately 530 N.",
+"option_explanations": {
+"A": "This value is far too small because the powers of ten have been handled incorrectly.",
+"B": "This is also far too small for the gravitational force on a 54 kg person near Earth.",
+"C": "5.30 × 10² N agrees with the gravitational-force calculation.",
+"D": "This value is far larger than the athlete's normal weight."
+},
+"exam_tip": "Substitute into F = GMm/r² and check the powers of ten carefully."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 10,
+"correct_option": "C",
+"explanation": {
+"working": "From FD = mv², v² = FD(1/m). For the same slingshot condition, FD is kept constant while the stone mass is varied.",
+"correct_answer_explanation": "The experiment changes the mass of the stone while maintaining the energy supplied by the stretched slingshot, so the product FD is kept constant.",
+"option_explanations": {
+"A": "For a graph of v² against 1/m, the gradient would involve FD, not F alone.",
+"B": "With constant FD, increasing mass causes v² and hence velocity to decrease.",
+"C": "The product FD is maintained for the different stone masses in the experiment.",
+"D": "F and D are not simply directly proportional as stated."
+},
+"exam_tip": "Rearrange the given equation before comparing the variables."
+},
+"confidence": 0.94,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 11,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Cooling the trapped air reduces the molecules' kinetic energy and causes the air to contract, reducing the average separation between molecules and the internal pressure.",
+"option_explanations": {
+"A": "The air contracts as it cools, so the average molecular separation decreases.",
+"B": "Cooling decreases, rather than increases, the average kinetic energy.",
+"C": "Lower molecular speeds lead to a lower collision rate, not a higher one.",
+"D": "The number of air molecules in the closed bottle does not decrease simply because it is cooled."
+},
+"exam_tip": "Think about how temperature affects molecular speed and gas pressure."
+},
+"confidence": 0.96,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 12,
+"correct_option": "A",
+"explanation": {
+"working": "Q = mL. Since each substance has mass 1 kg, Q is directly proportional to its specific latent heat. Thus QR > QS > QT because 339 > 334 > 257.",
+"correct_answer_explanation": "For equal masses, the substance with the greatest specific latent heat of fusion releases the greatest heat during solidification.",
+"option_explanations": {
+"A": "QR > QS > QT follows directly from the latent heat values.",
+"B": "This ordering does not follow the given latent heat values.",
+"C": "This comparison places at least two substances in the wrong order.",
+"D": "This comparison is inconsistent with Q = mL for equal masses."
+},
+"exam_tip": "When the masses are equal, compare the specific latent heats directly."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 13,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Resonance occurs when a pendulum's natural frequency equals the driving frequency. Pendulum K therefore receives energy most efficiently and oscillates with maximum amplitude.",
+"option_explanations": {
+"A": "A shorter pendulum may have a higher natural frequency, but that does not explain resonance here.",
+"B": "Pendulum K has the same natural frequency as the driving pendulum and therefore resonates.",
+"C": "Resonance is identified by maximum amplitude, not simply by oscillating faster.",
+"D": "Pendulum M would only have maximum amplitude if its natural frequency matched the driving frequency."
+},
+"exam_tip": "Look for the pendulum whose natural frequency matches the source."
+},
+"confidence": 0.98,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 14,
+"correct_option": "C",
+"explanation": {
+"working": "Wave speed decreases in shallower water. Since v = fλ and frequency remains constant, the wavelength also decreases.",
+"correct_answer_explanation": "The glass plate makes region B shallower. Water waves travel more slowly in shallower water, causing their wavelength to decrease.",
+"option_explanations": {
+"A": "The total volume of water is not the variable controlling the wavelength change here.",
+"B": "The wave frequency is fixed by the source and does not change at the boundary.",
+"C": "Reduced water depth lowers wave speed and therefore lowers wavelength.",
+"D": "The density of the water is essentially unchanged."
+},
+"exam_tip": "At a boundary, the source frequency stays constant; consider what changes the wave speed."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 15,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Bluetooth operates at frequencies around 2.4 GHz, which lie in the microwave region of the electromagnetic spectrum.",
+"option_explanations": {
+"A": "Ultrasonic waves are mechanical sound waves, not electromagnetic waves.",
+"B": "The 2.4 GHz frequency range is classified as microwave radiation.",
+"C": "Infrared radiation has substantially higher frequencies.",
+"D": "Ultraviolet radiation has much higher frequencies than Bluetooth signals."
+},
+"exam_tip": "Place 2.4 GHz within the electromagnetic spectrum."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 16,
+"correct_option": "A",
+"explanation": {
+"working": "The focal length is 5 cm, so 2f = 10 cm. The object is therefore at 2f.",
+"correct_answer_explanation": "For a concave mirror, an object at 2f forms a real, inverted image of the same size at 2f.",
+"option_explanations": {
+"A": "Real, same size and inverted are the correct properties for an object at 2f.",
+"B": "The image is not diminished when the object is exactly at 2f.",
+"C": "The image is real and inverted, not virtual and upright.",
+"D": "The image is neither virtual nor diminished in this situation."
+},
+"exam_tip": "Compare the object distance with f and 2f."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 17,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "For a convex lens with the object outside the focal point, moving the object closer to the lens increases the magnification, so the image becomes taller.",
+"option_explanations": {
+"A": "If object distance stayed the same, the image height would not change in the way shown.",
+"B": "Increasing object distance generally reduces magnification rather than keeping image height unchanged.",
+"C": "Decreasing object distance does not produce a smaller image in the situation shown.",
+"D": "A smaller object distance produces a larger image, matching the diagrams."
+},
+"exam_tip": "For a convex lens, consider how image magnification changes as an object approaches the focal point from beyond it."
+},
+"confidence": 0.95,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 18,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The larger camera image corresponds to an object between f and 2f, while the smaller image corresponds to an object farther than 2f.",
+"option_explanations": {
+"A": "The stated first object position would not give the relative image sizes shown.",
+"B": "An object at 2f gives an image of equal size, which does not fit the comparison.",
+"C": "This assigns the near and far object positions in the opposite way to the images shown.",
+"D": "An object between f and 2f gives a magnified real image, while an object beyond 2f gives a diminished real image."
+},
+"exam_tip": "Use the standard convex-lens image cases for f < u < 2f and u > 2f."
+},
+"confidence": 0.95,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 19,
+"correct_option": "B",
+"explanation": {
+"working": "m = v/u and 1/f = 1/u + 1/v. Since u = v/m, 1/f = m/v + 1/v = (m + 1)/v. Therefore v = fm + f. At m = 0, v = f, so X = f.",
+"correct_answer_explanation": "The vertical intercept of the graph of image distance against magnification is the focal length.",
+"option_explanations": {
+"A": "The object distance is not the vertical intercept of this relationship.",
+"B": "The equation v = fm + f shows that the intercept is the focal length.",
+"C": "Lens power is 1/f and is not represented directly by this intercept.",
+"D": "The distance between object and image is not the intercept shown."
+},
+"exam_tip": "Combine m = v/u with the thin-lens equation and rearrange into a straight-line form."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 20,
+"correct_option": "B",
+"explanation": {
+"working": "Horizontal force = F cos 60° = 500(0.5) = 250 N.",
+"correct_answer_explanation": "Only the horizontal component of the 500 N force moves the trolley horizontally.",
+"option_explanations": {
+"A": "50 N does not result from resolving the given force.",
+"B": "250 N is the horizontal component of the force.",
+"C": "433 N is 500 sin 60°, corresponding to the perpendicular component.",
+"D": "866 N is greater than the original force and cannot be one of its components."
+},
+"exam_tip": "Resolve the force parallel to the floor using the angle measured from the floor."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 21,
+"correct_option": "D",
+"explanation": {
+"working": "From F = ma, for the same force, a = F/m. Reducing mass increases acceleration.",
+"correct_answer_explanation": "The wagon with less mass accelerates more under the same pulling force, which explains why it travels farther in the same time.",
+"option_explanations": {
+"A": "Increasing mass decreases acceleration when force is constant.",
+"B": "A change in velocity does not by itself determine an increase in acceleration.",
+"C": "Increasing velocity does not necessarily cause acceleration to decrease.",
+"D": "Reducing the mass increases acceleration for a fixed force."
+},
+"exam_tip": "Apply Newton's second law while keeping the pulling force constant."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 22,
+"correct_option": "A",
+"explanation": {
+"working": "Component of weight down the slope = 1000 sin 30° = 500 N. Total opposing force = 500 + 150 = 650 N. Resultant up the slope = 850 - 650 = 200 N.",
+"correct_answer_explanation": "The pulling force must overcome both friction and the component of the object's weight down the slope, leaving a resultant force of 200 N.",
+"option_explanations": {
+"A": "200 N is obtained after subtracting both the downslope weight component and friction from the applied force.",
+"B": "500 N is only the component of the object's weight acting down the slope.",
+"C": "600 N does not result from the correct force balance.",
+"D": "1200 N cannot be the resultant because the opposing forces must be subtracted from the 850 N pull."
+},
+"exam_tip": "Resolve the weight parallel to the slope, then include friction before finding the resultant."
+},
+"confidence": 0.99,
+"needs_review": true,
+"review_note": "The visible annotation marks D, but this is incompatible with the stated forces. Resolving forces along the slope gives 850 - 150 - 1000 sin 30° = 200 N, so A is used instead. "
+},
+{
+"question_number": 23,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The atmospheric pressure is represented by the vertical mercury-column height, which is 90 cm in the diagram.",
+"option_explanations": {
+"A": "10 cm is not the full mercury-column height representing atmospheric pressure.",
+"B": "85 cmHg does not match the indicated mercury-column height.",
+"C": "The barometer reading is 90 cmHg.",
+"D": "100 cmHg is larger than the mercury-column height shown."
+},
+"exam_tip": "For a mercury barometer, identify the vertical height difference of the mercury column."
+},
+"confidence": 0.96,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 24,
+"correct_option": "D",
+"explanation": {
+"working": "Liquid pressure p = ρgh.",
+"correct_answer_explanation": "For the same liquid and gravitational field, pressure depends on depth below the liquid surface, not on the shape of the container.",
+"option_explanations": {
+"A": "The total volume of water does not determine pressure at a particular depth.",
+"B": "The mass of the fish does not determine the surrounding water pressure.",
+"C": "Container diameter does not appear in p = ρgh.",
+"D": "Greater depth produces greater liquid pressure."
+},
+"exam_tip": "Recall which quantities appear in p = ρgh."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 25,
+"correct_option": "D",
+"explanation": {
+"working": "F = PA = (150 N cm^-2)(200 cm²) = 30,000 N.",
+"correct_answer_explanation": "The pressure is transmitted through the hydraulic fluid, so the force on the large piston is pressure multiplied by its area.",
+"option_explanations": {
+"A": "133 N is much too small and does not use F = PA correctly.",
+"B": "350 N does not correspond to the stated pressure and area.",
+"C": "7500 N is lower than the result of multiplying 150 by 200.",
+"D": "30,000 N is the maximum force produced at the large piston."
+},
+"exam_tip": "Use pressure = force divided by area, keeping the given cm² units consistent."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 26,
+"correct_option": "A",
+"explanation": {
+"working": "Resultant force = 2500 - 2400 = 100 N downward. a = F/m = 100/250 = 0.4 m s^-2.",
+"correct_answer_explanation": "The weight is 100 N greater than the buoyant force, so the balloon accelerates downward with magnitude 0.4 m s^-2.",
+"option_explanations": {
+"A": "0.4 m s^-2 is obtained from the 100 N resultant force acting on 250 kg.",
+"B": "2.5 m s^-2 is too large for the small difference between weight and buoyant force.",
+"C": "8.6 m s^-2 ignores the near balance between the upward and downward forces.",
+"D": "9.6 m s^-2 is close to gravitational acceleration and does not account for buoyancy."
+},
+"exam_tip": "Find the resultant vertical force before using F = ma."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 27,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Increasing the potential difference between the plates strengthens the electric field, increasing the electric force on the charged ball and allowing it to oscillate more rapidly.",
+"option_explanations": {
+"A": "A longer thread does not strengthen the electric force and generally increases the travel time.",
+"B": "A larger mass is harder to accelerate and would not increase the oscillation frequency.",
+"C": "Increasing plate separation weakens the electric field for the same potential difference.",
+"D": "A larger potential difference produces a stronger electric field and greater force."
+},
+"exam_tip": "Use the relationship between electric field strength, potential difference and plate separation."
+},
+"confidence": 0.96,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 28,
+"correct_option": "B",
+"explanation": {
+"working": "For a wire, R = ρL/A. A thicker wire has a larger cross-sectional area A, so its resistance is smaller.",
+"correct_answer_explanation": "The thicker connecting wire has lower resistance, allowing a larger current and making the bulb brighter.",
+"option_explanations": {
+"A": "A thicker wire reduces resistance and therefore tends to increase, not decrease, current.",
+"B": "Increasing wire thickness increases area and reduces resistance.",
+"C": "A thinner wire has greater resistance and would make the bulb dimmer.",
+"D": "This does not correctly describe the main relationship demonstrated by the circuits."
+},
+"exam_tip": "Recall how the cross-sectional area of a wire affects its resistance."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 29,
+"correct_option": "C",
+"explanation": {
+"working": "P = VI = 240 × 9.6 = 2304 W.",
+"correct_answer_explanation": "Electrical power is the product of the voltage across the kettle and the current through it.",
+"option_explanations": {
+"A": "25 is the stated resistance value, not the power.",
+"B": "240 is the voltage value, not the calculated power.",
+"C": "2304 W is obtained from P = VI.",
+"D": "6000 W is not consistent with the given voltage and current."
+},
+"exam_tip": "Use the power equation containing the two quantities directly provided."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 30,
+"correct_option": "B",
+"explanation": {
+"working": "For a cell, V = E - Ir. From the graph, E = 3.0 V. At I = 3.0 A, V = 0.5 V. Therefore r = (3.0 - 0.5)/3.0 = 0.83 Ω.",
+"correct_answer_explanation": "The magnitude of the gradient of a terminal-potential-difference versus current graph is the internal resistance.",
+"option_explanations": {
+"A": "0.17 Ω is too small compared with the measured drop in terminal voltage.",
+"B": "0.83 Ω is obtained from the magnitude of the graph's gradient.",
+"C": "1.00 Ω would require a 3 V drop for a 3 A increase.",
+"D": "1.20 Ω does not match the plotted values."
+},
+"exam_tip": "Use V = E - Ir and identify the gradient of the straight line."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 31,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The rotating coil generator produces an alternating current in the external circuit. At the orientation shown, the rate at which magnetic flux is cut is maximum, so the induced current is maximum.",
+"option_explanations": {
+"A": "The external current is not direct current in the arrangement shown.",
+"B": "The current type and magnitude do not match the generator's operation at this position.",
+"C": "The current is alternating and its induced magnitude is maximum at the shown orientation.",
+"D": "Although the current is alternating, the induced current is not minimum at the position shown."
+},
+"exam_tip": "Determine both the current type produced by the generator and the coil orientation for maximum flux cutting."
+},
+"confidence": 0.93,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 32,
+"correct_option": "B",
+"explanation": {
+"working": "The force on a current-carrying conductor is proportional to BIL.",
+"correct_answer_explanation": "Curved pole pieces can produce a stronger and more suitable magnetic field around the conductor, increasing the catapult force.",
+"option_explanations": {
+"A": "Increasing the distance between magnets weakens the magnetic field at the conductor.",
+"B": "Curved magnets can strengthen and concentrate the useful magnetic field.",
+"C": "A smaller conductor diameter does not directly increase B, I or the active conductor length.",
+"D": "Simply increasing the total conductor length does not necessarily increase the length that lies within the magnetic field."
+},
+"exam_tip": "Think about the factors in F = BIL."
+},
+"confidence": 0.93,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 33,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Soft iron is more suitable as a transformer core because it magnetises and demagnetises easily with low hysteresis loss. A steel core is less efficient, helping explain the lower output of transformer X.",
+"option_explanations": {
+"A": "Nichrome has a higher resistance than copper and is not preferred for efficient transformer windings.",
+"B": "A solid iron core suffers greater eddy-current losses than a laminated core, but this pairing does not match the observed outputs as well.",
+"C": "A steel core is less suitable than the soft-iron core used in the higher-output transformer.",
+"D": "Changing wire diameter mainly affects resistance and heating and does not provide the stated core-property comparison."
+},
+"exam_tip": "For transformers, choose materials that minimise energy losses in the core and windings."
+},
+"confidence": 0.9,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 34,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "In circuit A the diode is forward biased and allows current through the bulb. In circuit B the diode is reverse biased and blocks the current.",
+"option_explanations": {
+"A": "The two diodes do not have the same bias condition.",
+"B": "The diode in circuit A is not reverse biased.",
+"C": "Bulb A lights because its diode is forward biased, while bulb B remains off because its diode is reverse biased.",
+"D": "This reverses the actual bias conditions of the two circuits."
+},
+"exam_tip": "Compare the diode's anode and cathode with the positive and negative terminals of each cell."
+},
+"confidence": 0.97,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 35,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "With the source polarity shown, only the forward-biased pair of diodes conducts, giving the current path M → N → T → S through the bridge rectifier.",
+"option_explanations": {
+"A": "This route includes a diode in the reverse-biased direction.",
+"B": "This is not the conducting path for the source polarity shown.",
+"C": "M → N → T → S follows the forward-biased conducting path.",
+"D": "This direction corresponds to a different polarity condition and is not the path shown."
+},
+"exam_tip": "Trace conventional current from the positive terminal and only pass through forward-biased diodes."
+},
+"confidence": 0.94,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 36,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Electrons emitted by the negative cathode are attracted towards a positive accelerating anode. Therefore P must be negative and Q positive.",
+"option_explanations": {
+"A": "A positive cathode would not repel electrons towards the accelerating anode.",
+"B": "A negative cathode and positive accelerating anode give the required electron acceleration.",
+"C": "Both electrodes being positive would not provide the required electron-emission arrangement.",
+"D": "A negative accelerating anode would repel the electrons rather than accelerate them forward."
+},
+"exam_tip": "Electrons are negatively charged, so consider which electrode should repel them and which should attract them."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 37,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "A robotic arm allows a strongly radioactive source to be handled from a safe distance, greatly reducing the operator's radiation exposure.",
+"option_explanations": {
+"A": "Remote handling maximises distance from the radioactive source and reduces exposure.",
+"B": "Forceps increase distance only slightly and provide less protection than remote robotic handling.",
+"C": "A radioactive warning badge identifies a hazard but does not protect the worker from radiation.",
+"D": "A metal container may provide some shielding, but it does not address safe transfer as effectively as remote handling."
+},
+"exam_tip": "Apply the radiation-safety principle of maximising distance from a strong source."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 38,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Boron control rods absorb excess neutrons and therefore control the rate of the nuclear chain reaction.",
+"option_explanations": {
+"A": "The graphite moderator is not primarily used to lower the reactor temperature.",
+"B": "The moderator, rather than the boron control rod, is used to slow neutrons.",
+"C": "Graphite is not the main shielding material used to prevent radioactive leakage.",
+"D": "Boron control rods absorb excess neutrons and regulate the chain reaction."
+},
+"exam_tip": "Distinguish the functions of the moderator, control rods, coolant and shielding."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 39,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Nuclear fuel can generate large amounts of electrical energy with less direct air pollution and combustion-related environmental impact than fossil fuels.",
+"option_explanations": {
+"A": "Reduced greenhouse-gas emissions can contribute to lower global-warming impact, but the annotated answer uses the broader environmental-impact statement.",
+"B": "Nuclear fuels such as uranium are finite and are not renewable resources.",
+"C": "Compared with burning fossil fuels, nuclear generation avoids many combustion-related pollutants and is treated here as having less environmental impact.",
+"D": "A high source cost is a disadvantage rather than an advantage."
+},
+"exam_tip": "Eliminate statements that are disadvantages or that incorrectly describe nuclear fuel as renewable."
+},
+"confidence": 0.91,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 40,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Nuclear fusion involves combining light nuclei. Hydrogen isotopes are commonly used as the light nuclei in fusion reactions.",
+"option_explanations": {
+"A": "Krypton is a relatively heavy nucleus and is associated more with fission products than fusion fuel.",
+"B": "Barium is a heavy nucleus and can be produced during nuclear fission.",
+"C": "Hydrogen nuclei can combine in nuclear fusion to form heavier nuclei and release energy.",
+"D": "Uranium is commonly used as a fuel for nuclear fission, not fusion."
+},
+"exam_tip": "Fusion joins light nuclei, whereas fission splits heavy nuclei."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+}
+]
+}

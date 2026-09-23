@@ -1,0 +1,728 @@
+{
+"source_id": "spm_2024",
+"subject": "physics",
+"paper": 1,
+"language": "english",
+"questions": [
+{
+"question_number": 1,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Mass and time are SI base quantities, while speed is a derived quantity because it is calculated from distance divided by time.",
+"option_explanations": {
+"A": "Speed is not a base quantity, and time is not a derived quantity.",
+"B": "Mass is a base quantity, but time is also a base quantity rather than a derived quantity.",
+"C": "Mass and time are base quantities, while speed is derived.",
+"D": "Speed is not a base quantity, while mass and time are not derived quantities."
+},
+"exam_tip": "Recall the seven SI base quantities and identify which quantities are calculated from them."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 2,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "During a collision, the airbag increases the time over which the driver's momentum changes, reducing the impulsive force on the driver.",
+"option_explanations": {
+"A": "Passengers being thrown backward when a bus starts suddenly is mainly an effect of inertia.",
+"B": "An airbag reduces the impulsive force during a collision by increasing the stopping time.",
+"C": "Water droplets leaving a suddenly stopped umbrella are explained mainly by inertia.",
+"D": "A falling coconut undergoes gravitational force rather than an impulsive force."
+},
+"exam_tip": "An impulsive force acts for a very short time and causes a rapid change in momentum."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 3,
+"correct_option": "C",
+"explanation": {
+"working": "T² = (4π²/g)L. Therefore T² is directly proportional to L.",
+"correct_answer_explanation": "The equation has the form y = mx, so a graph of T² against L is a straight line through the origin.",
+"option_explanations": {
+"A": "The line does not pass through the origin.",
+"B": "A non-zero intercept is inconsistent with T² being directly proportional to L.",
+"C": "A straight line through the origin correctly represents T² ∝ L.",
+"D": "A horizontal line would mean T² is independent of L."
+},
+"exam_tip": "Rewrite the equation in the form y = mx and identify the graph that passes through the origin."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 4,
+"correct_option": "D",
+"explanation": {
+"working": "The ticker timer frequency is 50 Hz, so the time between dots is 1/50 = 0.02 s. The final dot spacing is 3.0 cm, so v = 3.0/0.02 = 150 cm s⁻¹.",
+"correct_answer_explanation": "The final spacing between successive dots is 3.0 cm. At 50 Hz, this corresponds to a final speed of 150 cm s⁻¹.",
+"option_explanations": {
+"A": "50 cm s⁻¹ corresponds to the initial 1.0 cm spacing.",
+"B": "100 cm s⁻¹ would require a final spacing of 2.0 cm.",
+"C": "125 cm s⁻¹ does not correspond to the final dot spacing.",
+"D": "150 cm s⁻¹ follows as the final 3.0 cm spacing and a 0.02 s time interval."
+},
+"exam_tip": "Use the spacing at the final end of the ticker tape and divide by the time between two dots."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 5,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "In an isolated collision system, total momentum before the collision equals total momentum after the collision.",
+"option_explanations": {
+"A": "Force is not generally conserved during a collision.",
+"B": "The sum of velocities is not conserved.",
+"C": "Acceleration is not conserved during a collision.",
+"D": "Total momentum is conserved if no external resultant force acts on the system."
+},
+"exam_tip": "For collision questions, identify the physical quantity that is conserved in an isolated system."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 6,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The barbell is difficult to lift because Earth's gravitational force acts downward on it, producing its weight.",
+"option_explanations": {
+"A": "The lifting force acts upward and helps the athlete lift the barbell.",
+"B": "Buoyant force in air is very small and does not make the barbell difficult to lift.",
+"C": "Gravitational force produces the downward weight that must be overcome.",
+"D": "Impulsive force is associated with rapid changes in momentum, not the difficulty of holding the barbell."
+},
+"exam_tip": "Ask which force acts downward on every massive object near the Earth's surface."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 7,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "A freely falling object is acted on only by gravity and experiences gravitational acceleration. Its velocity is not uniform, and different masses fall with the same acceleration in a vacuum.",
+"option_explanations": {
+"A": "Statement I is false because a freely falling object's velocity changes.",
+"B": "Statements I and III are both false.",
+"C": "Statements II and IV correctly describe free fall.",
+"D": "Statement III is false because all masses have the same gravitational acceleration in a vacuum."
+},
+"exam_tip": "Free fall means gravity is the only force acting on the object."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 8,
+"correct_option": "A",
+"explanation": {
+"working": "F = GMm/r². Satellite Y is closer to point X than satellite Z, so its value of r is smaller and its gravitational force is larger.",
+"correct_answer_explanation": "Gravitational force decreases as distance from the Earth's centre increases. Therefore satellite Y experiences a greater gravitational force than satellite Z.",
+"option_explanations": {
+"A": "Y is closer to X, so the gravitational force XY is greater than XZ.",
+"B": "This reverses the inverse-square relationship with distance.",
+"C": "The forces are not equal because the satellites are at different distances from X.",
+"D": null
+},
+"exam_tip": "Use the inverse-square relationship between gravitational force and distance."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 9,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "If the satellite's tangential speed becomes too low for its intended orbit, gravity pulls it inward into a lower orbit and it can continue spiralling towards Earth.",
+"option_explanations": {
+"A": "The satellite does not normally fall vertically straight to Earth.",
+"B": "Insufficient orbital speed causes the satellite to move inward to a lower orbit and eventually descend towards Earth.",
+"C": "Without sufficient speed, it cannot simply remain permanently in a stable lower orbit under the stated situation.",
+"D": "Gravity continues to act, so the satellite does not travel in a straight line."
+},
+"exam_tip": "An orbit requires the correct tangential speed so that gravity continuously bends the satellite's path."
+},
+"confidence": 0.96,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 10,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "At thermal equilibrium, the iron cup and the water have the same temperature and there is no net heat transfer between them.",
+"option_explanations": {
+"A": "The water cools while approaching equilibrium, but this does not describe the equilibrium condition itself.",
+"B": "The iron cup initially heats up rather than simply decreasing in temperature.",
+"C": "Thermal equilibrium means both objects have the same temperature.",
+"D": "At equilibrium there is no net heat transfer, but saying there is no heat conduction at all is less precise."
+},
+"exam_tip": "Thermal equilibrium is reached when two objects in thermal contact have equal temperatures."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 11,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Nichrome is suitable for heating elements because it has high electrical resistance and can withstand high temperatures. Its relatively low specific heat capacity also allows its temperature to change quickly.",
+"option_explanations": {
+"A": "Copper has low electrical resistance, so it is less suitable as a heating element.",
+"B": "Iron is not as suitable as nichrome for a heating element.",
+"C": "Nichrome has high resistivity and is commonly used for heating elements.",
+"D": "Aluminium has a high specific heat capacity and relatively low resistance."
+},
+"exam_tip": "A good heating element should have high electrical resistance and heat up quickly."
+},
+"confidence": 0.97,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 12,
+"correct_option": "C",
+"explanation": {
+"working": "Energy supplied, Q = Pt = 290 × (3 × 60) = 52,200 J. Mass = 200 g. L = Q/m = 52,200/200 = 261 J g⁻¹.",
+"correct_answer_explanation": "The specific latent heat is obtained by dividing the electrical energy supplied by the mass of fragrance liquid converted to mist.",
+"option_explanations": {
+"A": "124 J g⁻¹ is too low for the calculated energy and mass.",
+"B": "163 J g⁻¹ does not follow from Q = Pt and Q = mL.",
+"C": "261 J g⁻¹ is obtained from 52,200 J divided by 200 g.",
+"D": "322 J g⁻¹ is higher than the calculated value."
+},
+"exam_tip": "Find the electrical energy first using Q = Pt, then use Q = mL."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 13,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "For a fixed mass of gas at approximately constant pressure, increasing temperature increases its volume, as described by Charles' Law.",
+"option_explanations": {
+"A": "Higher temperature produces a larger gas volume at constant pressure.",
+"B": "The gas volume does not decrease as temperature increases under these conditions.",
+"C": "At constant temperature, increasing pressure would decrease volume rather than increase it.",
+"D": "Gas volume changes when pressure changes."
+},
+"exam_tip": "Compare the balloons using the relationship between gas volume and temperature."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 14,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The Tacoma Narrows Bridge oscillated with a very large amplitude because the driving effect of the wind matched or approached the bridge's natural frequency, producing resonance.",
+"option_explanations": {
+"A": "Damping reduces oscillation amplitude rather than producing maximum amplitude.",
+"B": "Resonance produces large-amplitude oscillations when the driving frequency matches the natural frequency.",
+"C": "Diffraction concerns waves spreading around obstacles or through gaps.",
+"D": "Interference is the superposition of waves and is not the phenomenon described here."
+},
+"exam_tip": "Maximum oscillation amplitude is a key clue for resonance."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 15,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "A smaller slit allows less wave energy to pass through the opening, so the transmitted wave carries less energy.",
+"option_explanations": {
+"A": "Reducing the slit size reduces the amount of wave energy passing through it.",
+"B": "Increasing slit size does not necessarily increase the wave amplitude itself.",
+"C": "Wave speed is determined mainly by the medium, not the slit width.",
+"D": "Wavelength does not increase simply because the slit is wider."
+},
+"exam_tip": "Separate the effects of slit size on diffraction from properties such as speed and wavelength."
+},
+"confidence": 0.94,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 16,
+"correct_option": "A",
+"explanation": {
+"working": "For two-source interference, fringe spacing X is proportional to λD/a. Therefore increasing source separation a decreases X.",
+"correct_answer_explanation": "When the separation between the two coherent sources increases, the distance between consecutive interference fringes decreases.",
+"option_explanations": {
+"A": "Increasing a causes X to decrease.",
+"B": "X does not increase when a increases.",
+"C": "If a decreases, X should increase rather than decrease.",
+"D": "X changes when a changes."
+},
+"exam_tip": "Recall that fringe separation is inversely proportional to the separation between the two coherent sources."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 17,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Television remote controls commonly transmit signals using infrared radiation.",
+"option_explanations": {
+"A": "Sterilisation commonly uses ultraviolet radiation.",
+"B": "Television remote controls use infrared radiation.",
+"C": "Fake banknote detection commonly uses ultraviolet radiation.",
+"D": "Vitamin D production in the skin is associated with ultraviolet radiation."
+},
+"exam_tip": "Think of everyday short-range remote-control communication."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 18,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Light travels faster in air than in water because water has a higher refractive index and greater optical density.",
+"option_explanations": {
+"A": "Water has a higher refractive index than air.",
+"B": "The speed of light is greater in air than in water.",
+"C": "Water, not air, has the greater optical density.",
+"D": "Light has a shorter wavelength in water because its speed is lower while frequency remains constant."
+},
+"exam_tip": "A medium with a larger refractive index has a lower speed of light."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 19,
+"correct_option": "D",
+"explanation": {
+"working": "The incident angle is 50°, which is greater than the critical angle of 48°. Therefore total internal reflection occurs.",
+"correct_answer_explanation": "Since the light travels from water towards air and the incident angle exceeds the critical angle, the ray is totally internally reflected back into the water.",
+"option_explanations": {
+"A": "The ray cannot refract into air because the incident angle is above the critical angle.",
+"B": "No transmitted ray into the air is produced under total internal reflection.",
+"C": "The ray does not travel along the boundary because the incident angle is greater than, not equal to, the critical angle.",
+"D": "The reflected ray remains in the water with angle of reflection equal to angle of incidence."
+},
+"exam_tip": "Compare the incident angle with the critical angle before deciding whether refraction or total internal reflection occurs."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 20,
+"correct_option": "D",
+"explanation": {
+"working": "1/f = 1/u + 1/v. 1/12 = 1/16 + 1/v. Therefore 1/v = 1/48 and v = 48 cm.",
+"correct_answer_explanation": "Using the convex lens equation with focal length 12 cm and object distance 16 cm gives an image distance of 48 cm.",
+"option_explanations": {
+"A": "12 cm is the focal length, not the image distance.",
+"B": "16 cm is the object distance.",
+"C": "28 cm does not satisfy the lens equation.",
+"D": "48 cm satisfies the convex lens equation."
+},
+"exam_tip": "Use 1/f = 1/u + 1/v and substitute the focal length and object distance carefully."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 21,
+"correct_option": "B",
+"explanation": {
+"working": "Component of weight parallel to the slope = W sin 30° = 50 × 0.5 = 25 N. Since the luggage is stationary, friction balances this component.",
+"correct_answer_explanation": "The luggage has no acceleration along the incline, so the frictional force balances the component of its weight acting down the slope.",
+"option_explanations": {
+"A": "23 N is smaller than the component of weight parallel to the slope.",
+"B": "25 N equals 50 sin 30°.",
+"C": "29 N does not match the required force balance.",
+"D": "43 N is approximately the perpendicular component of the weight, not the frictional force."
+},
+"exam_tip": "Resolve the weight into components parallel and perpendicular to the inclined plane."
+},
+"confidence": 0.97,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 22,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "A bow stores elastic potential energy when it is deformed. Within its elastic limit, the restoring force increases with deformation according to Hooke's Law.",
+"option_explanations": {
+"A": "Rocket motion is mainly explained by conservation of momentum and Newton's third law.",
+"B": "A bow behaves elastically when bent and can illustrate Hooke's Law.",
+"C": "An excavator mainly uses hydraulic principles.",
+"D": "A hot-air balloon operates mainly because of buoyancy."
+},
+"exam_tip": "Look for an object that is elastically deformed and returns towards its original shape."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 23,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "A hard dashboard increases the risk of injury when occupants continue moving forward because of inertia during a sudden stop.",
+"option_explanations": {
+"A": "Seat belts reduce the harmful effects of inertia.",
+"B": "Airbags reduce impact force and therefore reduce injury.",
+"C": "A hard dashboard increases the severity of impact during sudden deceleration.",
+"D": "Headrests reduce injuries caused by sudden changes in motion."
+},
+"exam_tip": "Choose the feature that makes the consequences of a passenger continuing to move more severe."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 24,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "At position A, the airflow is slower than over the upper surface of the wing. According to Bernoulli's principle, lower fluid speed corresponds to higher pressure.",
+"option_explanations": {
+"A": "The slower airflow beneath the wing produces the highest pressure.",
+"B": "Airflow near the upper surface is faster, so pressure is lower.",
+"C": "The upper-wing region has reduced pressure due to faster airflow.",
+"D": "The faster-moving air has lower pressure than the slower air below the wing."
+},
+"exam_tip": "Bernoulli's principle links higher fluid speed with lower pressure."
+},
+"confidence": 0.97,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 25,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The rapidly moving water creates a region of lower pressure. The surrounding higher pressure pushes the ping-pong ball towards the water stream, illustrating Bernoulli's principle.",
+"option_explanations": {
+"A": "Pascal's principle concerns pressure transmitted through an enclosed fluid.",
+"B": "Archimedes' principle concerns buoyant force.",
+"C": "Bernoulli's principle explains the lower pressure in the faster-moving water stream.",
+"D": "Conservation of momentum is not the main principle demonstrated."
+},
+"exam_tip": "Look for a situation where rapidly moving fluid produces lower pressure."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 26,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The flame contains charged particles. Positive ions are attracted towards the negative plate P and, because they are much more massive than electrons, the flame spreads more towards P.",
+"option_explanations": {
+"A": "This reverses the observed dominant movement of the ionised flame.",
+"B": "The flame spreads more towards the negative plate P and less towards the positive plate Q.",
+"C": "The electric field affects the charged particles, so the spread is not the same on both sides.",
+"D": null
+},
+"exam_tip": "A flame contains ions and electrons that respond to an electric field."
+},
+"confidence": 0.95,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 27,
+"correct_option": "C",
+"explanation": {
+"working": "For identical cells connected in parallel, the effective internal resistance becomes r/n, where n is the number of cells.",
+"correct_answer_explanation": "Connecting identical cells in parallel reduces their effective internal resistance.",
+"option_explanations": {
+"A": "The effective internal resistance does not remain unchanged.",
+"B": "Parallel connection does not increase effective internal resistance.",
+"C": "The effective internal resistance decreases.",
+"D": null
+},
+"exam_tip": "Internal resistances combine like ordinary resistors when identical cells are connected in parallel."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 28,
+"correct_option": "C",
+"explanation": {
+"working": "E = I(R + r). 4.5 = 0.5(8 + r). Thus 9 = 8 + r and r = 1.0 Ω.",
+"correct_answer_explanation": "The total circuit resistance is 4.5/0.5 = 9 Ω. Subtracting the external 8 Ω resistance gives an internal resistance of 1.0 Ω.",
+"option_explanations": {
+"A": "0.56 Ω does not satisfy E = I(R + r).",
+"B": "0.89 Ω gives the wrong total resistance.",
+"C": "1.00 Ω gives a total resistance of 9 Ω.",
+"D": "1.80 Ω would make the total resistance too large."
+},
+"exam_tip": "Use the e.m.f. to find total circuit resistance, then subtract the external resistance."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 29,
+"correct_option": "D",
+"explanation": {
+"working": "Electrical power can be expressed as P = VI. A higher battery voltage can provide greater power for a suitable current.",
+"correct_answer_explanation": "A high-voltage battery can deliver greater electrical power to the motor system, helping provide the power needed to move the electric vehicle.",
+"option_explanations": {
+"A": "A higher operating voltage does not inherently mean the battery's internal resistance increases.",
+"B": "Higher voltage does not necessarily make charging time longer.",
+"C": "Higher voltage can allow the same power to be transmitted with lower current, so a larger current is not necessarily required.",
+"D": "Increasing voltage can increase the electrical power available to drive the vehicle."
+},
+"exam_tip": "Use the relationship P = VI when considering the effect of increasing voltage."
+},
+"confidence": 0.98,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 30,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Reducing the coil resistance increases the current for the same supply voltage. A larger current produces a greater magnetic force and therefore greater turning effect.",
+"option_explanations": {
+"A": "Reducing the number of turns reduces the motor's magnetic force.",
+"B": "Reducing the current decreases the force on the coil.",
+"C": "Lower coil resistance allows greater current and increases rotational force.",
+"D": "Reducing magnetic field strength decreases the rotational force."
+},
+"exam_tip": "Motor force increases with current, magnetic field strength and the number of active conductor turns."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 31,
+"correct_option": "D",
+"explanation": {
+"working": "When the switch closes, it provides a very low-resistance path that bypasses the 2 Ω and 4 Ω branches. The remaining effective resistance is 6 Ω. I = V/R = 12/6 = 2.0 A.",
+"correct_answer_explanation": "Closing the switch short-circuits the parallel resistor section, leaving the 6 Ω resistor as the main circuit resistance.",
+"option_explanations": {
+"A": "The circuit remains complete, so the current is not zero.",
+"B": "1.2 A corresponds to a larger total resistance than the closed-switch circuit has.",
+"C": "1.5 A is not obtained after the resistor section is bypassed.",
+"D": "A 6 Ω effective resistance with 12 V gives 2.0 A."
+},
+"exam_tip": "Check whether closing the switch creates a path that bypasses any resistors."
+},
+"confidence": 0.97,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 32,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "An electric generator works by electromagnetic induction: a changing magnetic flux through a conductor induces an e.m.f.",
+"option_explanations": {
+"A": "An electromagnet is a device, not the fundamental generator principle.",
+"B": "E.m.f. is produced by the generator but does not describe the underlying concept.",
+"C": "Electromagnetic induction is the operating principle of an electric generator.",
+"D": "Force on a current-carrying conductor is the motor effect."
+},
+"exam_tip": "Generators convert mechanical energy to electrical energy using changing magnetic flux."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 33,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Cathode rays are streams of electrons. Their deflection in a magnetic field is a force-on-current effect, whose direction is determined using Fleming's left-hand rule.",
+"option_explanations": {
+"A": "Fleming's left-hand rule gives the direction of force on moving charges or a current in a magnetic field.",
+"B": "Fleming's right-hand rule is used for electromagnetic induction in generators.",
+"C": "The right-hand grip rule gives the direction of a magnetic field around a current.",
+"D": "Lenz's law gives the direction of induced current, not magnetic force on cathode rays."
+},
+"exam_tip": "Use the left hand for the motor effect and the right hand for generator induction."
+},
+"confidence": 0.98,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 34,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The bridge rectifier converts both halves of the a.c. input into positive pulses. The capacitor then charges near each peak and discharges between peaks, producing a smoothed d.c. output with small ripples.",
+"option_explanations": {
+"A": "This is an unchanged alternating waveform and does not show rectification.",
+"B": "This shows full-wave rectification without the smoothing effect of the capacitor.",
+"C": "The ripple spacing shown corresponds to a different rectification pattern.",
+"D": "This correctly shows a smoothed full-wave rectified output with small ripples."
+},
+"exam_tip": "A bridge rectifier makes all half-cycles positive, while a capacitor smooths the output."
+},
+"confidence": 0.97,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 35,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "For the transistor to conduct strongly and light the bulb brightly, the base-emitter voltage must exceed the minimum turn-on voltage.",
+"option_explanations": {
+"A": "A sufficient base-emitter voltage turns the transistor on.",
+"B": "Collector current is controlled mainly by the base current, not the emitter current.",
+"C": "The base resistor is used to limit base current and should not simply be made very small.",
+"D": "In normal transistor operation, collector current is much larger than base current."
+},
+"exam_tip": "A transistor switches on when the base-emitter junction is sufficiently forward biased."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 36,
+"correct_option": "D",
+"explanation": {
+"working": "Reading the decay graph at 8 days gives approximately 1000 counts per minute.",
+"correct_answer_explanation": "The curve intersects the 8-day position at about 1000 counts per minute.",
+"option_explanations": {
+"A": "250 counts per minute occurs much later in the decay.",
+"B": "500 counts per minute is reached at a later time.",
+"C": "750 counts per minute is below the graph value at 8 days.",
+"D": "The graph gives approximately 1000 counts per minute at 8 days."
+},
+"exam_tip": "Move vertically from the given time to the decay curve, then horizontally to the activity axis."
+},
+"confidence": 0.96,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 37,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "A nuclear reactor uses a controlled nuclear fission chain reaction. Neutrons released by one fission can cause further fissions, producing large amounts of energy.",
+"option_explanations": {
+"A": "This describes a single fission event but does not explain why the reaction must be controlled.",
+"B": "Commercial nuclear reactors do not operate using nuclear fusion.",
+"C": "The continuous reaction in a nuclear reactor is not a fusion reaction.",
+"D": "A continuing fission chain reaction produces large amounts of energy and must be controlled."
+},
+"exam_tip": "A reaction that must be controlled in a conventional nuclear reactor is a fission chain reaction."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 38,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Graphite acts as a moderator in a nuclear reactor. It slows down fast neutrons so that they are more likely to cause further fission reactions.",
+"option_explanations": {
+"A": "Heat is removed by the coolant, not primarily by the graphite moderator.",
+"B": "Graphite slows down neutrons.",
+"C": "Control rods are mainly responsible for absorbing excess neutrons.",
+"D": "The reactor involves fission, not fusion."
+},
+"exam_tip": "Distinguish the moderator, control rods and coolant by their separate functions."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 39,
+"correct_option": "C",
+"explanation": {
+"working": "Photon energy E = hf. Frequency increases from red to green to blue, so photon energy also increases in that order.",
+"correct_answer_explanation": "Blue light has a higher frequency than green light, while red light has the lowest frequency of the three. Therefore photon energy increases from red to green to blue.",
+"option_explanations": {
+"A": "This lists the colours in decreasing rather than increasing photon energy.",
+"B": "Red has lower energy than green, so this order is incorrect.",
+"C": "Red, green, blue is the correct ascending order of photon energy.",
+"D": "Blue has greater energy than green, so it cannot come before green in ascending order."
+},
+"exam_tip": "Photon energy increases with frequency according to E = hf."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 40,
+"correct_option": "B",
+"explanation": {
+"working": "E = hf, where h is Planck's constant.",
+"correct_answer_explanation": "Quantum theory states that the energy of a photon is directly proportional to the frequency of the electromagnetic radiation.",
+"option_explanations": {
+"A": "Radiation intensity depends mainly on the number of photons, not simply on each photon's frequency.",
+"B": "Photon energy is directly proportional to frequency.",
+"C": "Wave-particle properties are not described as identical for every subatomic particle in this way.",
+"D": "Black-body radiation is emitted in discrete energy quanta rather than being fundamentally continuous."
+},
+"exam_tip": "Remember Planck's relationship between photon energy and frequency."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+}
+]
+}

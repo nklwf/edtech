@@ -1,0 +1,656 @@
+{
+"source_id": "kl_2025",
+"subject": "physics",
+"paper": 1,
+"language": "english",
+"questions": [
+{
+"question_number": 1,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Frictional force is a vector quantity because it has both magnitude and direction.",
+"option_explanations": {
+"A": "Mass is a scalar quantity because it has magnitude only.",
+"B": "Frictional force has both magnitude and direction, so it is a vector quantity.",
+"C": "Energy is a scalar quantity.",
+"D": "Atmospheric pressure is a scalar quantity."
+},
+"exam_tip": "A vector quantity must have both magnitude and direction."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 3,
+"correct_option": "A",
+"explanation": {
+"working": "Displacement depends only on the initial and final positions. The girl finishes at the same point X where she started.",
+"correct_answer_explanation": "After three complete laps, the girl's final position is the same as her initial position, so her displacement is zero.",
+"option_explanations": {
+"A": "The displacement is 0 m because the starting and finishing positions are identical.",
+"B": "30 m is not the displacement after completing full laps.",
+"C": "63 m is approximately one circumference and represents distance, not displacement.",
+"D": "126 m is approximately two circumferences and is not the displacement."
+},
+"exam_tip": "Displacement is the straight-line change in position from start to finish."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 4,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "On a velocity-time graph, acceleration is represented by the gradient. JK is a straight line with a constant positive gradient, while MN is a straight line with a constant negative gradient.",
+"option_explanations": {
+"A": "JK does show uniform acceleration, but MN does not show decreasing acceleration; it has constant negative acceleration.",
+"B": "JK does not show increasing acceleration because its gradient is constant.",
+"C": "JK is not increasing acceleration.",
+"D": "JK represents uniform acceleration and MN represents uniform deceleration."
+},
+"exam_tip": "For a velocity-time graph, a constant straight-line gradient means constant acceleration."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 5,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "When the motorcycle accelerates forward, the passenger's body tends to maintain its original state of motion because of inertia, making the passenger appear to move backward relative to the motorcycle.",
+"option_explanations": {
+"A": "Inertia explains the body's tendency to resist a change in its state of motion.",
+"B": "The motorcycle is accelerating, so the forces are not in equilibrium.",
+"C": "Conservation of momentum is not the main concept explaining the passenger's backward movement.",
+"D": "Conservation of energy does not directly explain this observation."
+},
+"exam_tip": "Think about an object's tendency to resist a change in velocity."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 6,
+"correct_option": "B",
+"explanation": {
+"working": "Impulse J = FΔt. A follow-through increases the time over which the force acts on the ball, increasing the impulse.",
+"correct_answer_explanation": "Following through keeps the club in contact with the ball for a longer effective time, producing a greater change in momentum and therefore a greater impulse.",
+"option_explanations": {
+"A": "The main benefit is an increased impulse, not necessarily a larger impulsive force.",
+"B": "Increasing the effective contact time increases the impulse delivered to the ball.",
+"C": "The inertia of the golf ball depends on its mass and does not increase.",
+"D": "Reducing the impulsive force is not the purpose of follow-through in this situation."
+},
+"exam_tip": "Relate impulse to both force and the time for which the force acts."
+},
+"confidence": 0.97,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 7,
+"correct_option": "C",
+"explanation": {
+"working": "Centripetal force F = mv²/r.",
+"correct_answer_explanation": "For circular motion, centripetal force is directly proportional to the square of the object's velocity.",
+"option_explanations": {
+"A": "Centripetal force is inversely proportional to radius when mass and velocity are fixed.",
+"B": "The product of two masses appears in the gravitational-force equation, not the general centripetal-force equation.",
+"C": "F is directly proportional to v² in F = mv²/r.",
+"D": "The gravitational constant is a constant, not a variable determining proportionality in the centripetal-force equation."
+},
+"exam_tip": "Recall the variables in F = mv²/r."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 8,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Statement I is Kepler's First Law and statement III is Kepler's Third Law. Statement II is incorrectly stated because Kepler's Second Law refers to equal areas being swept out in equal intervals of time.",
+"option_explanations": {
+"A": "Statement II is not correctly stated, so I and II are not both correct.",
+"B": "Statements I and III correctly describe Kepler's laws.",
+"C": "Statement II is incorrectly stated.",
+"D": "Statement II prevents all three statements from being correct."
+},
+"exam_tip": "Remember: elliptical orbit, equal areas in equal times, and T² proportional to r³."
+},
+"confidence": 0.97,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 9,
+"correct_option": "C",
+"explanation": {
+"working": "Gravitational acceleration on the Moon is approximately one-sixth of that on Earth. g_moon ≈ 9.81/6 = 1.635 m s^-2. Weight = mg = 20 × 1.635 = 32.7 N.",
+"correct_answer_explanation": "The object's mass remains 20 kg, but its weight is smaller on the Moon because the Moon's gravitational field strength is much lower.",
+"option_explanations": {
+"A": "3.3 N is too small for a 20 kg object on the Moon.",
+"B": "20.0 N does not correspond to the Moon's gravitational acceleration.",
+"C": "32.7 N is obtained using the Moon's gravitational acceleration of about 1.64 m s^-2.",
+"D": "196.2 N is the object's weight on Earth."
+},
+"exam_tip": "Mass stays constant when moving between planets, but weight changes because g changes."
+},
+"confidence": 0.98,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 10,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "During melting at 0 °C, the absorbed heat increases the potential energy of the molecules and is used to overcome intermolecular bonds rather than increasing temperature.",
+"option_explanations": {
+"A": "The molecules gain rather than lose potential energy during melting.",
+"B": "Their average kinetic energy does not increase while the temperature remains constant.",
+"C": "Energy must be absorbed, not lost, to overcome intermolecular forces.",
+"D": "The ice absorbs energy to overcome intermolecular bonds and change into liquid."
+},
+"exam_tip": "During a change of state at constant temperature, absorbed energy changes molecular potential energy."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 11,
+"correct_option": "C",
+"explanation": {
+"working": "Impulse J = FΔt = 20 × 0.5 = 10 N s.",
+"correct_answer_explanation": "Impulse equals the force multiplied by the time for which it acts, giving 10 N s.",
+"option_explanations": {
+"A": "0.8 N s uses the ball's mass rather than the given force-time product.",
+"B": "2.0 N s does not equal FΔt.",
+"C": "10.0 N s is obtained from 20 × 0.5.",
+"D": "40.0 N s is too large."
+},
+"exam_tip": "Use J = FΔt when force and contact time are given."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 12,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "A radiator coolant should have a high specific heat capacity so it can absorb a large amount of heat while experiencing a relatively small temperature rise.",
+"option_explanations": {
+"A": "Being slippery is not the main thermal property required.",
+"B": "A high specific heat capacity allows the coolant to absorb more thermal energy.",
+"C": "A low specific heat capacity would cause the coolant's temperature to rise quickly.",
+"D": "A low melting point is not the important property for removing engine heat."
+},
+"exam_tip": "Choose a material that can absorb a lot of heat without becoming very hot."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 13,
+"correct_option": "C",
+"explanation": {
+"working": "Q = mcΔθ. c = 19600 / [0.900 × (65 - 30)] = 19600/31.5 ≈ 622 J kg^-1 °C^-1.",
+"correct_answer_explanation": "Substituting the energy, mass and temperature increase into Q = mcΔθ gives a specific heat capacity of about 622 J kg^-1 °C^-1.",
+"option_explanations": {
+"A": "259 J kg^-1 °C^-1 is too low.",
+"B": "450 J kg^-1 °C^-1 does not satisfy the heat equation.",
+"C": "622 J kg^-1 °C^-1 is obtained from the calculation.",
+"D": "870 J kg^-1 °C^-1 is too high."
+},
+"exam_tip": "Convert grams to kilograms and use the temperature change, not the final temperature."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 14,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The two tuning forks are identical, so they have the same natural frequency. Vibrations from one drive the other at its natural frequency, producing resonance.",
+"option_explanations": {
+"A": "Refraction is a change in wave direction when wave speed changes between media.",
+"B": "Damping causes oscillation amplitude to decrease.",
+"C": "Resonance occurs when a system is driven at its natural frequency.",
+"D": "Diffraction is the spreading of waves around obstacles or through gaps."
+},
+"exam_tip": "Identical oscillators can strongly excite one another because they have the same natural frequency."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 16,
+"correct_option": "B",
+"explanation": {
+"working": "Wave frequency is fixed by the source. In shallower water, water waves travel more slowly.",
+"correct_answer_explanation": "When the wave travels from deep to shallow water, its frequency remains unchanged while its speed decreases.",
+"option_explanations": {
+"A": "The frequency is unchanged, but the speed becomes lower rather than higher.",
+"B": "Frequency remains unchanged and speed decreases in shallow water.",
+"C": "Frequency does not increase at the boundary.",
+"D": "Frequency does not decrease."
+},
+"exam_tip": "The source fixes the frequency; changing water depth changes wave speed."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 17,
+"correct_option": "A",
+"explanation": {
+"working": "Refractive index n = real depth/apparent depth. Apparent depth = 9/1.49 ≈ 6.04 cm.",
+"correct_answer_explanation": "An object viewed from air through honey appears shallower than its real depth because of refraction.",
+"option_explanations": {
+"A": "6.04 cm follows from apparent depth = real depth/n.",
+"B": "7.51 cm does not satisfy the refractive-index relationship.",
+"C": "10.49 cm is greater than the real depth, which is inconsistent with the apparent-depth effect.",
+"D": "13.41 cm is obtained by multiplying rather than dividing by the refractive index."
+},
+"exam_tip": "When viewing into a denser medium from air, the apparent depth is less than the real depth."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 18,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "A mirage forms because light travels through layers of air at different temperatures and refractive indices. The bending can eventually lead to total internal reflection, making light from the sky appear to come from the ground.",
+"option_explanations": {
+"A": "Ordinary reflection from the ground is not the cause of a mirage.",
+"B": "Refraction through the air layers contributes to the path, but the intended phenomenon producing the apparent image is total internal reflection.",
+"C": "Diffraction is not responsible for mirage formation.",
+"D": "Total internal reflection in layers of hot air produces the apparent image."
+},
+"exam_tip": "Think about light travelling through progressively hotter, less optically dense air close to the ground."
+},
+"confidence": 0.96,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 19,
+"correct_option": "B",
+"explanation": {
+"working": "1/f = 1/u + 1/v. 1/10 = 1/30 + 1/v, so 1/v = 1/15 and v = 15 cm. Magnification m = v/u = 15/30 = 0.50.",
+"correct_answer_explanation": "The lens forms an image 15 cm from the lens, so the linear magnification is 0.50.",
+"option_explanations": {
+"A": "0.25 is smaller than the calculated magnification.",
+"B": "0.50 is obtained from v/u = 15/30.",
+"C": "2.00 would represent a magnified image rather than the diminished image produced here.",
+"D": "4.00 is far larger than the calculated value."
+},
+"exam_tip": "Find the image distance first, then use m = v/u."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 20,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Cathode rays are streams of moving electrons, so a magnetic field exerts a force on them and can deflect the beam.",
+"option_explanations": {
+"A": "Cathode temperature mainly affects electron emission, while electron speed is controlled by the accelerating potential difference.",
+"B": "Moving electrons do not produce nuclear energy.",
+"C": "A magnetic field can deflect the moving electron beam.",
+"D": "Electron acceleration in a cathode ray tube is caused by an electric field, not light intensity."
+},
+"exam_tip": "Charged particles moving through electric or magnetic fields can experience forces."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 21,
+"correct_option": "C",
+"explanation": {
+"working": "The area under an F-x graph is ∫F dx. For a Hooke's Law spring, this is 1/2 Fx = 1/2 kx².",
+"correct_answer_explanation": "The area under a force-extension graph represents the work done in stretching the spring, which is stored as elastic potential energy.",
+"option_explanations": {
+"A": "Inertia is related to mass and is not represented by this graph area.",
+"B": "The spring constant is the gradient of the graph, not its area.",
+"C": "The area equals the elastic potential energy stored in the spring.",
+"D": "Gravitational potential energy depends on height, not spring extension."
+},
+"exam_tip": "Gradient and area represent different quantities on graphs; here the gradient gives k."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 23,
+"correct_option": "B",
+"explanation": {
+"working": "The two 300 N forces are symmetric at 30° above and below the direction of motion. Their sideways components cancel. Resultant = 2(300 cos 30°) ≈ 520 N.",
+"correct_answer_explanation": "Only the forward components of the two equal pulling forces add, producing a resultant of about 520 N.",
+"option_explanations": {
+"A": "700 N is greater than the maximum possible resultant of two 300 N forces.",
+"B": "520 N is approximately 2 × 300 cos 30°.",
+"C": "260 N is only about one force's forward component.",
+"D": "150 N is much smaller than the resultant."
+},
+"exam_tip": "For symmetric forces, perpendicular components cancel while components along the symmetry line add."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 24,
+"correct_option": "A",
+"explanation": {
+"working": "For an F-x graph, gradient = F/x = k. Spring W has the steeper gradient, so k_W > k_X.",
+"correct_answer_explanation": "A larger spring constant means a stiffer spring. Since W has the steeper force-extension graph, W is harder to stretch.",
+"option_explanations": {
+"A": "Spring W has the larger spring constant and is therefore stiffer than X.",
+"B": "The graph shows W, not X, has the higher spring constant.",
+"C": "The graph shows extension from zero and does not establish that W has a longer original length.",
+"D": "For the same extension, more work is required for the stiffer spring W, not less."
+},
+"exam_tip": "On a force-extension graph, the steeper line represents the larger spring constant."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 25,
+"correct_option": "C",
+"explanation": {
+"working": "Multiplication factor = A_large/A_small = 6.75/0.09 = 75.",
+"correct_answer_explanation": "In a hydraulic system, force multiplication equals the ratio of the output piston area to the input piston area.",
+"option_explanations": {
+"A": "25 is smaller than the area ratio.",
+"B": "50 does not match 6.75/0.09.",
+"C": "75 is the correct area ratio.",
+"D": "100 is larger than the calculated multiplication factor."
+},
+"exam_tip": "For hydraulic force multiplication, compare the cross-sectional areas of the two pistons."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 27,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The rear aerofoil acts as an inverted wing. As airflow speed increases, the pressure difference across it increases, producing a larger downward force on the Formula One car.",
+"option_explanations": {
+"A": "The spoiler is designed to produce downforce rather than lift the car.",
+"B": "Faster airflow increases the downward aerodynamic force.",
+"C": "Although drag can act backward, the feature shown is primarily designed to increase downforce.",
+"D": "The car does not stop simply because its speed increases."
+},
+"exam_tip": "A Formula One rear wing is shaped to generate the opposite effect of an aircraft wing."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 28,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Electromotive force is the work done by an energy source in driving one coulomb of charge around a complete circuit.",
+"option_explanations": {
+"A": "This does not specify that the energy is supplied by the source around the complete circuit.",
+"B": "EMF is defined per unit charge, specifically per one coulomb.",
+"C": "This is the correct definition of electromotive force.",
+"D": null
+},
+"exam_tip": "EMF is energy supplied per unit charge by the source."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 29,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The answer source classifies bulbs Y and Z as being in series and identifies the X branch as parallel to the lower branch containing Y and Z.",
+"option_explanations": {
+"A": "Y and Z are in series, but X is not in the same series path as Y.",
+"B": "Y and Z are not connected in parallel.",
+"C": "Y and Z are not parallel.",
+"D": "Y and Z form a series branch, while X is on a separate parallel branch."
+},
+"exam_tip": "Bulbs in series share one current path; parallel branches connect across the same pair of junctions."
+},
+"confidence": 0.78,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 30,
+"correct_option": "A",
+"explanation": {
+"working": "From V = IR, the gradient of a V-I graph is V/I = R.",
+"correct_answer_explanation": "The material represented by the steepest V-I line has the greatest resistance. Line A has the greatest gradient.",
+"option_explanations": {
+"A": "A has the steepest gradient and therefore the greatest resistance.",
+"B": "B has a smaller gradient than A.",
+"C": "C has a lower resistance than A and B.",
+"D": "D has the smallest gradient and therefore the lowest resistance."
+},
+"exam_tip": "For a graph of V against I, resistance is the gradient."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 31,
+"correct_option": "C",
+"explanation": {
+"working": "Total power = 750 + 700 + 2200 = 3650 W = 3.65 kW. Energy for 30 days = 3.65 × 2 × 30 = 219 kWh. Cost = 219 × RM0.22 = RM48.18.",
+"correct_answer_explanation": "The combined appliances use 219 units of electrical energy over 30 days, costing RM48.18.",
+"option_explanations": {
+"A": "RM1.61 is far below the monthly cost.",
+"B": "RM24.09 is half of the calculated cost.",
+"C": "RM48.18 is obtained from 219 kWh multiplied by RM0.22 per unit.",
+"D": "RM803.00 incorrectly treats the quantities or tariff units."
+},
+"exam_tip": "Convert watts to kilowatts before calculating energy in kWh."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 32,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Increasing the number of turns of the solenoid strengthens its magnetic field, so the electromagnet can attract more press nails.",
+"option_explanations": {
+"A": "Increasing current strengthens the electromagnet and would increase, not decrease, the number of nails attracted.",
+"B": "More turns produce a stronger magnetic field and greater magnetic attraction.",
+"C": "Changing the number of solenoid turns does not directly increase the rheostat resistance.",
+"D": "Reducing rheostat resistance increases current and therefore strengthens the electromagnet."
+},
+"exam_tip": "An electromagnet becomes stronger with greater current and more turns in the coil."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 33,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Transformer P raises the voltage from 12 kV to 400 kV for efficient transmission, while transformer Q reduces the voltage from the transmission level towards the lower consumer voltage.",
+"option_explanations": {
+"A": "P must increase rather than decrease the voltage.",
+"B": "P is not a step-down transformer.",
+"C": "P is step-up and Q is step-down.",
+"D": "Q must reduce the voltage rather than increase it."
+},
+"exam_tip": "Voltage is stepped up for long-distance transmission and stepped down before reaching consumers."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 34,
+"correct_option": "B",
+"explanation": {
+"working": "For an ideal transformer, input power = output power = 120 W. At the bulb, V = 240 V. I = P/V = 120/240 = 0.50 A.",
+"correct_answer_explanation": "Because the transformer is ideal, no power is lost, so the bulb receives 120 W. Its current is therefore 0.50 A.",
+"option_explanations": {
+"A": "0.42 A would correspond to about 101 W at 240 V.",
+"B": "0.50 A gives 120 W at 240 V.",
+"C": "2.00 A would produce 480 W.",
+"D": "2.40 A would produce 576 W."
+},
+"exam_tip": "For an ideal transformer, output power equals input power."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 35,
+"correct_option": "C",
+"explanation": {
+"working": "Treat the 5 kΩ resistor and X as a potential divider across 6 V. 4.5 = 6[R_X/(5 + R_X)]. Solving gives R_X = 15 kΩ.",
+"correct_answer_explanation": "A resistance of 15 kΩ across X gives the required 4.5 V potential difference to switch on the transistor and light the bulb.",
+"option_explanations": {
+"A": "3 kΩ gives a potential difference well below 4.5 V.",
+"B": "5 kΩ gives only half of the 6 V supply across X.",
+"C": "15 kΩ produces the required 4.5 V.",
+"D": "20 kΩ would give a potential difference greater than the minimum required."
+},
+"exam_tip": "Use the potential-divider formula with the two series resistances."
+},
+"confidence": 0.97,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 36,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The diagram shows deuterium and tritium combining to form a heavier helium nucleus, a neutron and energy. Combining light nuclei is nuclear fusion.",
+"option_explanations": {
+"A": "The joining of two light nuclei is nuclear fusion.",
+"B": "Radioactive decay involves an unstable nucleus emitting radiation spontaneously.",
+"C": "Nuclear fission is the splitting of a heavy nucleus.",
+"D": "A chain reaction consists of repeated reactions triggered by particles released from previous reactions."
+},
+"exam_tip": "Fusion joins light nuclei; fission splits heavy nuclei."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 37,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Graphite acts as a moderator in a nuclear reactor. Its function is to slow down fast neutrons so they are more effective at causing further fission reactions.",
+"option_explanations": {
+"A": "Boron is used for control rods that absorb excess neutrons, but the component X shown is the moderator.",
+"B": "Graphite is used as a moderator to slow neutrons.",
+"C": "Boron is not normally used as the moderator.",
+"D": "Graphite is not the control-rod material used to absorb excess neutrons."
+},
+"exam_tip": "Moderators slow neutrons; control rods absorb excess neutrons."
+},
+"confidence": 0.98,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 38,
+"correct_option": "A",
+"explanation": {
+"working": "Mass number changes from 210 to 206, a decrease of 4. Proton number changes from 84 to 82, a decrease of 2. This corresponds to an alpha particle, 4/2 He.",
+"correct_answer_explanation": "The changes in nucleon number and proton number identify X as an alpha particle.",
+"option_explanations": {
+"A": "An alpha particle has mass number 4 and proton number 2, exactly matching the change.",
+"B": "Beta emission does not reduce the mass number by 4.",
+"C": "Gamma emission changes neither mass number nor proton number.",
+"D": "Cathode rays are electrons and do not produce this change in the nucleus."
+},
+"exam_tip": "Balance the nucleon number and proton number on both sides of the nuclear equation."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 39,
+"correct_option": "C",
+"explanation": {
+"working": "Einstein's photoelectric equation is K_max = hf - W. At K_max = 0, f = f0 and W = hf0. The graph shows f0X < f0Y < f0Z, so W_X < W_Y < W_Z.",
+"correct_answer_explanation": "A larger threshold frequency means a larger work function. Metal Y has a greater threshold frequency than metal X, so its work function is higher.",
+"option_explanations": {
+"A": "Metal Z has a higher threshold frequency than X, so Z has the higher work function.",
+"B": "Metal Z has a higher work function than Y.",
+"C": "Metal Y has a higher work function than metal X.",
+"D": "Metal X has a lower, not higher, work function than Y."
+},
+"exam_tip": "The x-intercept of a K_max against f graph is the threshold frequency, and W = hf0."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 40,
+"correct_option": "C",
+"explanation": {
+"working": "Photon energy E = hf and f = c/λ, so E = hc/λ. Therefore E is inversely proportional to wavelength.",
+"correct_answer_explanation": "Photon energy decreases non-linearly as wavelength increases, giving an inverse relationship.",
+"option_explanations": {
+"A": "A straight increasing line would mean E is directly proportional to wavelength.",
+"B": "This also shows energy increasing with wavelength.",
+"C": "The decreasing inverse curve correctly represents E = hc/λ.",
+"D": "The upward-curving graph incorrectly shows energy increasing as wavelength increases."
+},
+"exam_tip": "Combine E = hf with c = fλ to express energy in terms of wavelength."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+}
+]
+}

@@ -1,0 +1,710 @@
+{
+"source_id": "spm_2022",
+"subject": "physics",
+"paper": 1,
+"language": "english",
+"questions": [
+{
+"question_number": 1,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The label states mass, time and temperature. All three are SI base quantities.",
+"option_explanations": {
+"A": "Mass is a base quantity, but time and temperature are also stated on the label.",
+"B": "Mass and temperature are base quantities, but time is also present.",
+"C": "Mass, time and temperature are all base quantities and all appear on the label.",
+"D": "Length is a base quantity, but the label gives volume in cm³ rather than a length measurement."
+},
+"exam_tip": "Identify the quantities shown on the label, then check which are among the seven SI base quantities."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 2,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The curved graph shows that P decreases as V increases in the form of an inverse relationship, so P is inversely proportional to V.",
+"option_explanations": {
+"A": "The graph is curved rather than a straight decreasing line.",
+"B": "V does not increase linearly with P.",
+"C": "An inverse relationship gives a decreasing hyperbolic curve like the one shown.",
+"D": "Direct proportionality would give a straight line through the origin."
+},
+"exam_tip": "A direct proportion gives a straight line through the origin, while an inverse proportion gives a decreasing curve."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 3,
+"correct_option": "C",
+"explanation": {
+"working": "Displacement PR = √(8² + 6²) = 10 km. Velocity = 10 km / 1 h = 10 km h⁻¹ = 2.78 m s⁻¹.",
+"correct_answer_explanation": "Velocity is based on displacement from P to R, not the total distance travelled through Q.",
+"option_explanations": {
+"A": "1.67 m s⁻¹ does not correspond to the displacement from P to R.",
+"B": "2.22 m s⁻¹ corresponds to 8 km h⁻¹, not the resultant displacement.",
+"C": "The displacement is 10 km, giving 2.78 m s⁻¹ over one hour.",
+"D": "3.89 m s⁻¹ is based on a greater distance than the displacement from P to R."
+},
+"exam_tip": "For velocity, use straight-line displacement between the starting and ending points."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 4,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The gradient of a displacement-time graph represents velocity. OP has a constant positive gradient, while PQ is horizontal.",
+"option_explanations": {
+"A": "OP does not show increasing velocity because its gradient is constant.",
+"B": "OP is uniform velocity, not increasing velocity.",
+"C": "OP represents uniform velocity and PQ represents zero velocity.",
+"D": "OP is not stationary because displacement increases with time."
+},
+"exam_tip": "Look at the gradient of each section of the displacement-time graph."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 5,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Spring X has the larger coil diameter, making it less stiff. Under the same 100 g load, it therefore extends more.",
+"option_explanations": {
+"A": "Spring X is less stiff and therefore has the greatest extension.",
+"B": "A spring that extends more under the same force has a smaller, not larger, spring constant.",
+"C": "Spring Y is stiffer and therefore extends less.",
+"D": "The different spring shapes mean their spring constants are not equal."
+},
+"exam_tip": "For the same applied force, a smaller spring constant gives a larger extension."
+},
+"confidence": 0.96,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 6,
+"correct_option": "A",
+"explanation": {
+"working": "From F = ma, a = F/m. As fuel burns, the rocket's mass decreases, so the same or similar resultant thrust produces a larger acceleration.",
+"correct_answer_explanation": "As the rocket burns fuel, its total mass decreases. This allows its upward acceleration to increase.",
+"option_explanations": {
+"A": "A decreasing rocket mass can produce greater acceleration for a given resultant force.",
+"B": "The total momentum of the rocket-exhaust system is conserved, but it is not necessarily zero.",
+"C": "Burning fuel produces thrust, but the statement does not correctly explain the observed increase in acceleration.",
+"D": "The rocket must have a resultant upward acceleration; it is not simply equal to gravitational acceleration."
+},
+"exam_tip": "Use Newton's second law and consider what happens to the rocket's mass as fuel is consumed."
+},
+"confidence": 0.96,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 7,
+"correct_option": "D",
+"explanation": {
+"working": "Take motion towards the wall as negative. Initial momentum = 0.02(-10) = -0.20 kg m s⁻¹. Final momentum = 0.02(5) = 0.10 kg m s⁻¹. Change = 0.10 - (-0.20) = 0.30 kg m s⁻¹.",
+"correct_answer_explanation": "The ball reverses direction, so the initial and final momenta have opposite signs.",
+"option_explanations": {
+"A": "This does not include the complete reversal of direction.",
+"B": "This is the initial momentum magnitude with a sign, not the change in momentum.",
+"C": "This is only the final momentum magnitude.",
+"D": "The change in momentum is 0.30 kg m s⁻¹."
+},
+"exam_tip": "Choose a positive direction before calculating momentum; direction matters."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 8,
+"correct_option": "B",
+"explanation": {
+"working": "v² = u² + 2as. 100² = 0 + 2(4)s, so s = 10000/8 = 1250 m.",
+"correct_answer_explanation": "The aeroplane accelerates uniformly from rest to 100 m s⁻¹ over a displacement of 1250 m.",
+"option_explanations": {
+"A": "400 m is too short for the stated acceleration and final speed.",
+"B": "1250 m follows directly from v² = u² + 2as.",
+"C": "2500 m is twice the calculated displacement.",
+"D": "5000 m is much larger than the required displacement."
+},
+"exam_tip": "When time is not given, use the motion equation that contains u, v, a and s."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 9,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The Earth's gravitational attraction supplies the centripetal force needed to keep the satellite moving in a circular orbit.",
+"option_explanations": {
+"A": "If gravitational force were greater than the required centripetal force, the stated orbit would not be maintained.",
+"B": "If gravitational force were smaller than the required centripetal force, the satellite could not remain in that orbit.",
+"C": "The gravitational force acts as the satellite's centripetal force.",
+"D": null
+},
+"exam_tip": "Ask which real force provides the inward force for orbital motion."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 10,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "A geostationary satellite has an orbital period equal to the Earth's rotational period, approximately 24 hours.",
+"option_explanations": {
+"A": "A geostationary satellite does not have an orbital period longer than the Earth's rotation period.",
+"B": "Its orbital position is determined by the conditions needed for geostationary motion, not simply its size and function.",
+"C": "A geostationary satellite orbits in the equatorial plane, but the key condition stated most precisely here is the matching orbital period.",
+"D": "Its orbital period must equal the Earth's rotational period."
+},
+"exam_tip": "Recall the conditions needed for a satellite to remain above the same point on Earth."
+},
+"confidence": 0.97,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 11,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "After some time, the thermometer and the patient reach thermal equilibrium. At thermal equilibrium, there is no net transfer of heat.",
+"option_explanations": {
+"A": "Heat may initially flow from the patient to the thermometer, but this is not the defining condition at equilibrium.",
+"B": "At thermal equilibrium, the net heat transfer is zero.",
+"C": "The thermometer initially warms rather than cools.",
+"D": "The patient's temperature does not increase because of the thermometer."
+},
+"exam_tip": "Think about what happens to heat transfer once two objects reach the same temperature."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 12,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Steam releases a large amount of latent heat when it condenses on the fabric, allowing more thermal energy to be transferred to the clothes.",
+"option_explanations": {
+"A": "The main advantage is not simply that steam has a higher temperature.",
+"B": "Steam has a high specific latent heat of vaporisation and releases substantial energy during condensation.",
+"C": "Specific heat capacity is not the main reason steam ironing is effective.",
+"D": "The important process is heat transfer during condensation, not simply faster heat dissipation."
+},
+"exam_tip": "Consider the energy released when steam changes state from gas to liquid."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 13,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "When the dented ping-pong ball is heated, the air inside becomes hotter and expands. At approximately constant pressure, gas volume increases with absolute temperature, as described by Charles' Law.",
+"option_explanations": {
+"A": "Heating the trapped air causes its volume to increase, illustrating Charles' Law.",
+"B": "The syringe situation does not specifically demonstrate the volume-temperature relationship shown by Charles' Law.",
+"C": "A hot-air balloon involves several effects and is not the intended direct demonstration here.",
+"D": "A glowing bulb is not an example of Charles' Law."
+},
+"exam_tip": "Charles' Law relates the volume of a gas to its absolute temperature at constant pressure."
+},
+"confidence": 0.98,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 14,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The rocking chair gradually loses mechanical energy to friction and air resistance, so the amplitude decreases until it stops. This is damping.",
+"option_explanations": {
+"A": "Resonance would increase the amplitude when driven at the natural frequency.",
+"B": "Damping causes oscillations to decrease in amplitude with time.",
+"C": "Wave reflection does not explain the decreasing oscillation.",
+"D": "Wave refraction is unrelated to the rocking motion."
+},
+"exam_tip": "Look for the term describing oscillations whose amplitude gradually decreases."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 15,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Inertia increases with mass. The glass containing more water has greater total mass, so it resists changes in motion more strongly.",
+"option_explanations": {
+"A": "Decreasing mass decreases inertia rather than increasing it.",
+"B": "Increasing the mass of water increases the inertia of the glass-water system.",
+"C": "Increasing mass does not reduce inertia.",
+"D": "The observation is explained by inertia rather than a decrease in net force."
+},
+"exam_tip": "Remember that an object's inertia depends on its mass."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 16,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "With the material and other conditions kept the same, the main structural difference shown is the height of the houses. A taller interior also allows warm air to rise farther from the occupied region, affecting indoor temperature.",
+"option_explanations": {
+"A": "The diagram compares houses of different heights, so height is the relevant design factor affecting temperature.",
+"B": "Sunlight intensity is not the variable being changed in the comparison shown.",
+"C": "The width of a house does not determine the intensity of the incoming sunlight.",
+"D": "Width is not the main changed variable in the diagram."
+},
+"exam_tip": "Identify which physical feature is deliberately different while the other stated conditions remain the same."
+},
+"confidence": 0.92,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 17,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The bulbous bow produces waves that interfere destructively with waves produced by the ship, reducing the overall wave amplitude and water resistance.",
+"option_explanations": {
+"A": "Destructive interference reduces the waves around the ship and therefore reduces drag.",
+"B": "The bulbous bow is not simply a barrier that breaks incoming waves.",
+"C": "Its main function in this context is not to stabilise the ship.",
+"D": "Its purpose is not primarily to increase buoyant force."
+},
+"exam_tip": "Think about how two waves can combine to produce a smaller resultant amplitude."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 18,
+"correct_option": "D",
+"explanation": {
+"working": "When light enters a different medium, its frequency remains constant. Since v = fλ, a change in speed produces a change in wavelength.",
+"correct_answer_explanation": "During refraction, the speed, direction and wavelength of the light can change, while its frequency remains unchanged.",
+"option_explanations": {
+"A": "Frequency does not change when light crosses the boundary.",
+"B": "Speed and direction change, but wavelength also changes.",
+"C": "Frequency remains unchanged, so any option containing a frequency change is incorrect.",
+"D": "Speed, direction and wavelength change while frequency remains constant."
+},
+"exam_tip": "At a boundary between media, the frequency is fixed by the source."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 19,
+"correct_option": "B",
+"explanation": {
+"working": "From the diagram, i = 35.2° and r = 60°. Refractive index n = sin 60° / sin 35.2° ≈ 1.50. For the critical angle, sin c = 1/n, so c ≈ sin⁻¹(1/1.50) = 41.7°.",
+"correct_answer_explanation": "Using Snell's law first gives the refractive index of perspex, which can then be used to calculate its critical angle.",
+"option_explanations": {
+"A": "37.73° does not follow from the refractive index obtained from the diagram.",
+"B": "41.73° is consistent with a refractive index of about 1.50.",
+"C": "60.16° is too large for the critical angle of the material shown.",
+"D": "70.66° does not satisfy sin c = 1/n for the calculated refractive index."
+},
+"exam_tip": "First obtain the refractive index using Snell's law, then use sin c = 1/n."
+},
+"confidence": 0.98,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 20,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Increasing the focal length of the convex lens increases the image magnification for the arrangement considered, while lens diameter does not determine magnification.",
+"option_explanations": {
+"A": "Keeping the diameter unchanged while increasing focal length can increase the image size.",
+"B": "Increasing lens diameter mainly affects brightness, not image magnification.",
+"C": "Decreasing focal length would not produce the required increase in image size here.",
+"D": "Reducing the lens diameter does not increase magnification."
+},
+"exam_tip": "Separate properties that affect image size from those that mainly affect image brightness."
+},
+"confidence": 0.95,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 21,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Zero acceleration requires zero resultant force. Horizontally, thrust must equal drag, and vertically, lift must equal weight.",
+"option_explanations": {
+"A": "Both horizontal and vertical resultant forces would be non-zero.",
+"B": "The horizontal force would be forward because thrust exceeds drag.",
+"C": "The vertical force would be upward because lift exceeds weight.",
+"D": "T = D and L = W give zero resultant force in both directions."
+},
+"exam_tip": "For zero acceleration, balance the forces separately in the horizontal and vertical directions."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 22,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Increasing the load mass increases its weight. A greater total upward component of tension is then required, so the readings on both spring balances increase.",
+"option_explanations": {
+"A": "Changing one angle does not necessarily increase both spring-balance readings.",
+"B": "Changing the other angle alone does not guarantee both tensions increase.",
+"C": "A heavier load requires greater supporting tensions in both strings.",
+"D": "Changing string length alone does not necessarily increase the tension."
+},
+"exam_tip": "Ask what change increases the downward force that both strings must support."
+},
+"confidence": 0.98,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 23,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "A slingshot uses an elastic material that stretches when a force is applied and can obey Hooke's Law within its elastic limit.",
+"option_explanations": {
+"A": "The elastic bands stretch in response to force and can show extension proportional to force.",
+"B": "A hammer does not demonstrate elastic extension proportional to force.",
+"C": "A drill is not an example of Hooke's Law.",
+"D": "The object shown does not use elastic extension in the intended way."
+},
+"exam_tip": "Look for an object whose elastic extension changes when a pulling force is applied."
+},
+"confidence": 0.97,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 24,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Atmospheric pressure decreases with increasing altitude because there is less air above the observer. P is at a higher altitude than Q.",
+"option_explanations": {
+"A": "P is higher up the mountain, so its atmospheric pressure is lower, not higher.",
+"B": "The higher altitude at P gives a lower atmospheric pressure.",
+"C": "Q is at a lower altitude and therefore has higher atmospheric pressure than P.",
+"D": "Atmospheric pressure at Q is not zero."
+},
+"exam_tip": "Higher altitude means a smaller column of air above you."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 26,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "When more load is added, the ship's total weight increases. To float in equilibrium, it must displace a greater weight of water, producing a larger buoyant force.",
+"option_explanations": {
+"A": "For a floating ship, greater weight requires greater, not smaller, buoyant force.",
+"B": "The ship displaces more water when it carries a greater load.",
+"C": "Increasing the ship's weight increases the weight of water that must be displaced.",
+"D": "The ship itself does not need to decrease in volume."
+},
+"exam_tip": "For a floating object in equilibrium, buoyant force equals its total weight."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 27,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "A fast-moving train causes air beside it to move rapidly. According to Bernoulli's principle, higher air speed corresponds to lower pressure, which can pull a nearby person towards the train.",
+"option_explanations": {
+"A": "Bernoulli's principle explains the pressure decrease beside the fast-moving train.",
+"B": "Pascal's principle concerns pressure transmission in enclosed fluids.",
+"C": "Archimedes' principle concerns buoyancy.",
+"D": "Conservation of momentum is not the main principle explaining the pressure effect."
+},
+"exam_tip": "Relate high fluid speed to pressure using Bernoulli's principle."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 28,
+"correct_option": "A",
+"explanation": {
+"working": "From V = IR, R = V/I. On a graph of V against I, the gradient ΔV/ΔI equals R.",
+"correct_answer_explanation": "Resistance is determined from the gradient of the voltage-current graph.",
+"option_explanations": {
+"A": "The gradient of V against I gives the resistance.",
+"B": "Interpolation can estimate a value on the graph but does not directly define resistance.",
+"C": "The V-intercept is not the resistance for this graph.",
+"D": "The area under a V-I graph does not give resistance."
+},
+"exam_tip": "Rearrange Ohm's law into the form y = mx."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 29,
+"correct_option": "A",
+"explanation": {
+"working": "For a wire of the same material and length, R = ρL/A. A finer wire has a smaller cross-sectional area and therefore a larger resistance. Using H = I²Rt for the same current and time, more heat is produced.",
+"correct_answer_explanation": "A finer nichrome wire has greater resistance, increasing the heating effect under the conditions assumed in the question.",
+"option_explanations": {
+"A": "A finer wire has greater resistance and therefore a greater heating effect for the same current.",
+"B": "A shorter wire has lower resistance.",
+"C": "A thicker wire has a larger area and lower resistance.",
+"D": "Lamination is used for reducing eddy currents in magnetic cores, not for a heating element."
+},
+"exam_tip": "Use R = ρL/A to see how changing wire thickness affects resistance."
+},
+"confidence": 0.94,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 30,
+"correct_option": "D",
+"explanation": {
+"working": "For two identical cells in series: total e.m.f. = 2E and internal resistance = 2r. In parallel: total e.m.f. = E and internal resistance = r/2. Both therefore decrease.",
+"correct_answer_explanation": "Changing two identical cells from series to parallel decreases both their combined e.m.f. and their effective internal resistance.",
+"option_explanations": {
+"A": "Neither quantity increases when changing from series to parallel.",
+"B": "The internal resistance decreases, but the e.m.f. also decreases.",
+"C": "The internal resistance does not increase.",
+"D": "Both e.m.f. and internal resistance decrease."
+},
+"exam_tip": "Recall how identical cells combine differently in series and parallel."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 31,
+"correct_option": "D",
+"explanation": {
+"working": "Power = energy/time. 1500 W = 1500 J s⁻¹.",
+"correct_answer_explanation": "At its rated supply of 240 V, the iron uses 1500 J of electrical energy every second.",
+"option_explanations": {
+"A": "240 V is the rated potential difference, not an energy use of 240 J each second.",
+"B": "1500 J is an amount of energy; the power rating specifies that amount every second.",
+"C": "The 1500 W rating applies under the stated rated-voltage condition.",
+"D": "At 240 V, a 1500 W appliance converts 1500 J of energy each second."
+},
+"exam_tip": "One watt means one joule of energy transferred per second."
+},
+"confidence": 0.98,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 32,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "A catapult field is produced by the interaction between the magnetic field around a current-carrying conductor and the magnetic field of a permanent magnet.",
+"option_explanations": {
+"A": "The important interaction is between the two magnetic fields, not simply between the conductor and the magnet as objects.",
+"B": "Two permanent magnets do not represent the motor-effect arrangement described.",
+"C": "Two current-carrying conductors can exert forces on each other, but this is not the stated catapult-field arrangement.",
+"D": "The two magnetic fields interact to produce a resultant field and force on the conductor."
+},
+"exam_tip": "The motor effect involves the field of a current and an external magnetic field."
+},
+"confidence": 0.98,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 33,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Increasing the initial distance allows the falling magnet to gain more speed before entering the coil. The magnetic flux through the coil then changes more rapidly, producing a larger induced e.m.f. and galvanometer deflection.",
+"option_explanations": {
+"A": "A greater falling distance gives the magnet greater speed and a faster rate of change of magnetic flux.",
+"B": "A soft iron core is not a permanent magnet and would not provide the same changing magnetic field.",
+"C": "Reducing the number of turns reduces the induced e.m.f.",
+"D": "Reducing the coil diameter does not provide the intended increase in induced e.m.f."
+},
+"exam_tip": "Faraday's law says the induced e.m.f. increases when magnetic flux changes more rapidly."
+},
+"confidence": 0.97,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 34,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Placing the secondary coil closely over the primary improves magnetic flux linkage between the coils, reducing leakage of magnetic flux.",
+"option_explanations": {
+"A": "Thin copper wire has greater resistance; thick low-resistance wire is preferred to reduce heating loss.",
+"B": "A non-laminated core increases eddy-current losses.",
+"C": "Hard iron has greater hysteresis loss; soft iron is preferred.",
+"D": "Keeping the primary and secondary coils close together reduces magnetic flux leakage."
+},
+"exam_tip": "Match each transformer loss with the standard design feature used to reduce it."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 35,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The diode produces half-wave rectification, while the capacitor charges near each peak and discharges between peaks. This gives a smoothed but still rippled direct voltage.",
+"option_explanations": {
+"A": "The waveform shows capacitor charging and gradual discharge between rectified peaks.",
+"B": "This resembles full-wave rectification without the smoothing behaviour shown by the circuit.",
+"C": "This is unsmoothed half-wave rectification and ignores the capacitor.",
+"D": "A perfectly constant output is not produced because the capacitor discharges between peaks."
+},
+"exam_tip": "First determine the diode's rectified waveform, then consider how the capacitor smooths it."
+},
+"confidence": 0.97,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 36,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "A transistor uses a small base current to control a much larger collector current. Bulb P is in the base circuit, so it receives a smaller current and glows dimmer than bulb Q.",
+"option_explanations": {
+"A": "The collector current is relatively large in a transistor acting as a current amplifier.",
+"B": "The base current is small, making the bulb in the base circuit dimmer.",
+"C": "A high emitter current does not directly explain why bulb P is dimmer.",
+"D": "The correct transistor relationship is I_E = I_B + I_C, not I_B = I_E + I_C."
+},
+"exam_tip": "In a transistor amplifier, compare the small base current with the larger collector current."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 37,
+"correct_option": "A",
+"explanation": {
+"working": "Mass number: 238 = 234 + 4, so X must have mass number 4 and is an alpha particle. Atomic number: 92 = 92 + 2 + 2(-1), so each Y is a beta particle.",
+"correct_answer_explanation": "Conservation of nucleon number identifies X as an alpha particle, while conservation of proton number shows that the two Y particles are beta particles.",
+"option_explanations": {
+"A": "Alpha for X and beta for Y balances both mass number and atomic number.",
+"B": "A beta particle cannot account for the decrease of four in mass number.",
+"C": "Gamma radiation has no charge, so it cannot balance the atomic numbers.",
+"D": "This combination does not balance the mass number."
+},
+"exam_tip": "Balance mass number first, then balance proton number."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 38,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The equation shows a heavy uranium nucleus absorbing a neutron and splitting into two smaller nuclei, additional neutrons and energy. This is nuclear fission.",
+"option_explanations": {
+"A": "The equation shows one fission event; a chain reaction refers to repeated fissions caused by released neutrons.",
+"B": "Splitting a heavy nucleus into lighter nuclei is nuclear fission.",
+"C": "Nuclear fusion combines light nuclei rather than splitting a heavy nucleus.",
+"D": "This is an induced nuclear reaction, not ordinary radioactive decay."
+},
+"exam_tip": "Fission splits a heavy nucleus; fusion joins light nuclei."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 39,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Photoelectrons are electrons emitted from a metal surface when electromagnetic radiation of sufficiently high frequency shines on it.",
+"option_explanations": {
+"A": "Simply moving electrons at the surface does not define the photoelectric effect.",
+"B": "Electron emission caused by heating is thermionic emission, not photoelectric emission.",
+"C": "Reflection of light does not define photoelectron emission.",
+"D": "Photoelectrons are emitted when incident light has a sufficient frequency."
+},
+"exam_tip": "The photoelectric effect requires light with at least the threshold frequency."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 40,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "In Einstein's photoelectric equation, ½mv² represents the maximum kinetic energy of the emitted photoelectron.",
+"option_explanations": {
+"A": "W is the minimum energy, or work function, required to release an electron, not the maximum energy.",
+"B": "f represents the frequency of the incident light, not a frequency of energy produced by released electrons.",
+"C": "½mv² is the kinetic energy of the emitted electron.",
+"D": "hf is the energy of the incident photon, which is shared between the work function and electron kinetic energy."
+},
+"exam_tip": "Match each term in hf = W + ½mv² to its physical energy."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+}
+]
+}

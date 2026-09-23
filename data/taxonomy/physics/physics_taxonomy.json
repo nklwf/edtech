@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "subject": "physics",
+  "curriculum": "KSSM SPM Physics",
+  "categorisation_level": "chapter",
+  "sources": [
+    {
+      "form": 4,
+      "path": "data/taxonomy/physics/Physics Form 4.pdf",
+      "basis": "textbook contents pages"
+    },
+    {
+      "form": 5,
+      "path": "data/taxonomy/physics/Physics Form 5.pdf",
+      "basis": "textbook contents pages"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_id": "F4_C1",
+      "form": 4,
+      "chapter_number": 1,
+      "chapter": "Measurement",
+      "theme": "Elementary Physics"
+    },
+    {
+      "chapter_id": "F4_C2",
+      "form": 4,
+      "chapter_number": 2,
+      "chapter": "Force and Motion I",
+      "theme": "Newtonian Mechanics"
+    },
+    {
+      "chapter_id": "F4_C3",
+      "form": 4,
+      "chapter_number": 3,
+      "chapter": "Gravitation",
+      "theme": "Newtonian Mechanics"
+    },
+    {
+      "chapter_id": "F4_C4",
+      "form": 4,
+      "chapter_number": 4,
+      "chapter": "Heat",
+      "theme": "Heat"
+    },
+    {
+      "chapter_id": "F4_C5",
+      "form": 4,
+      "chapter_number": 5,
+      "chapter": "Waves",
+      "theme": "Waves, Light and Optics"
+    },
+    {
+      "chapter_id": "F4_C6",
+      "form": 4,
+      "chapter_number": 6,
+      "chapter": "Light and Optics",
+      "theme": "Waves, Light and Optics"
+    },
+    {
+      "chapter_id": "F5_C1",
+      "form": 5,
+      "chapter_number": 1,
+      "chapter": "Force and Motion II",
+      "theme": "Newtonian Mechanics"
+    },
+    {
+      "chapter_id": "F5_C2",
+      "form": 5,
+      "chapter_number": 2,
+      "chapter": "Pressure",
+      "theme": "Newtonian Mechanics"
+    },
+    {
+      "chapter_id": "F5_C3",
+      "form": 5,
+      "chapter_number": 3,
+      "chapter": "Electricity",
+      "theme": "Electricity and Electromagnetism"
+    },
+    {
+      "chapter_id": "F5_C4",
+      "form": 5,
+      "chapter_number": 4,
+      "chapter": "Electromagnetism",
+      "theme": "Electricity and Electromagnetism"
+    },
+    {
+      "chapter_id": "F5_C5",
+      "form": 5,
+      "chapter_number": 5,
+      "chapter": "Electronics",
+      "theme": "Applied Physics"
+    },
+    {
+      "chapter_id": "F5_C6",
+      "form": 5,
+      "chapter_number": 6,
+      "chapter": "Nuclear Physics",
+      "theme": "Modern Physics"
+    },
+    {
+      "chapter_id": "F5_C7",
+      "form": 5,
+      "chapter_number": 7,
+      "chapter": "Quantum Physics",
+      "theme": "Modern Physics"
+    }
+  ]
+}

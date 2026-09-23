@@ -1,0 +1,1128 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-09-01T09:19:09.126982+00:00",
+  "method": "manual_codex_visual_review_from_canonical_question_crops",
+  "source_id": "kl_2025",
+  "summary": {
+    "classified_user_accepted": 37,
+    "label_counts": {
+      "easy": 15,
+      "medium": 19,
+      "hard": 3
+    },
+    "total": 37
+  },
+  "items": [
+    {
+      "question_id": "physics_p1_kl_2025_q01",
+      "source_id": "kl_2025",
+      "question_number": 1,
+      "taxonomy": {
+        "chapter_id": "F4_C2",
+        "chapter": "Force and Motion I",
+        "form": 4,
+        "confidence": 0.56
+      },
+      "answer": {
+        "correct_option": "B",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "easy",
+        "score": 1,
+        "components": {
+          "concept_complexity": 0,
+          "reasoning_steps": 0,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 0,
+          "distractor_subtlety": 1
+        },
+        "confidence": 0.96,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q03",
+      "source_id": "kl_2025",
+      "question_number": 3,
+      "taxonomy": {
+        "chapter_id": "F5_C7",
+        "chapter": "Quantum Physics",
+        "form": 5,
+        "confidence": 0.56
+      },
+      "answer": {
+        "correct_option": "A",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "easy",
+        "score": 3,
+        "components": {
+          "concept_complexity": 1,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 1,
+          "distractor_subtlety": 0
+        },
+        "confidence": 0.92,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q04",
+      "source_id": "kl_2025",
+      "question_number": 4,
+      "taxonomy": {
+        "chapter_id": "F5_C7",
+        "chapter": "Quantum Physics",
+        "form": 5,
+        "confidence": 0.56
+      },
+      "answer": {
+        "correct_option": "D",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "medium",
+        "score": 5,
+        "components": {
+          "concept_complexity": 1,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 2,
+          "distractor_subtlety": 1
+        },
+        "confidence": 0.9,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q05",
+      "source_id": "kl_2025",
+      "question_number": 5,
+      "taxonomy": {
+        "chapter_id": "F5_C3",
+        "chapter": "Electricity",
+        "form": 5,
+        "confidence": 0.48
+      },
+      "answer": {
+        "correct_option": "A",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "easy",
+        "score": 2,
+        "components": {
+          "concept_complexity": 0,
+          "reasoning_steps": 0,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 1,
+          "distractor_subtlety": 1
+        },
+        "confidence": 0.94,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q06",
+      "source_id": "kl_2025",
+      "question_number": 6,
+      "taxonomy": {
+        "chapter_id": "F4_C2",
+        "chapter": "Force and Motion I",
+        "form": 4,
+        "confidence": 0.9
+      },
+      "answer": {
+        "correct_option": "B",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "medium",
+        "score": 4,
+        "components": {
+          "concept_complexity": 1,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 1,
+          "distractor_subtlety": 1
+        },
+        "confidence": 0.9,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q07",
+      "source_id": "kl_2025",
+      "question_number": 7,
+      "taxonomy": {
+        "chapter_id": "F5_C3",
+        "chapter": "Electricity",
+        "form": 5,
+        "confidence": 0.48
+      },
+      "answer": {
+        "correct_option": "C",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "easy",
+        "score": 3,
+        "components": {
+          "concept_complexity": 1,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 0,
+          "distractor_subtlety": 1
+        },
+        "confidence": 0.9,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q08",
+      "source_id": "kl_2025",
+      "question_number": 8,
+      "taxonomy": {
+        "chapter_id": "F5_C7",
+        "chapter": "Quantum Physics",
+        "form": 5,
+        "confidence": 0.56
+      },
+      "answer": {
+        "correct_option": "B",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "medium",
+        "score": 4,
+        "components": {
+          "concept_complexity": 1,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 0,
+          "distractor_subtlety": 2
+        },
+        "confidence": 0.88,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q09",
+      "source_id": "kl_2025",
+      "question_number": 9,
+      "taxonomy": {
+        "chapter_id": "F4_C2",
+        "chapter": "Force and Motion I",
+        "form": 4,
+        "confidence": 0.68
+      },
+      "answer": {
+        "correct_option": "C",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "medium",
+        "score": 4,
+        "components": {
+          "concept_complexity": 1,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 1,
+          "interpretation_burden": 0,
+          "distractor_subtlety": 1
+        },
+        "confidence": 0.82,
+        "review_note": "User accepted proposed difficulty verdict.",
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q10",
+      "source_id": "kl_2025",
+      "question_number": 10,
+      "taxonomy": {
+        "chapter_id": "F5_C7",
+        "chapter": "Quantum Physics",
+        "form": 5,
+        "confidence": 0.59
+      },
+      "answer": {
+        "correct_option": "D",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "easy",
+        "score": 3,
+        "components": {
+          "concept_complexity": 1,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 0,
+          "distractor_subtlety": 1
+        },
+        "confidence": 0.9,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q11",
+      "source_id": "kl_2025",
+      "question_number": 11,
+      "taxonomy": {
+        "chapter_id": "F4_C2",
+        "chapter": "Force and Motion I",
+        "form": 4,
+        "confidence": 0.48
+      },
+      "answer": {
+        "correct_option": "C",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "easy",
+        "score": 3,
+        "components": {
+          "concept_complexity": 1,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 1,
+          "interpretation_burden": 0,
+          "distractor_subtlety": 0
+        },
+        "confidence": 0.94,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q12",
+      "source_id": "kl_2025",
+      "question_number": 12,
+      "taxonomy": {
+        "chapter_id": "F4_C4",
+        "chapter": "Heat",
+        "form": 4,
+        "confidence": 0.9
+      },
+      "answer": {
+        "correct_option": "B",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "easy",
+        "score": 3,
+        "components": {
+          "concept_complexity": 1,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 1,
+          "distractor_subtlety": 0
+        },
+        "confidence": 0.92,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q13",
+      "source_id": "kl_2025",
+      "question_number": 13,
+      "taxonomy": {
+        "chapter_id": "F4_C2",
+        "chapter": "Force and Motion I",
+        "form": 4,
+        "confidence": 0.56
+      },
+      "answer": {
+        "correct_option": "C",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "medium",
+        "score": 5,
+        "components": {
+          "concept_complexity": 1,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 2,
+          "interpretation_burden": 0,
+          "distractor_subtlety": 1
+        },
+        "confidence": 0.92,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q14",
+      "source_id": "kl_2025",
+      "question_number": 14,
+      "taxonomy": {
+        "chapter_id": "F4_C5",
+        "chapter": "Waves",
+        "form": 4,
+        "confidence": 0.65
+      },
+      "answer": {
+        "correct_option": "C",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "easy",
+        "score": 2,
+        "components": {
+          "concept_complexity": 0,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 1,
+          "distractor_subtlety": 0
+        },
+        "confidence": 0.94,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q16",
+      "source_id": "kl_2025",
+      "question_number": 16,
+      "taxonomy": {
+        "chapter_id": "F4_C5",
+        "chapter": "Waves",
+        "form": 4,
+        "confidence": 0.65
+      },
+      "answer": {
+        "correct_option": "B",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "medium",
+        "score": 5,
+        "components": {
+          "concept_complexity": 1,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 2,
+          "distractor_subtlety": 1
+        },
+        "confidence": 0.9,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q17",
+      "source_id": "kl_2025",
+      "question_number": 17,
+      "taxonomy": {
+        "chapter_id": "F4_C6",
+        "chapter": "Light and Optics",
+        "form": 4,
+        "confidence": 0.81
+      },
+      "answer": {
+        "correct_option": "A",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "medium",
+        "score": 5,
+        "components": {
+          "concept_complexity": 1,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 2,
+          "interpretation_burden": 1,
+          "distractor_subtlety": 0
+        },
+        "confidence": 0.92,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q18",
+      "source_id": "kl_2025",
+      "question_number": 18,
+      "taxonomy": {
+        "chapter_id": "F4_C6",
+        "chapter": "Light and Optics",
+        "form": 4,
+        "confidence": 0.65
+      },
+      "answer": {
+        "correct_option": "D",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "easy",
+        "score": 2,
+        "components": {
+          "concept_complexity": 0,
+          "reasoning_steps": 0,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 1,
+          "distractor_subtlety": 1
+        },
+        "confidence": 0.94,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q19",
+      "source_id": "kl_2025",
+      "question_number": 19,
+      "taxonomy": {
+        "chapter_id": "F4_C2",
+        "chapter": "Force and Motion I",
+        "form": 4,
+        "confidence": 0.56
+      },
+      "answer": {
+        "correct_option": "B",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "medium",
+        "score": 6,
+        "components": {
+          "concept_complexity": 1,
+          "reasoning_steps": 2,
+          "mathematical_complexity": 2,
+          "interpretation_burden": 0,
+          "distractor_subtlety": 1
+        },
+        "confidence": 0.88,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q20",
+      "source_id": "kl_2025",
+      "question_number": 20,
+      "taxonomy": {
+        "chapter_id": "F5_C5",
+        "chapter": "Electronics",
+        "form": 5,
+        "confidence": 0.79
+      },
+      "answer": {
+        "correct_option": "C",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "easy",
+        "score": 3,
+        "components": {
+          "concept_complexity": 1,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 0,
+          "distractor_subtlety": 1
+        },
+        "confidence": 0.9,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q21",
+      "source_id": "kl_2025",
+      "question_number": 21,
+      "taxonomy": {
+        "chapter_id": "F5_C1",
+        "chapter": "Force and Motion II",
+        "form": 5,
+        "confidence": 0.65
+      },
+      "answer": {
+        "correct_option": "C",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "medium",
+        "score": 5,
+        "components": {
+          "concept_complexity": 1,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 2,
+          "distractor_subtlety": 1
+        },
+        "confidence": 0.9,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q23",
+      "source_id": "kl_2025",
+      "question_number": 23,
+      "taxonomy": {
+        "chapter_id": "F4_C2",
+        "chapter": "Force and Motion I",
+        "form": 4,
+        "confidence": 0.63
+      },
+      "answer": {
+        "correct_option": "B",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "hard",
+        "score": 8,
+        "components": {
+          "concept_complexity": 2,
+          "reasoning_steps": 2,
+          "mathematical_complexity": 1,
+          "interpretation_burden": 2,
+          "distractor_subtlety": 1
+        },
+        "confidence": 0.84,
+        "review_note": "User accepted proposed difficulty verdict.",
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q24",
+      "source_id": "kl_2025",
+      "question_number": 24,
+      "taxonomy": {
+        "chapter_id": "F5_C1",
+        "chapter": "Force and Motion II",
+        "form": 5,
+        "confidence": 0.73
+      },
+      "answer": {
+        "correct_option": "A",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "medium",
+        "score": 5,
+        "components": {
+          "concept_complexity": 1,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 2,
+          "distractor_subtlety": 1
+        },
+        "confidence": 0.9,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q25",
+      "source_id": "kl_2025",
+      "question_number": 25,
+      "taxonomy": {
+        "chapter_id": "F5_C2",
+        "chapter": "Pressure",
+        "form": 5,
+        "confidence": 0.81
+      },
+      "answer": {
+        "correct_option": "C",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "medium",
+        "score": 5,
+        "components": {
+          "concept_complexity": 1,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 1,
+          "interpretation_burden": 1,
+          "distractor_subtlety": 1
+        },
+        "confidence": 0.92,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q26",
+      "source_id": "kl_2025",
+      "question_number": 26,
+      "taxonomy": {
+        "chapter_id": "F4_C4",
+        "chapter": "Heat",
+        "form": 4,
+        "confidence": 0.51
+      },
+      "answer": {
+        "correct_option": "A",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "medium",
+        "score": 5,
+        "components": {
+          "concept_complexity": 1,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 1,
+          "distractor_subtlety": 2
+        },
+        "confidence": 0.88,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q27",
+      "source_id": "kl_2025",
+      "question_number": 27,
+      "taxonomy": {
+        "chapter_id": "F5_C2",
+        "chapter": "Pressure",
+        "form": 5,
+        "confidence": 0.7
+      },
+      "answer": {
+        "correct_option": "B",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "medium",
+        "score": 4,
+        "components": {
+          "concept_complexity": 1,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 1,
+          "distractor_subtlety": 1
+        },
+        "confidence": 0.9,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q28",
+      "source_id": "kl_2025",
+      "question_number": 28,
+      "taxonomy": {
+        "chapter_id": "F4_C2",
+        "chapter": "Force and Motion I",
+        "form": 4,
+        "confidence": 0.51
+      },
+      "answer": {
+        "correct_option": "C",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "easy",
+        "score": 3,
+        "components": {
+          "concept_complexity": 0,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 0,
+          "distractor_subtlety": 2
+        },
+        "confidence": 0.9,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q29",
+      "source_id": "kl_2025",
+      "question_number": 29,
+      "taxonomy": {
+        "chapter_id": "F5_C3",
+        "chapter": "Electricity",
+        "form": 5,
+        "confidence": 0.59
+      },
+      "answer": {
+        "correct_option": "D",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "medium",
+        "score": 5,
+        "components": {
+          "concept_complexity": 1,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 2,
+          "distractor_subtlety": 1
+        },
+        "confidence": 0.9,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q30",
+      "source_id": "kl_2025",
+      "question_number": 30,
+      "taxonomy": {
+        "chapter_id": "F5_C3",
+        "chapter": "Electricity",
+        "form": 5,
+        "confidence": 0.9
+      },
+      "answer": {
+        "correct_option": "A",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "easy",
+        "score": 3,
+        "components": {
+          "concept_complexity": 0,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 2,
+          "distractor_subtlety": 0
+        },
+        "confidence": 0.94,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q31",
+      "source_id": "kl_2025",
+      "question_number": 31,
+      "taxonomy": {
+        "chapter_id": "F5_C3",
+        "chapter": "Electricity",
+        "form": 5,
+        "confidence": 0.9
+      },
+      "answer": {
+        "correct_option": "C",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "hard",
+        "score": 8,
+        "components": {
+          "concept_complexity": 2,
+          "reasoning_steps": 2,
+          "mathematical_complexity": 2,
+          "interpretation_burden": 1,
+          "distractor_subtlety": 1
+        },
+        "confidence": 0.9,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q32",
+      "source_id": "kl_2025",
+      "question_number": 32,
+      "taxonomy": {
+        "chapter_id": "F5_C3",
+        "chapter": "Electricity",
+        "form": 5,
+        "confidence": 0.54
+      },
+      "answer": {
+        "correct_option": "B",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "medium",
+        "score": 5,
+        "components": {
+          "concept_complexity": 1,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 2,
+          "distractor_subtlety": 1
+        },
+        "confidence": 0.9,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q33",
+      "source_id": "kl_2025",
+      "question_number": 33,
+      "taxonomy": {
+        "chapter_id": "F4_C2",
+        "chapter": "Force and Motion I",
+        "form": 4,
+        "confidence": 0.56
+      },
+      "answer": {
+        "correct_option": "C",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "easy",
+        "score": 3,
+        "components": {
+          "concept_complexity": 0,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 1,
+          "distractor_subtlety": 1
+        },
+        "confidence": 0.92,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q34",
+      "source_id": "kl_2025",
+      "question_number": 34,
+      "taxonomy": {
+        "chapter_id": "F5_C3",
+        "chapter": "Electricity",
+        "form": 5,
+        "confidence": 0.62
+      },
+      "answer": {
+        "correct_option": "B",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "medium",
+        "score": 4,
+        "components": {
+          "concept_complexity": 1,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 1,
+          "interpretation_burden": 1,
+          "distractor_subtlety": 0
+        },
+        "confidence": 0.92,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q35",
+      "source_id": "kl_2025",
+      "question_number": 35,
+      "taxonomy": {
+        "chapter_id": "F5_C3",
+        "chapter": "Electricity",
+        "form": 5,
+        "confidence": 0.68
+      },
+      "answer": {
+        "correct_option": "C",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "hard",
+        "score": 10,
+        "components": {
+          "concept_complexity": 2,
+          "reasoning_steps": 2,
+          "mathematical_complexity": 2,
+          "interpretation_burden": 2,
+          "distractor_subtlety": 2
+        },
+        "confidence": 0.86,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q36",
+      "source_id": "kl_2025",
+      "question_number": 36,
+      "taxonomy": {
+        "chapter_id": "F5_C6",
+        "chapter": "Nuclear Physics",
+        "form": 5,
+        "confidence": 0.79
+      },
+      "answer": {
+        "correct_option": "A",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "easy",
+        "score": 2,
+        "components": {
+          "concept_complexity": 0,
+          "reasoning_steps": 0,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 1,
+          "distractor_subtlety": 1
+        },
+        "confidence": 0.96,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q37",
+      "source_id": "kl_2025",
+      "question_number": 37,
+      "taxonomy": {
+        "chapter_id": "F5_C6",
+        "chapter": "Nuclear Physics",
+        "form": 5,
+        "confidence": 0.73
+      },
+      "answer": {
+        "correct_option": "B",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "medium",
+        "score": 5,
+        "components": {
+          "concept_complexity": 1,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 1,
+          "distractor_subtlety": 2
+        },
+        "confidence": 0.88,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q38",
+      "source_id": "kl_2025",
+      "question_number": 38,
+      "taxonomy": {
+        "chapter_id": "F5_C6",
+        "chapter": "Nuclear Physics",
+        "form": 5,
+        "confidence": 0.68
+      },
+      "answer": {
+        "correct_option": "A",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "easy",
+        "score": 3,
+        "components": {
+          "concept_complexity": 0,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 1,
+          "distractor_subtlety": 1
+        },
+        "confidence": 0.92,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q39",
+      "source_id": "kl_2025",
+      "question_number": 39,
+      "taxonomy": {
+        "chapter_id": "F5_C7",
+        "chapter": "Quantum Physics",
+        "form": 5,
+        "confidence": 0.79
+      },
+      "answer": {
+        "correct_option": "C",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "medium",
+        "score": 6,
+        "components": {
+          "concept_complexity": 2,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 2,
+          "distractor_subtlety": 1
+        },
+        "confidence": 0.8,
+        "review_note": "User accepted proposed difficulty verdict.",
+        "classified_by": "manual_codex_visual_review"
+      }
+    },
+    {
+      "question_id": "physics_p1_kl_2025_q40",
+      "source_id": "kl_2025",
+      "question_number": 40,
+      "taxonomy": {
+        "chapter_id": "F4_C5",
+        "chapter": "Waves",
+        "form": 4,
+        "confidence": 0.73
+      },
+      "answer": {
+        "correct_option": "C",
+        "verified": true
+      },
+      "status": "classified_user_accepted",
+      "difficulty": {
+        "label": "medium",
+        "score": 5,
+        "components": {
+          "concept_complexity": 1,
+          "reasoning_steps": 1,
+          "mathematical_complexity": 0,
+          "interpretation_burden": 2,
+          "distractor_subtlety": 1
+        },
+        "confidence": 0.9,
+        "review_note": null,
+        "classified_by": "manual_codex_visual_review"
+      }
+    }
+  ],
+  "updated_at": "2026-09-04T07:46:56.107309+00:00"
+}

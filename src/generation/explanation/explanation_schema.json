@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SPM Physics Source Paper Explanation Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["source_id", "subject", "paper", "language", "questions"],
+  "properties": {
+    "source_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subject": {
+      "type": "string",
+      "const": "physics"
+    },
+    "paper": {
+      "type": "integer",
+      "const": 1
+    },
+    "language": {
+      "type": "string",
+      "enum": ["english"]
+    },
+    "questions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["question_number", "correct_option", "explanation", "confidence", "needs_review", "review_note"],
+        "properties": {
+          "question_number": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 40
+          },
+          "correct_option": {
+            "type": "string",
+            "enum": ["A", "B", "C", "D"]
+          },
+          "explanation": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["working", "correct_answer_explanation", "option_explanations", "exam_tip"],
+            "properties": {
+              "working": {
+                "type": ["string", "null"]
+              },
+              "correct_answer_explanation": {
+                "type": "string",
+                "minLength": 20
+              },
+              "option_explanations": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["A", "B", "C", "D"],
+                "properties": {
+                  "A": { "type": ["string", "null"], "minLength": 5 },
+                  "B": { "type": ["string", "null"], "minLength": 5 },
+                  "C": { "type": ["string", "null"], "minLength": 5 },
+                  "D": { "type": ["string", "null"], "minLength": 5 }
+                }
+              },
+              "exam_tip": {
+                "type": "string",
+                "minLength": 10
+              }
+            }
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "needs_review": {
+            "type": "boolean"
+          },
+          "review_note": {
+            "type": ["string", "null"]
+          }
+        }
+      }
+    }
+  }
+}

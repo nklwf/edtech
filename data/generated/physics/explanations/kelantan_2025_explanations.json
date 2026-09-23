@@ -1,0 +1,620 @@
+{
+"source_id": "kelantan_2025",
+"subject": "physics",
+"paper": 1,
+"language": "english",
+"questions": [
+{
+"question_number": 1,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The answer source identifies period as the derived quantity.",
+"option_explanations": {
+"A": "Length is one of the seven SI base quantities.",
+"B": "Period is measured as a time interval and is also related to frequency by T = 1/f.",
+"C": "Electric current is an SI base quantity.",
+"D": "Luminous intensity is an SI base quantity."
+},
+"exam_tip": "Recall the seven named SI base quantities before checking which option falls outside that list."
+},
+"confidence": 0.78,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 2,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The V-I graph is a straight line with a negative gradient, so V decreases linearly as I increases.",
+"option_explanations": {
+"A": "Direct proportionality would require a straight line through the origin with positive gradient.",
+"B": "Inverse proportionality would produce a curved graph rather than a straight line.",
+"C": "The graph does not show V increasing with I.",
+"D": "The straight downward-sloping line shows that V decreases linearly with I."
+},
+"exam_tip": "Look at both the direction and shape of the graph: straight lines indicate linear relationships."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 3,
+"correct_option": "C",
+"explanation": {
+"working": "Velocity = displacement / time.",
+"correct_answer_explanation": "Displacement divided by time gives velocity.",
+"option_explanations": {
+"A": "Speed is distance divided by time, not displacement divided by time.",
+"B": "Distance is a length quantity and is not obtained from displacement divided by time.",
+"C": "Velocity is displacement per unit time.",
+"D": "Acceleration is change of velocity per unit time."
+},
+"exam_tip": "Distinguish between distance and displacement when deciding between speed and velocity."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 4,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Water is forced rapidly downwards through the nozzle, and the reaction force on the rocket acts upwards. This is an application of Newton's Third Law.",
+"option_explanations": {
+"A": "The downward force on the expelled water is accompanied by an upward reaction force on the rocket.",
+"B": "The rocket does not move upwards simply because its mass is less than the mass of water.",
+"C": "Reducing the water mass is not the direct cause of the upward thrust.",
+"D": "The force from the expelled water acts upwards on the rocket, not downwards."
+},
+"exam_tip": "Identify the action-reaction pair between the rocket and the water leaving the nozzle."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 5,
+"correct_option": "A",
+"explanation": {
+"working": "Resultant force = 120 - 15 = 105 N. Using F = ma, a = 105 / 60 = 1.75 m s^-2.",
+"correct_answer_explanation": "After subtracting the opposing frictional force, the trolley has a resultant force of 105 N, giving an acceleration of 1.75 m s^-2.",
+"option_explanations": {
+"A": "1.75 m s^-2 follows from a = 105/60.",
+"B": "2.00 m s^-2 would incorrectly ignore the frictional force.",
+"C": "2.25 m s^-2 is greater than the acceleration produced by the stated resultant force.",
+"D": "3.00 m s^-2 does not satisfy F = ma for the given forces."
+},
+"exam_tip": "Find the resultant horizontal force before applying Newton's Second Law."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 7,
+"correct_option": "A",
+"explanation": {
+"working": "g = GM/r^2, so r = sqrt(GM/g). r ≈ 6.67 × 10^6 m. Height h = r - R = 6.67 × 10^6 - 6.37 × 10^6 ≈ 3.00 × 10^5 m = 300 km.",
+"correct_answer_explanation": "The distance calculated from the Earth's centre must be reduced by the Earth's radius to obtain the satellite's height above the surface.",
+"option_explanations": {
+"A": "300 km agrees with the calculation.",
+"B": "480 km gives a gravitational acceleration lower than the stated value.",
+"C": "1200 km is much too high for g = 8.95 m s^-2.",
+"D": "6671 km is approximately the distance from the Earth's centre, not the height above its surface."
+},
+"exam_tip": "The gravitational formula uses distance from the Earth's centre, not altitude above its surface."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 8,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Kepler's Third Law states that the square of a planet's orbital period is directly proportional to the cube of its orbital radius.",
+"option_explanations": {
+"A": "Kepler's First Law describes planetary orbits as ellipses with the Sun at one focus.",
+"B": "Kepler's Second Law states that equal areas are swept out in equal times.",
+"C": "The relationship T^2 proportional to r^3 is Kepler's Third Law.",
+"D": "Newton's law describes gravitational force rather than this period-radius relationship."
+},
+"exam_tip": "Remember the sequence: orbit shape, equal areas, then the period-radius relationship."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 9,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "A geostationary satellite must have an orbital period equal to the Earth's rotational period, approximately 24 hours.",
+"option_explanations": {
+"A": "The orbital radius is fixed by the required orbital period, not by the physical size of the satellite.",
+"B": "A geostationary satellite remains above the same point on the equator rather than having an orbit that changes with latitude.",
+"C": "Its orbital period is equal to the Earth's rotational period.",
+"D": "Its orbital period cannot be longer than the Earth's rotational period if it is to remain geostationary."
+},
+"exam_tip": "Ask what condition allows the satellite to remain above the same location on Earth."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 10,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "At thermal equilibrium, the net heat transfer between the patient's body and the thermometer is zero.",
+"option_explanations": {
+"A": "Heat does not continue to transfer at a greater rate from the patient's body once equilibrium is reached.",
+"B": "At equilibrium, there is no net heat transfer between the two objects.",
+"C": "This describes the process of approaching equilibrium rather than the equilibrium state itself.",
+"D": "Equal temperature and no net heat transfer also describe thermal equilibrium."
+},
+"exam_tip": "Think about what happens to net heat transfer once both objects reach the same temperature."
+},
+"confidence": 0.88,
+"needs_review": true,
+"review_note": "The answer source gives B, which is physically correct. However, option D also states the standard thermal-equilibrium condition of equal temperature and no net heat transfer."
+},
+{
+"question_number": 11,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Sea water has a higher specific heat capacity than land, so land heats more quickly during the day. Warm air above the land rises and cooler air from the sea moves towards the land, forming a sea breeze.",
+"option_explanations": {
+"A": "During the day, land generally becomes warmer than the sea.",
+"B": "The key difference is not that cold air intrinsically moves faster than hot air.",
+"C": "Sea water has a higher specific heat capacity and heats more slowly than land.",
+"D": "Warm air above the land becomes less dense, not more dense, than the cooler air over the sea."
+},
+"exam_tip": "Compare how quickly land and water heat when they receive similar amounts of solar energy."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 12,
+"correct_option": "D",
+"explanation": {
+"working": "Q = mL. L = 2,448,000 / 0.900 = 2.72 × 10^6 J kg^-1.",
+"correct_answer_explanation": "The specific latent heat is the energy required per kilogram for the change of state.",
+"option_explanations": {
+"A": "2.72 × 10^3 J kg^-1 is three orders of magnitude too small.",
+"B": "2.72 × 10^4 J kg^-1 is too small.",
+"C": "2.72 × 10^5 J kg^-1 is still too small.",
+"D": "2.72 × 10^6 J kg^-1 follows from Q/m."
+},
+"exam_tip": "Convert the mass from grams to kilograms before using Q = mL."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 13,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "At resonance, the frequency of the external driving force equals the natural frequency of the system, producing maximum oscillation amplitude.",
+"option_explanations": {
+"A": "The natural frequency is relevant, but resonance is characterised by maximum amplitude rather than maximum force.",
+"B": "The system does not oscillate at zero frequency during resonance.",
+"C": "Maximum amplitude is correct, but the frequency is not zero.",
+"D": "The system oscillates at its natural frequency with maximum amplitude."
+},
+"exam_tip": "Resonance occurs when the driving frequency matches the natural frequency."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 14,
+"correct_option": "B",
+"explanation": {
+"working": "Amplitude = 6 cm. The distance between two consecutive crests is 2 cm, so wavelength = 2 cm.",
+"correct_answer_explanation": "Amplitude is measured from the equilibrium position to a crest, while wavelength is the distance between two points in the same phase.",
+"option_explanations": {
+"A": "The amplitude is correct but the wavelength is not 1 cm.",
+"B": "Amplitude 6 cm and wavelength 2 cm match the graph.",
+"C": "12 cm is the crest-to-trough distance, not the amplitude.",
+"D": "The amplitude is not 12 cm."
+},
+"exam_tip": "Do not confuse amplitude with the full crest-to-trough height."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 15,
+"correct_option": "D",
+"explanation": {
+"working": "Both pulses are upward. When they completely overlap at R, resultant amplitude = x + 2x = 3x.",
+"correct_answer_explanation": "The two upward pulses undergo constructive superposition, so their amplitudes add.",
+"option_explanations": {
+"A": "Half x does not result from adding the two displacements.",
+"B": "x ignores the contribution of one of the waves.",
+"C": "2x is only the amplitude of the larger pulse.",
+"D": "The resultant amplitude is x + 2x = 3x."
+},
+"exam_tip": "For constructive interference, add the instantaneous displacements of the two waves."
+},
+"confidence": 0.98,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 17,
+"correct_option": "C",
+"explanation": {
+"working": "n_water sin theta1 = n_air sin theta2. 1.33 sin 40° = 1.00 sin theta2. Therefore theta2 ≈ 58.75°.",
+"correct_answer_explanation": "Light travels from water into air and bends away from the normal. Snell's law gives an angle of refraction of about 58.75°.",
+"option_explanations": {
+"A": "28.90° would represent bending towards the normal rather than away from it.",
+"B": "40.00° would mean no change in direction.",
+"C": "58.75° satisfies Snell's law.",
+"D": "62.05° is larger than the value obtained from the given refractive indices."
+},
+"exam_tip": "When light travels from a denser optical medium to a less dense medium, it bends away from the normal."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 18,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Total internal reflection can only occur when light travels from a medium of higher optical density to one of lower optical density and the angle of incidence exceeds the critical angle.",
+"option_explanations": {
+"A": "The angle of incidence must be greater than, not less than, the critical angle.",
+"B": "At the critical angle, the refracted ray travels along the boundary rather than undergoing total internal reflection.",
+"C": "Total internal reflection cannot occur when light travels from lower to higher optical density.",
+"D": "Travelling from higher to lower optical density is one of the required conditions."
+},
+"exam_tip": "Two conditions are needed: the correct direction between media and an incidence angle above the critical angle."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 20,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Parallel rays incident on a concave mirror are reflected so that they converge at the principal focus in front of the mirror.",
+"option_explanations": {
+"A": "The reflected rays converge correctly in front of the concave mirror.",
+"B": "The reflected-ray directions shown do not follow the correct behaviour of the curved mirror.",
+"C": "The rays are not reflected in the correct directions.",
+"D": "The reflected rays shown do not meet at the correct focal position."
+},
+"exam_tip": "Parallel rays striking a concave mirror should pass through the principal focus after reflection."
+},
+"confidence": 0.96,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 21,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The motorcycle is accelerating, so its resultant force is not zero and it is not in force equilibrium. Therefore statements I and III are correct.",
+"option_explanations": {
+"A": "Statement II is false because thrust must exceed the total opposing forces during forward acceleration.",
+"B": "Statements I and III are both correct for an accelerating motorcycle.",
+"C": "Statement IV is false because opposing forces cannot exceed thrust during forward acceleration.",
+"D": "Statement IV is false, so III and IV cannot both be correct."
+},
+"exam_tip": "Acceleration immediately tells you that the resultant force is non-zero."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 22,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Resolution of forces is the process of splitting a single force into component forces, usually along chosen perpendicular directions.",
+"option_explanations": {
+"A": "This correctly defines resolving one force into components.",
+"B": "Several forces acting like one force describes a resultant force, not resolution.",
+"C": "Combining one force into components is incorrectly worded because the process is separation, not combination.",
+"D": "Combining several forces into one gives the resultant force."
+},
+"exam_tip": "Resolution means splitting; resultant means combining."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 23,
+"correct_option": "B",
+"explanation": {
+"working": "Hooke's Law gives F = kx within the elastic limit.",
+"correct_answer_explanation": "Force is directly proportional to extension, so the F-x graph is a straight line through the origin.",
+"option_explanations": {
+"A": "A non-zero force at zero extension does not represent F = kx.",
+"B": "A straight line through the origin correctly represents direct proportionality.",
+"C": "The curved graph does not show direct proportionality.",
+"D": "The increasing curvature does not obey Hooke's Law."
+},
+"exam_tip": "Direct proportionality produces a straight line through the origin."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 24,
+"correct_option": "C",
+"explanation": {
+"working": "Liquid pressure p = rho g h.",
+"correct_answer_explanation": "The lower holes produce water jets that travel farther because liquid pressure increases with depth.",
+"option_explanations": {
+"A": "The experiment does not vary the total volume of liquid independently.",
+"B": "The density of the water is the same at all holes.",
+"C": "The differing jet distances demonstrate that pressure increases with liquid depth.",
+"D": "Gravitational acceleration is effectively constant throughout the experiment."
+},
+"exam_tip": "In the same liquid at the same place, pressure changes mainly because of depth."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 25,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "At the mercury free surface, pressure equals atmospheric pressure. Point D lies below that level, so the pressure there is greater than atmospheric pressure.",
+"option_explanations": {
+"A": "Pressure near the top of the mercury column is much lower than atmospheric pressure.",
+"B": "Point B is still above the level at which the mercury pressure equals atmospheric pressure.",
+"C": "At the level of the reservoir surface, the pressure is approximately atmospheric pressure.",
+"D": "Below the free surface, the mercury pressure exceeds atmospheric pressure."
+},
+"exam_tip": "Pressure in a liquid increases as vertical depth increases."
+},
+"confidence": 0.98,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 27,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "A floating ship is supported by an upward buoyant force equal to the weight of the displaced sea water, as described by Archimedes' principle.",
+"option_explanations": {
+"A": "Pascal's principle concerns pressure transmission in an enclosed fluid.",
+"B": "Bernoulli's principle relates fluid speed to pressure.",
+"C": "Archimedes' principle explains the buoyant force supporting the ship.",
+"D": "Conservation of momentum is not the principle responsible for flotation."
+},
+"exam_tip": "Think about the upward force exerted by a fluid on an immersed object."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 28,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Increasing the E.H.T. voltage increases the electric field strength between the plates, producing a greater electric force on the charged ball and increasing its oscillation frequency.",
+"option_explanations": {
+"A": "Increasing string length would generally increase the time of motion rather than increase frequency.",
+"B": "Increasing the ball's mass makes it harder to accelerate.",
+"C": "Increasing plate separation weakens the electric field for the same voltage.",
+"D": "Increasing the E.H.T. voltage strengthens the electric field and increases the oscillation frequency."
+},
+"exam_tip": "For parallel plates, electric field strength increases when the potential difference increases."
+},
+"confidence": 0.98,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 29,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Coiling the tungsten filament allows a long, thin wire to fit into a small space, giving a higher resistance and producing substantial heating.",
+"option_explanations": {
+"A": "Increasing current is not the direct purpose of coiling the filament.",
+"B": "The power depends on the complete electrical conditions, not simply the coil shape.",
+"C": "The long, thin tungsten filament provides high resistance and therefore strong heating.",
+"D": "The supply potential difference is set by the source and is not increased by coiling the wire."
+},
+"exam_tip": "A lamp filament is designed to have high resistance so that electrical energy is converted efficiently into heat and light."
+},
+"confidence": 0.96,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 30,
+"correct_option": "B",
+"explanation": {
+"working": "750 W = 750 J s^-1.",
+"correct_answer_explanation": "The label means that when the rice cooker operates at its rated voltage of 240 V, it converts 750 J of electrical energy every second.",
+"option_explanations": {
+"A": "240 is the rated voltage, not the energy used each second.",
+"B": "750 W means 750 J of energy per second at the rated 240 V supply.",
+"C": "The cooker does not use only 240 J per minute.",
+"D": "750 J per minute would correspond to a much smaller power than 750 W."
+},
+"exam_tip": "Remember that 1 watt is equal to 1 joule per second."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 31,
+"correct_option": "D",
+"explanation": {
+"working": "The magnetic field is from the north pole on the right towards the south pole on the left. The current is out of the page. Fleming's Left-Hand Rule gives a downward force.",
+"correct_answer_explanation": "The conductor moves downward because of the magnetic force produced by the interaction between its current and the magnetic field.",
+"option_explanations": {
+"A": "The force is not towards the left.",
+"B": "The force is not upwards.",
+"C": "The force is not towards the right.",
+"D": "Fleming's Left-Hand Rule gives a downward force."
+},
+"exam_tip": "First determine the magnetic-field direction from N to S, then apply Fleming's Left-Hand Rule."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 33,
+"correct_option": "B",
+"explanation": {
+"working": "For an ideal transformer, input power = output power = 80 W. I_p = P/V_p = 80/240 = 0.33 A.",
+"correct_answer_explanation": "An ideal transformer has no power loss, so the primary power equals the 80 W output power of the bulb.",
+"option_explanations": {
+"A": "0.03 A would provide only 7.2 W at 240 V.",
+"B": "0.33 A gives approximately 80 W of primary power.",
+"C": "3.00 A would correspond to 720 W.",
+"D": "33.33 A would correspond to an extremely large input power."
+},
+"exam_tip": "For an ideal transformer, equate input power and output power."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 35,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Cathode rays are streams of high-speed electrons emitted from a cathode.",
+"option_explanations": {
+"A": "Neutrons are uncharged particles found in atomic nuclei.",
+"B": "A cathode ray is an electron beam.",
+"C": "Gamma rays are electromagnetic radiation, not electrons.",
+"D": "Alpha particles are helium nuclei."
+},
+"exam_tip": "Recall the particle emitted from the cathode in a cathode-ray tube."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 36,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The diode produces half-wave rectification. The capacitor charges near the peak of each conducting half-cycle and then discharges gradually through the resistor, producing a smoothed positive voltage with one ripple per input cycle.",
+"option_explanations": {
+"A": "This represents unsmoothed half-wave rectification because the voltage returns to zero between pulses.",
+"B": "This correctly shows a smoothed half-wave output that decreases gradually between successive peaks.",
+"C": "This resembles full-wave rectification rather than the single-diode half-wave circuit.",
+"D": "This shows smoothing of a full-wave waveform, which would require a different rectifier arrangement."
+},
+"exam_tip": "A capacitor prevents the output from falling immediately to zero between rectified peaks."
+},
+"confidence": 0.97,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 37,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Half-life is the time taken for the number of undecayed radioactive nuclei in a sample to decrease to half its initial value.",
+"option_explanations": {
+"A": "Radioactive decay does not have a fixed time at which every nucleus has completely decayed.",
+"B": "Activity approaching zero is not the definition of half-life.",
+"C": "Half-life does not describe changing into a completely new element in general.",
+"D": "It is the time for half the initial radioactive nuclei to decay."
+},
+"exam_tip": "Focus on the word 'half': what quantity becomes half of its initial value?"
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 38,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Control rods absorb excess neutrons, controlling the rate of the nuclear fission chain reaction and preventing it from increasing uncontrollably.",
+"option_explanations": {
+"A": "Control rods are used to slow or control the reaction, not speed it up.",
+"B": "Converting heat to mechanical energy is performed by other parts of the power station.",
+"C": "Removing excess heat is mainly the function of the coolant.",
+"D": "Control rods regulate the number of neutrons available for further fission reactions."
+},
+"exam_tip": "Control rods control the neutron population inside the reactor."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 39,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The photoelectric effect occurs only when the incident light frequency is equal to or greater than the metal's threshold frequency.",
+"option_explanations": {
+"A": "Light above the threshold frequency can eject electrons from the metal surface.",
+"B": "Threshold frequency is the minimum, not maximum, frequency needed for emission.",
+"C": "Electron kinetic energy depends mainly on the frequency of the incident light, not its intensity.",
+"D": "Photoelectron emission occurs without a measurable time delay when the frequency is sufficient."
+},
+"exam_tip": "Compare the incident-light frequency with the metal's threshold frequency."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 40,
+"correct_option": "A",
+"explanation": {
+"working": "Photon energy E = hf = (6.63 × 10^-34)(8.5 × 10^14) = 5.64 × 10^-19 J. In eV, E = (5.64 × 10^-19)/(1.6 × 10^-19) ≈ 3.52 eV. Maximum kinetic energy = 3.52 - 3.2 = 0.32 eV ≈ 0.3 eV.",
+"correct_answer_explanation": "The maximum kinetic energy is the photon energy minus the metal's work function.",
+"option_explanations": {
+"A": "Approximately 0.3 eV remains as the electron's maximum kinetic energy.",
+"B": "1.2 eV is larger than the available energy after subtracting the work function.",
+"C": "2.1 eV does not satisfy Einstein's photoelectric equation.",
+"D": "4.5 eV is even greater than the energy of the incident photon."
+},
+"exam_tip": "Calculate the photon energy first, convert it to eV if convenient, then subtract the work function."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+}
+]
+}

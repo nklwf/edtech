@@ -1,0 +1,710 @@
+{
+"source_id": "melaka_2025",
+"subject": "physics",
+"paper": 1,
+"language": "english",
+"questions": [
+{
+"question_number": 1,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "psi, or pounds per square inch, belongs to the imperial system of units.",
+"option_explanations": {
+"A": "The SI unit of pressure is the pascal, Pa, not psi.",
+"B": "psi is not a metric unit.",
+"C": "Pounds and inches are imperial units, so psi is an imperial pressure unit.",
+"D": "psi is a recognised pressure unit, but it is specifically an imperial unit rather than the SI standard unit."
+},
+"exam_tip": "Look at the units used in the abbreviation: pounds and inches belong to which measurement system?"
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 2,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Amount of heat is a scalar quantity because it has magnitude but no direction.",
+"option_explanations": {
+"A": "Heat energy has magnitude only, so it is a scalar.",
+"B": "Acceleration has both magnitude and direction, so it is a vector.",
+"C": "Force is a vector quantity.",
+"D": "Momentum is a vector quantity because its direction follows the velocity."
+},
+"exam_tip": "A scalar has magnitude only, while a vector also requires a direction."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 3,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The suitable inference is that the extension of the spring depends on the applied force. The exact mathematical relationship can then be determined from experimental results.",
+"option_explanations": {
+"A": "This describes a predicted trend rather than the more general inference required.",
+"B": "The extension is not expected to be inversely proportional to the force.",
+"C": "Direct proportionality is a specific relationship that should be established from the experimental data.",
+"D": "The experiment investigates whether spring extension depends on the applied force."
+},
+"exam_tip": "An inference usually states the relationship being investigated without assuming the exact mathematical form before data are collected."
+},
+"confidence": 0.96,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 4,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Zero acceleration means the velocity does not change with time, so the car moves with constant velocity.",
+"option_explanations": {
+"A": "Zero acceleration does not mean the velocity must be at a minimum.",
+"B": "When acceleration is zero, velocity remains constant.",
+"C": "The velocity does not have to be at its maximum.",
+"D": "The car can be stationary, but zero acceleration does not require it to be stationary."
+},
+"exam_tip": "Acceleration measures how quickly velocity changes."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 5,
+"correct_option": "C",
+"explanation": {
+"working": "The object starts at 0 m and finishes at 0 m, so displacement = 0 m. Distance travelled = 10 + 15 + 5 = 30 m.",
+"correct_answer_explanation": "Displacement depends only on the initial and final positions, while distance is the total length travelled along the path.",
+"option_explanations": {
+"A": "The displacement is not 5 m and the distance is 30 m.",
+"B": "Neither the displacement nor distance matches the graph.",
+"C": "The final position equals the initial position, giving zero displacement, while the total distance is 30 m.",
+"D": "The distance travelled is 30 m, not 25 m."
+},
+"exam_tip": "For displacement, compare only the starting and finishing positions; for distance, add every part of the journey."
+},
+"confidence": 0.98,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 6,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Earth has a much stronger gravitational field than the Moon, so Chong's weight increases when he moves from the Moon to Earth.",
+"option_explanations": {
+"A": "His weight is not zero because Earth exerts gravitational force on him.",
+"B": "The stronger gravitational field on Earth gives him a greater weight.",
+"C": "His weight increases rather than decreases.",
+"D": "Weight changes because gravitational field strength changes."
+},
+"exam_tip": "Mass remains constant, but weight depends on gravitational field strength."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 7,
+"correct_option": "D",
+"explanation": {
+"working": "F = Gm1m2/r².",
+"correct_answer_explanation": "The statement is Newton's Universal Law of Gravitation, which relates gravitational force to the masses of two objects and the distance between their centres.",
+"option_explanations": {
+"A": "Kepler's First Law describes elliptical planetary orbits.",
+"B": "Kepler's Second Law describes equal areas being swept out in equal times.",
+"C": "Kepler's Third Law relates orbital period to orbital radius.",
+"D": "Newton's Universal Law of Gravitation has exactly the relationship stated."
+},
+"exam_tip": "Look for the law containing the product of two masses divided by distance squared."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 8,
+"correct_option": "A",
+"explanation": {
+"working": "Kepler's Third Law gives T² ∝ r³. Therefore (8T/T)² = (r2/R)³. Hence 64 = (r2/R)³ and r2/R = 4.",
+"correct_answer_explanation": "Increasing the orbital period by a factor of 8 increases the orbital radius by a factor of 4.",
+"option_explanations": {
+"A": "4R satisfies Kepler's Third Law.",
+"B": "2R would give an orbital period increase smaller than 8 times.",
+"C": "A smaller orbital radius would produce a shorter, not longer, orbital period.",
+"D": "Half the radius is inconsistent with the longer orbital period."
+},
+"exam_tip": "Use T² proportional to r³ and apply the ratio form."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 9,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Statements II and IV are false. A geostationary satellite has an orbital period of about 24 hours and is continuously acted on by Earth's gravitational force.",
+"option_explanations": {
+"A": "Statements I and III are both true properties of a geostationary satellite.",
+"B": "II and IV are the two incorrect statements.",
+"C": "Statement II is also incorrect, so IV is not the only false statement.",
+"D": "Statements I and III are true, so this combination is incorrect."
+},
+"exam_tip": "Recall the geostationary conditions: equatorial orbit, same direction as Earth's rotation and a 24-hour period."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 10,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Sea water has a higher specific heat capacity than sand, so it requires more energy for the same temperature increase. Sand therefore becomes hotter during the day.",
+"option_explanations": {
+"A": "Latent heat of vaporisation concerns a liquid changing into gas.",
+"B": "Latent heat of fusion concerns melting or freezing.",
+"C": "Different specific heat capacities explain why land and sea warm at different rates.",
+"D": "The land and sea are not in thermal equilibrium during this situation."
+},
+"exam_tip": "Consider which thermal property determines how much a material's temperature rises for a given amount of heat."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 11,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "During section BC, the temperature remains constant while latent heat is absorbed and the liquid changes into gas.",
+"option_explanations": {
+"A": "Statement I is correct, but the substance changes from liquid to gas rather than liquid to solid.",
+"B": "Heat capacity is not a form of energy absorbed, and the phase change stated is incorrect.",
+"C": "Latent heat is absorbed and the phase changes from liquid to gas.",
+"D": "Statement II is incorrect, so all three statements cannot be correct."
+},
+"exam_tip": "A horizontal section on a heating curve usually indicates a change of state at constant temperature."
+},
+"confidence": 0.98,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 12,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Moving the piston from X to Y reduces the volume of trapped air and increases its pressure. The greater external pressure compresses the balloon, causing it to contract.",
+"option_explanations": {
+"A": "The balloon would expand if the surrounding pressure decreased.",
+"B": "The pressure change is not necessarily sufficient to burst the balloon.",
+"C": "A pressure increase does not primarily cause the balloon to vibrate.",
+"D": "The increased surrounding air pressure compresses the balloon."
+},
+"exam_tip": "For trapped gas, decreasing its volume increases its pressure."
+},
+"confidence": 0.97,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 13,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Resonance occurs when a system is driven at its natural frequency, causing a very large oscillation amplitude.",
+"option_explanations": {
+"A": "Matching the driving and natural frequencies is the condition for resonance.",
+"B": "Resonance does not specifically produce inaudible sound.",
+"C": "The system receives energy efficiently during resonance rather than continuously losing energy.",
+"D": "Resonance increases oscillation rather than stopping it immediately."
+},
+"exam_tip": "Resonance is associated with matching frequencies and maximum amplitude."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 14,
+"correct_option": "A",
+"explanation": {
+"working": "In shallow water, wave speed decreases. Since v = fλ and frequency remains constant, wavelength decreases.",
+"correct_answer_explanation": "When water waves move from deep to shallow water, they slow down, bend towards the normal and have a shorter wavelength.",
+"option_explanations": {
+"A": "The wave bends towards the normal and its wavelength decreases.",
+"B": "The wave should not bend away from the normal, and its wavelength does not increase.",
+"C": "The wavelength changes because the wave speed changes.",
+"D": "Although the wavelength decreases, the wave bends towards rather than away from the normal."
+},
+"exam_tip": "Water waves travel more slowly in shallow water while their frequency remains unchanged."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 15,
+"correct_option": "B",
+"explanation": {
+"working": "Fringe spacing x = λD/a. Therefore a = λD/x = (5 × 10^-7)(1.0)/(1.0 × 10^-3) = 5.0 × 10^-4 m.",
+"correct_answer_explanation": "Using the double-slit interference relationship gives a slit separation of 5.0 × 10^-4 m.",
+"option_explanations": {
+"A": "2.5 × 10^-4 m is half the calculated slit separation.",
+"B": "5.0 × 10^-4 m follows from a = λD/x.",
+"C": "2.5 × 10^-10 m is many orders of magnitude too small.",
+"D": "5.0 × 10^-10 m results from an incorrect rearrangement or powers of ten."
+},
+"exam_tip": "Rearrange the fringe-separation equation before substituting the powers of ten."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 16,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Radio waves have relatively long wavelengths and can diffract around large obstacles such as mountains, making them suitable for reaching remote areas.",
+"option_explanations": {
+"A": "Gamma rays are highly penetrating ionising radiation and are not used for this type of communication.",
+"B": "X-rays are ionising radiation and are unsuitable for radio communication.",
+"C": "Microwaves have shorter wavelengths and generally require a clearer line of sight.",
+"D": "Radio waves can diffract significantly around large obstacles."
+},
+"exam_tip": "Greater diffraction occurs when wavelength is large compared with the size of an obstacle or gap."
+},
+"confidence": 0.98,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 17,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Light from the submerged part of the spoon changes direction as it passes from water into air. This refraction makes the spoon appear displaced and therefore bent.",
+"option_explanations": {
+"A": "Reflection is not the main reason the submerged part appears displaced.",
+"B": "Absorption would reduce light intensity rather than make the spoon appear bent.",
+"C": "Refraction changes the apparent position of the submerged part.",
+"D": "Scattering is not responsible for the apparent bend."
+},
+"exam_tip": "Think about what happens to a light ray when it crosses from water into air."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 18,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "A convex lens forms a real, inverted image of the same size as the object when the object is placed at twice the focal length.",
+"option_explanations": {
+"A": "At an object distance of 2f, the image is also formed at 2f and has the same size.",
+"B": "Between f and 2f, the real image is magnified.",
+"C": "Inside the focal length, the image is virtual and cannot be formed on a screen.",
+"D": "Beyond 2f, the image is diminished."
+},
+"exam_tip": "Memorise the special convex-lens case for an object positioned at 2f."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 19,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "For an object at infinity, incoming rays are effectively parallel and a convex lens focuses them near its principal focus, forming a real, inverted and highly diminished image.",
+"option_explanations": {
+"A": "The image is diminished, inverted and real.",
+"B": "A convex lens does not form an upright virtual image for an object at infinity.",
+"C": "The image is not magnified.",
+"D": "An equal-sized image occurs when the object is at 2f, not infinity."
+},
+"exam_tip": "Parallel rays entering a convex lens converge at the focal point."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 20,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "A concave makeup mirror can produce an upright, virtual and magnified image when the face is positioned inside the focal length.",
+"option_explanations": {
+"A": "Motorcycle side mirrors are normally convex to provide a wider field of view.",
+"B": "A makeup mirror uses a concave mirror to provide a magnified upright image at close range.",
+"C": "Car rear-view mirrors are generally plane mirrors.",
+"D": "Safety mirrors are convex to provide a wide field of view."
+},
+"exam_tip": "Choose an application where a magnified upright image is useful at close distance."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 21,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Zero resultant force means zero acceleration. The object may therefore remain stationary or continue moving with constant velocity.",
+"option_explanations": {
+"A": "Zero resultant force does not require an object to be stationary.",
+"B": "The object may also be stationary, so uniform motion is not the only possibility.",
+"C": "Both rest and constant-velocity motion are possible when the resultant force is zero.",
+"D": "Uniform acceleration other than zero requires a non-zero resultant force."
+},
+"exam_tip": "Apply Newton's First Law when the resultant force is zero."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 22,
+"correct_option": "B",
+"explanation": {
+"working": "Constant velocity means acceleration = 0, so resultant force = 0. Therefore R = W.",
+"correct_answer_explanation": "Although the lift is moving upward, its velocity is constant. The upward reaction force therefore equals the downward weight.",
+"option_explanations": {
+"A": "If W were greater than R, there would be a downward resultant force.",
+"B": "Equal forces give zero acceleration, consistent with constant velocity.",
+"C": "If W were less than R, there would be an upward resultant force and acceleration.",
+"D": null
+},
+"exam_tip": "Do not confuse upward motion with upward acceleration."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 23,
+"correct_option": "C",
+"explanation": {
+"working": "Horizontal component of pulling force = 120 cos 35° ≈ 98.3 N. Resultant horizontal force = 98.3 - 20 = 78.3 N. a = F/m = 78.3/7 ≈ 11.19 m s^-2.",
+"correct_answer_explanation": "Only the horizontal component of the 120 N force accelerates the box along the surface. After subtracting the opposing 20 N force, the acceleration is about 11.19 m s^-2.",
+"option_explanations": {
+"A": "6.98 m s^-2 is lower than the acceleration produced by the calculated resultant force.",
+"B": "9.83 m s^-2 does not follow from resolving the 120 N force horizontally.",
+"C": "11.19 m s^-2 is obtained from the horizontal resultant force divided by 7 kg.",
+"D": "14.04 m s^-2 is too large because it does not correctly account for the opposing force."
+},
+"exam_tip": "Resolve an angled force into its horizontal component before using F = ma."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 25,
+"correct_option": "D",
+"explanation": {
+"working": "Liquid pressure at a given depth is P = ρgh.",
+"correct_answer_explanation": "Liquid pressure depends on density, gravitational field strength and depth, not on the shape or cross-sectional area of the container.",
+"option_explanations": {
+"A": "Pressure does increase with depth, but the diagram is specifically comparing differently shaped columns at the same liquid height.",
+"B": "Liquid pressure does act perpendicular to surfaces, but that is not the main feature demonstrated.",
+"C": "Liquid pressure does not depend on the shape of the liquid column.",
+"D": "For the same liquid and depth, pressure is independent of container shape."
+},
+"exam_tip": "Check which quantities appear in P = ρgh."
+},
+"confidence": 0.97,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 26,
+"correct_option": "C",
+"explanation": {
+"working": "For a fixed volume of gas, P/T is constant, so increasing absolute temperature increases pressure.",
+"correct_answer_explanation": "Heating gas in a closed rigid container increases the average kinetic energy of its molecules, causing more forceful collisions with the walls and increasing pressure.",
+"option_explanations": {
+"A": "Pressure increases rather than decreases when temperature rises at constant volume.",
+"B": "The pressure does not remain constant.",
+"C": "The increased molecular kinetic energy causes higher gas pressure.",
+"D": "Gas pressure does not disappear when the gas is heated."
+},
+"exam_tip": "For gas in a fixed-volume container, pressure increases with absolute temperature."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 27,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Air moves faster through the narrower section B. According to Bernoulli's principle, a higher fluid speed is associated with lower pressure.",
+"option_explanations": {
+"A": "Higher velocity is associated with lower, not higher, pressure.",
+"B": "The greater air speed at B produces a lower pressure than at A.",
+"C": "The pressure change is explained by fluid speed rather than a temperature decrease.",
+"D": "The pressures are not equal because the air speeds differ."
+},
+"exam_tip": "Bernoulli's principle links faster fluid flow with lower pressure."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 28,
+"correct_option": "B",
+"explanation": {
+"working": "Electric field strength E = F/Q.",
+"correct_answer_explanation": "Electric field strength at a point is defined as the force acting per unit positive test charge placed at that point.",
+"option_explanations": {
+"A": "Rate of flow of charge is electric current.",
+"B": "Force per unit charge is the definition of electric field strength.",
+"C": "Work done per unit charge between two points is potential difference.",
+"D": "The force itself depends on the size of the charge, so field strength must be defined per unit charge."
+},
+"exam_tip": "Distinguish electric field strength, potential difference and current by their definitions."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 29,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Conductor X has a straight-line V-I graph through the origin, showing constant resistance and therefore obeying Ohm's Law. Conductor Y has a curved graph, so its resistance changes.",
+"option_explanations": {
+"A": "X obeys V proportional to I, while Y does not.",
+"B": "The graph alone does not justify identifying X and Y specifically as semiconductor and metal in this order.",
+"C": "The main distinction shown is the linear versus non-linear V-I relationship.",
+"D": "The resistance of Y changes with current, so this simple comparison is not the main conclusion."
+},
+"exam_tip": "An ohmic conductor has a straight V-I graph through the origin."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 30,
+"correct_option": "D",
+"explanation": {
+"working": "Rice cooker A: 0.7 kW × 2 h × 7 = 9.8 kWh per week. Rice cooker B: 0.5 kW × 3 h × 7 = 10.5 kWh per week.",
+"correct_answer_explanation": "Although rice cooker A has a higher power rating, it is used for less time. Its weekly energy consumption is lower than rice cooker B.",
+"option_explanations": {
+"A": "Power alone does not determine energy use; operating time must also be included.",
+"B": "Rice cooker B actually uses more energy because its longer operating time outweighs its lower power.",
+"C": "Their weekly energy consumptions are not equal.",
+"D": "Rice cooker A uses 9.8 kWh compared with 10.5 kWh for rice cooker B."
+},
+"exam_tip": "Electrical energy depends on both power and operating time: E = Pt."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 31,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "A current-carrying conductor placed in a magnetic field experiences a magnetic force. Opposite forces on the two sides of the coil create a turning effect.",
+"option_explanations": {
+"A": "A changing magnetic field inducing current describes electromagnetic induction, which is the generator principle.",
+"B": "Resistive heating does not produce the motor's rotation.",
+"C": "Centripetal force is not the cause of the coil's turning effect.",
+"D": "The interaction between current and magnetic field produces forces that rotate the coil."
+},
+"exam_tip": "A motor uses the force on a current-carrying conductor in a magnetic field."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 32,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The south pole of the magnet approaches the left end of the solenoid. By Lenz's law, the left end becomes a south pole to oppose the approach. Viewed from the left, this requires clockwise current.",
+"option_explanations": {
+"A": "Clockwise current makes the viewed end of the solenoid a south pole.",
+"B": "Anticlockwise current would make the left end a north pole and attract the approaching south pole.",
+"C": "A moving magnet changes the magnetic flux, so an induced current is produced.",
+"D": "The induced current has one direction while the magnet continues moving inward in the stated direction."
+},
+"exam_tip": "First use Lenz's law to identify the induced pole, then use the coil-current rule to find the current direction."
+},
+"confidence": 0.98,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 33,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "A laminated soft iron core improves transformer efficiency by reducing eddy-current losses while allowing the core to magnetise and demagnetise easily.",
+"option_explanations": {
+"A": "Increasing secondary turns does not solve the main core energy-loss problem and may increase resistance.",
+"B": "Lamination reduces eddy currents, while soft iron reduces hysteresis losses.",
+"C": "A longer coil generally has greater, not lower, resistance.",
+"D": "Increasing frequency is not the appropriate method for reducing the stated transformer losses."
+},
+"exam_tip": "Match each transformer design feature with the energy loss it is intended to reduce."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 34,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Heating the cathode gives electrons enough energy to escape from its surface by thermionic emission. The positive anode then attracts and accelerates them.",
+"option_explanations": {
+"A": "Electrons move from the cathode towards the anode, not from anode to cathode.",
+"B": "Thermionic emission releases electrons from the heated cathode and the anode attracts them.",
+"C": "The cathode, not the anode, is heated to release electrons.",
+"D": "Cathode rays are not produced by air particles reacting with light."
+},
+"exam_tip": "Thermionic emission occurs when a heated metal surface releases electrons."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 35,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The four diodes form a bridge rectifier that allows current through the load in the same direction during both halves of the alternating cycle, converting a.c. into pulsating d.c.",
+"option_explanations": {
+"A": "Voltage smoothing or stabilisation is mainly associated with other components such as capacitors or regulators.",
+"B": "The main purpose of the diodes is not to reduce the voltage.",
+"C": "The bridge diodes rectify alternating current into direct current.",
+"D": "A capacitor, not a diode, stores electric charge."
+},
+"exam_tip": "A diode conducts mainly in one direction, making it useful for rectification."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 36,
+"correct_option": "D",
+"explanation": {
+"working": "The 1 kΩ resistor and 4 kΩ LDR form a potential divider across 9 V. V_LDR = 9 × 4/(1 + 4) = 7.2 V.",
+"correct_answer_explanation": "The LDR has four-fifths of the total series resistance, so four-fifths of the 9 V supply appears across it.",
+"option_explanations": {
+"A": "1.8 V is the voltage across the 1 kΩ resistor.",
+"B": "3.6 V does not satisfy the potential-divider ratio.",
+"C": "5.4 V is not the voltage corresponding to the 4:1 resistance ratio.",
+"D": "7.2 V is obtained from the potential-divider calculation."
+},
+"exam_tip": "In a series potential divider, voltage divides in proportion to resistance."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 37,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Half-life is the time taken for the number of undecayed radioactive nuclei in a sample to fall to half its initial value.",
+"option_explanations": {
+"A": "The number of undecayed nuclei decreases rather than increases.",
+"B": "Radioactive nuclei do not all decay after one fixed time.",
+"C": "Half-life does not mean the time for every nucleus to decay.",
+"D": "It is the time for the number of radioactive nuclei to reduce to half its previous value."
+},
+"exam_tip": "Focus on what quantity becomes one-half of its initial value."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 38,
+"correct_option": "C",
+"explanation": {
+"working": "The released energy is E = Δmc², where Δm is the mass defect.",
+"correct_answer_explanation": "The energy released in nuclear fusion is determined by the mass defect, which is the difference between the total mass before and after the reaction.",
+"option_explanations": {
+"A": "Fusion energy is not limited conceptually to use in nuclear reactors.",
+"B": "The relevant quantity is the mass converted to energy, not simply the total initial mass.",
+"C": "A larger mass defect gives more released energy according to E = Δmc².",
+"D": "The released energy directly depends on the difference in mass before and after the reaction."
+},
+"exam_tip": "Use Einstein's mass-energy relationship with the mass defect."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 39,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "For light above the threshold frequency, increasing intensity means more photons strike the metal each second. More electrons are therefore emitted per second, increasing the photocurrent.",
+"option_explanations": {
+"A": "A sufficiently high frequency causes emission rather than preventing it.",
+"B": "The experiment demonstrates photoelectron emission, not complete reflection of the light.",
+"C": "An electric current is already produced, as shown by the ammeter reading.",
+"D": "Greater light intensity increases the number of photoelectrons emitted per unit time."
+},
+"exam_tip": "Frequency controls whether emission occurs and the maximum electron energy; intensity mainly affects how many electrons are emitted."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 40,
+"correct_option": "C",
+"explanation": {
+"working": "Einstein's equation gives K_max = hf - hf0 = h(f - f0). For student A, fA > f0, so K_max > 0. For student B, fB = f0, so K_max = 0.",
+"correct_answer_explanation": "Light with frequency above the threshold gives emitted photoelectrons kinetic energy, whereas at exactly the threshold frequency the electrons are just emitted with zero maximum kinetic energy.",
+"option_explanations": {
+"A": "The two maximum kinetic energies are not equal because the frequencies are different.",
+"B": "At the threshold frequency, the maximum kinetic energy is zero rather than higher.",
+"C": "Using light above the threshold frequency gives the emitted photoelectrons kinetic energy.",
+"D": "The difference is explained by photon energy and the work function, not excessive absorption by the metal."
+},
+"exam_tip": "At the threshold frequency, the photon energy is just sufficient to overcome the work function."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+}
+]
+}

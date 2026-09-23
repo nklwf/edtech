@@ -1,0 +1,68 @@
+{
+  "rubric_version": "1.0",
+  "dimensions": {
+    "concept_complexity": {
+      "min": 0,
+      "max": 2,
+      "descriptions": {
+        "0": "Direct recall or single familiar concept.",
+        "1": "Requires application of one concept in context.",
+        "2": "Requires combining or distinguishing multiple concepts."
+      }
+    },
+    "reasoning_steps": {
+      "min": 0,
+      "max": 2,
+      "descriptions": {
+        "0": "Immediate or one-step reasoning.",
+        "1": "Requires two linked reasoning steps.",
+        "2": "Requires three or more linked reasoning steps."
+      }
+    },
+    "mathematical_complexity": {
+      "min": 0,
+      "max": 2,
+      "descriptions": {
+        "0": "No calculation or direct substitution.",
+        "1": "Equation selection, rearrangement, or moderate calculation.",
+        "2": "Multi-stage calculation or combination of equations."
+      }
+    },
+    "interpretation_burden": {
+      "min": 0,
+      "max": 2,
+      "descriptions": {
+        "0": "Information is explicit and straightforward.",
+        "1": "Requires interpreting a diagram, graph, table, or contextual information.",
+        "2": "Requires extracting and combining non-obvious information from representations or context."
+      }
+    },
+    "distractor_subtlety": {
+      "min": 0,
+      "max": 2,
+      "descriptions": {
+        "0": "Incorrect options are easily eliminated.",
+        "1": "Distractors are plausible but distinguishable with correct understanding.",
+        "2": "Distractors reflect subtle misconceptions or common calculation errors."
+      }
+    }
+  },
+  "total_score": {
+    "min": 0,
+    "max": 10
+  },
+  "difficulty_bands": {
+    "easy": {
+      "min": 0,
+      "max": 3
+    },
+    "medium": {
+      "min": 4,
+      "max": 6
+    },
+    "hard": {
+      "min": 7,
+      "max": 10
+    }
+  }
+}

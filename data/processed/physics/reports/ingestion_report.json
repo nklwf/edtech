@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "summary": {
+    "paper_count": 7,
+    "ingested_count": 249,
+    "skipped_count": 1,
+    "validation_error_count": 0
+  },
+  "papers": [
+    {
+      "paper_id": "kedah_2025",
+      "ingested_count": 38,
+      "skipped_count": 0
+    },
+    {
+      "paper_id": "kelantan_2025",
+      "ingested_count": 34,
+      "skipped_count": 0
+    },
+    {
+      "paper_id": "kl_2025",
+      "ingested_count": 37,
+      "skipped_count": 0
+    },
+    {
+      "paper_id": "melaka_2025",
+      "ingested_count": 39,
+      "skipped_count": 0
+    },
+    {
+      "paper_id": "spm_2021",
+      "ingested_count": 33,
+      "skipped_count": 0
+    },
+    {
+      "paper_id": "spm_2022",
+      "ingested_count": 34,
+      "skipped_count": 1
+    },
+    {
+      "paper_id": "spm_2024",
+      "ingested_count": 34,
+      "skipped_count": 0
+    }
+  ],
+  "skipped": [
+    {
+      "paper_id": "spm_2022",
+      "question_number": 25,
+      "crop_path": "data/crops/physics/spm_2022/q25.png",
+      "reason": "invalid_or_null_answer",
+      "note": "Answer PDF states there was no answer choice in the 2022 examination paper."
+    }
+  ],
+  "validation_errors": []
+}

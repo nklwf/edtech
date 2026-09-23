@@ -1,0 +1,728 @@
+{
+"source_id": "kedah_2025",
+"subject": "physics",
+"paper": 1,
+"language": "english",
+"questions": [
+{
+"question_number": 1,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Time is an SI base quantity and its SI unit is the second, s.",
+"option_explanations": {
+"A": "Mass is a base quantity, but its SI unit is kilogram, kg, not gram, g.",
+"B": "Time is a base quantity and its SI unit is second, s.",
+"C": "Length is a base quantity, but its SI unit is metre, m, not centimetre, cm.",
+"D": "Temperature is a base quantity, but its SI unit is kelvin, K, not degree Celsius."
+},
+"exam_tip": "Match each base quantity with its official SI base unit."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 2,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "To investigate how pendulum length affects period, the pendulum length is changed, the period is measured, and the mass of the bob is kept constant.",
+"option_explanations": {
+"A": "Length is the manipulated variable, period is the responding variable, and bob mass is controlled.",
+"B": "The period should not be deliberately changed because it is the measured response.",
+"C": "The period is not the manipulated variable in this investigation.",
+"D": "The mass of the bob is not the quantity being investigated."
+},
+"exam_tip": "Identify what is deliberately changed, what is measured, and what must be kept the same."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 3,
+"correct_option": "C",
+"explanation": {
+"working": "Use v² = u² + 2as. 0² = 20² + 2(a)(50), so 0 = 400 + 100a and a = -4.0 m s⁻².",
+"correct_answer_explanation": "The negative acceleration shows that the car is slowing down at 4.0 m s⁻².",
+"option_explanations": {
+"A": "The magnitude is correct but the positive sign would mean the car is speeding up.",
+"B": "8.0 m s⁻² does not satisfy the motion equation.",
+"C": "-4.0 m s⁻² correctly represents the car's deceleration.",
+"D": "-8.0 m s⁻² is too large in magnitude."
+},
+"exam_tip": "When an object slows to rest, its acceleration is opposite to its direction of motion."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 4,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Velocity is the gradient of a displacement-time graph. The object is initially stationary, then moves with constant positive velocity, followed by constant negative velocity.",
+"option_explanations": {
+"A": "It shows changing velocity where the displacement graph has straight-line sections.",
+"B": "It correctly shows zero velocity first, then constant positive velocity, then constant negative velocity.",
+"C": "It shows continuously changing velocity instead of the constant gradients in the displacement graph.",
+"D": "Its velocity pattern does not match the sequence of gradients in the displacement-time graph."
+},
+"exam_tip": "Translate each straight section of the displacement-time graph into its gradient."
+},
+"confidence": 0.98,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 5,
+"correct_option": "C",
+"explanation": {
+"working": "Conservation of momentum: (6)(3) + (3)(2) = (6)(0) + (3)v. Therefore 24 = 3v and v = 8 m s⁻¹.",
+"correct_answer_explanation": "Total momentum is conserved during the collision. Since trolley X stops, trolley Y carries the total final momentum.",
+"option_explanations": {
+"A": "4 m s⁻¹ gives too little final momentum.",
+"B": "5 m s⁻¹ does not conserve the initial momentum.",
+"C": "8 m s⁻¹ satisfies conservation of momentum.",
+"D": "9 m s⁻¹ gives more final momentum than the initial total."
+},
+"exam_tip": "Write total momentum before collision equal to total momentum after collision."
+},
+"confidence": 0.98,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 6,
+"correct_option": "C",
+"explanation": {
+"working": "Impulse = area under the force-time graph = 1/2 × 1.0 × 1200 = 600 N s.",
+"correct_answer_explanation": "The force-time graph forms a triangle, so its area gives an impulse of 600 N s.",
+"option_explanations": {
+"A": "-240 N s has the wrong magnitude and sign.",
+"B": "-120 N s is not the area under the graph.",
+"C": "600 N s is the triangular area under the graph.",
+"D": "1200 N s treats the peak force as if it acted for the whole second."
+},
+"exam_tip": "Impulse is represented by the area under a force-time graph."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 7,
+"correct_option": "B",
+"explanation": {
+"working": "F = Gm₁m₂/r². Doubling one mass multiplies F by 2. Halving r multiplies F by 4. Total change = 2 × 4 = 8.",
+"correct_answer_explanation": "The gravitational force becomes eight times larger.",
+"option_explanations": {
+"A": "A factor of four accounts only for the distance change.",
+"B": "Both changes together increase the force by a factor of eight.",
+"C": "A factor of two ignores the inverse-square effect of distance.",
+"D": "The gravitational force definitely changes."
+},
+"exam_tip": "Treat changes in mass and distance separately in the inverse-square law, then multiply their effects."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 8,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Kepler's Second Law states that a line joining a planet to the Sun sweeps out equal areas in equal intervals of time.",
+"option_explanations": {
+"A": "This is not Kepler's Second Law.",
+"B": "The square of the orbital period being proportional to the cube of orbital size is Kepler's Third Law.",
+"C": "An elliptical orbit with the Sun at one focus is Kepler's First Law.",
+"D": "Equal areas in equal times is Kepler's Second Law."
+},
+"exam_tip": "Remember: first law describes orbit shape, second law describes swept area, and third law relates period to orbit size."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 9,
+"correct_option": "C",
+"explanation": {
+"working": "Orbital radius r = 6.37 × 10⁶ + 0.613 × 10⁶ = 6.983 × 10⁶ m. v = √(GM/r) ≈ √[(6.67 × 10⁻¹¹)(5.98 × 10²⁴)/(6.983 × 10⁶)] ≈ 7.56 × 10³ m s⁻¹.",
+"correct_answer_explanation": "Using the circular-orbit speed equation gives approximately 7.56 × 10³ m s⁻¹.",
+"option_explanations": {
+"A": "1.87 × 10³ m s⁻¹ is too low for the stated orbital radius.",
+"B": "2.75 × 10³ m s⁻¹ does not satisfy the orbital-speed equation.",
+"C": "7.56 × 10³ m s⁻¹ is obtained from v = √(GM/r).",
+"D": "9.96 × 10³ m s⁻¹ is higher than the calculated orbital speed."
+},
+"exam_tip": "Add the Earth's radius to the satellite's altitude before using the orbital-speed formula."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 10,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "At thermal equilibrium, both copper blocks have the same temperature and there is no net heat transfer between them.",
+"option_explanations": {
+"A": "At equilibrium, the temperatures are equal rather than one being higher.",
+"B": "Equal temperature does not mean the two blocks contain equal quantities of heat.",
+"C": "The net rate of heat transfer is zero at thermal equilibrium.",
+"D": "The rate of temperature change of both blocks is zero at equilibrium, so one is not lower than the other."
+},
+"exam_tip": "Thermal equilibrium means equal temperature and zero net heat transfer."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 11,
+"correct_option": "D",
+"explanation": {
+"working": "For equal heat input and equal mass, Q = mcΔθ gives c ∝ 1/Δθ. Since ΔθS = 10°C, ΔθR = 6°C, ΔθQ = 4°C and ΔθP = 2°C, cS < cR < cQ < cP.",
+"correct_answer_explanation": "The liquid with the smallest temperature rise has the largest specific heat capacity.",
+"option_explanations": {
+"A": "This ordering does not follow the inverse relationship between c and Δθ.",
+"B": "The relative positions of the liquids are incorrect.",
+"C": "The ordering does not match the measured temperature rises.",
+"D": "cS < cR < cQ < cP is consistent with Q = mcΔθ."
+},
+"exam_tip": "For the same mass and heat supplied, a smaller temperature rise means a larger specific heat capacity."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 12,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The mercury level is higher on the gas side, showing that atmospheric pressure is greater than the gas pressure.",
+"option_explanations": {
+"A": "Equal pressures would give equal mercury levels.",
+"B": "The diagram does not show the gas pressure greater than atmospheric pressure.",
+"C": "The gas pressure is less than 76 cm Hg.",
+"D": "The gas pressure is not equal to 0 cm Hg."
+},
+"exam_tip": "In a manometer, the side with greater pressure pushes the liquid level lower."
+},
+"confidence": 0.97,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 13,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The oscillating load loses mechanical energy to the surrounding water, so its amplitude gradually decreases. This is damped oscillation.",
+"option_explanations": {
+"A": "This shows approximately constant amplitude, not damping.",
+"B": "The amplitude decreases progressively with time.",
+"C": "The amplitude increases rather than decreases.",
+"D": "The frequency changes strongly while the amplitude does not show the correct damping pattern."
+},
+"exam_tip": "Damping is identified by a decreasing oscillation amplitude."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 14,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The perspex block makes the water shallower, so the water waves slow down and their wavelength decreases. Their direction also changes because of refraction.",
+"option_explanations": {
+"A": "It shows the correct refraction direction and reduced wavelength in the shallower region.",
+"B": "The wavefront bending does not match refraction into the shallower region.",
+"C": "The direction and spacing of the wavefronts are inconsistent with the reduced wave speed.",
+"D": "The wavefront pattern bends in the wrong way for the depth change."
+},
+"exam_tip": "Water waves travel more slowly and have a shorter wavelength in shallower water."
+},
+"confidence": 0.94,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 15,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "A node occurs where waves from the two coherent sources interfere destructively, giving minimum or zero resultant amplitude.",
+"option_explanations": {
+"A": "The waves at A do not meet in the required opposite phases for a node.",
+"B": "B is not on the destructive-interference line indicated by the wavefronts.",
+"C": "C does not correspond to the required crest-trough combination.",
+"D": "At D, the two waves arrive in opposite phase and interfere destructively."
+},
+"exam_tip": "A node occurs when a crest from one source meets a trough from the other."
+},
+"confidence": 0.96,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 16,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Binoculars use prisms in which light undergoes total internal reflection, allowing the light path to be folded efficiently with very little loss.",
+"option_explanations": {
+"A": "Ordinary reflection can occur, but the prism arrangement mainly uses total internal reflection.",
+"B": "Refraction occurs at entry and exit surfaces but is not the main principle used to redirect the light inside the prism.",
+"C": "Diffraction is not the operating principle of binocular prisms.",
+"D": "Total internal reflection redirects the light inside the prism."
+},
+"exam_tip": "Think about how a prism redirects light without using a mirrored coating."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 17,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "A concave lens forms a virtual, upright and diminished image between the lens and its focal point on the same side as the object.",
+"option_explanations": {
+"A": "A is farther from the lens than the virtual image formed by a concave lens.",
+"B": "B lies between the lens and focal region on the object side, matching the image position.",
+"C": "A concave lens does not form this image on the opposite side of the lens.",
+"D": "This position is also on the opposite side and cannot be the virtual image."
+},
+"exam_tip": "A concave lens always gives a virtual, upright, diminished image for a real object."
+},
+"confidence": 0.97,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 18,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "For a compound microscope in normal adjustment, the separation between the objective and eyepiece is greater than the sum of their focal lengths.",
+"option_explanations": {
+"A": "The lens separation is not simply equal to the sum of the two focal lengths.",
+"B": "The separation must be larger, not smaller, than this sum for the required intermediate image arrangement.",
+"C": "L > fₒ + fₘ is the correct relationship.",
+"D": "Dividing the two focal lengths does not give the lens separation."
+},
+"exam_tip": "Think about where the objective forms the intermediate image relative to the eyepiece focal point."
+},
+"confidence": 0.95,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 19,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "A convex lens produces a real image of the same size as the object when the object is placed at twice the focal length, 2f.",
+"option_explanations": {
+"A": "At 2f, the image forms at 2f and has the same size as the object.",
+"B": "Beyond 2f, the image is diminished.",
+"C": "Inside 2f but outside f, the image is magnified.",
+"D": "Between f and 2f, the image is larger than the object."
+},
+"exam_tip": "Memorise the special convex-lens case where object distance equals 2f."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 20,
+"correct_option": "A",
+"explanation": {
+"working": "Horizontal resultant force = ma = 5(2.42) = 12.1 N. Therefore F cos 43° - 6 = 12.1. F = 18.1/cos 43° ≈ 24.75 N.",
+"correct_answer_explanation": "The horizontal component of the pulling force must overcome friction and provide the resultant force needed for the acceleration.",
+"option_explanations": {
+"A": "24.75 N satisfies the horizontal force equation.",
+"B": "26.54 N gives a larger horizontal resultant than required.",
+"C": "45.26 N is much too large.",
+"D": "54.06 N is inconsistent with the given acceleration."
+},
+"exam_tip": "Resolve the applied force horizontally before applying F = ma."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 21,
+"correct_option": "C",
+"explanation": {
+"working": "Component of weight down the slope = 320 sin 30° = 160 N. The frictional force is also 160 N.",
+"correct_answer_explanation": "The boy moves at uniform velocity, so the resultant force along the slope is zero. Friction therefore equals the component of weight down the slope.",
+"option_explanations": {
+"A": "If friction were larger, the boy would decelerate.",
+"B": "If friction were smaller, the boy would accelerate down the slope.",
+"C": "The two opposing forces are equal, giving zero resultant force.",
+"D": "There is friction acting on the boy."
+},
+"exam_tip": "Uniform velocity means zero acceleration and therefore zero resultant force."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 22,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The experiment changes the load and measures extension, so properties of the spring itself, such as its diameter, must be kept constant.",
+"option_explanations": {
+"A": "Weight is the manipulated variable.",
+"B": "The load is changed during the experiment, so its mass is not constant.",
+"C": "Extension is the responding variable.",
+"D": "The spring diameter must be kept constant to ensure a fair test."
+},
+"exam_tip": "A constant variable is something that could affect the result but must not change during the experiment."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 23,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The height h of the mercury column in a barometer represents atmospheric pressure.",
+"option_explanations": {
+"A": "The vacuum is the space above the mercury column, not the quantity represented by h.",
+"B": "A barometer measures atmospheric pressure, not gas pressure in a closed container.",
+"C": "Liquid pressure contributes to the balance but h is used to measure atmospheric pressure.",
+"D": "The mercury-column height corresponds to atmospheric pressure."
+},
+"exam_tip": "A mercury barometer measures atmospheric pressure using the height of a mercury column."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 24,
+"correct_option": "B",
+"explanation": {
+"working": "The gas side pushes the mercury lower, so Pgas = Patm + ρgh. Pgas ≈ 1.013 × 10⁵ + (13600)(9.81)(0.25) ≈ 1.35 × 10⁵ Pa.",
+"correct_answer_explanation": "The gas pressure is greater than atmospheric pressure by the pressure of a 25 cm mercury column.",
+"option_explanations": {
+"A": "This corresponds to subtracting the mercury pressure difference instead of adding it.",
+"B": "Approximately 1.3475 × 10⁵ Pa is obtained by adding ρgh to atmospheric pressure.",
+"C": "This has the wrong magnitude for the gas pressure.",
+"D": "This also has an incorrect magnitude or pressure adjustment."
+},
+"exam_tip": "First decide whether the gas pressure is above or below atmospheric pressure from the mercury levels."
+},
+"confidence": 0.97,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 25,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The bottle and balloon are accelerating upward, so the upward buoyant force must be greater than their total weight.",
+"option_explanations": {
+"A": "Equal buoyant force and weight would produce zero acceleration.",
+"B": "If buoyant force were smaller than weight, the system would accelerate downward.",
+"C": "An upward resultant force requires buoyant force to exceed total weight.",
+"D": null
+},
+"exam_tip": "Use the direction of acceleration to determine the direction of the resultant force."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 26,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Electric field lines point away from positive charges and towards negative charges. The arrows therefore show L as positive and M as negative.",
+"option_explanations": {
+"A": "Field lines would point towards both charges if both were negative.",
+"B": "Field lines would point away from both charges if both were positive.",
+"C": "This reverses the direction shown between the two particles.",
+"D": "The field lines leave L and enter M, so L is positive and M is negative."
+},
+"exam_tip": "Electric field arrows always point from positive towards negative."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 27,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Statements I and IV are false. A bulb filament is normally made of tungsten rather than copper, and a thin high-resistance filament is used so that it becomes very hot and glows brightly.",
+"option_explanations": {
+"A": "Statement II is true because the filament is coiled.",
+"B": "Statements I and IV are the false statements.",
+"C": "Statements II and III are both true characteristics of the filament.",
+"D": "Statement III is true because the filament material has high resistivity."
+},
+"exam_tip": "Recall the material and design features needed for a filament to become very hot without melting."
+},
+"confidence": 0.96,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 28,
+"correct_option": "C",
+"explanation": {
+"working": "Reducing external resistance increases current. Terminal voltage is V = E - Ir, so a larger current causes a larger internal voltage drop and a lower terminal voltage.",
+"correct_answer_explanation": "The ammeter reading increases while the voltmeter reading across the battery decreases.",
+"option_explanations": {
+"A": "The current should increase rather than decrease.",
+"B": "Both readings do not increase.",
+"C": "Current increases and terminal voltage decreases.",
+"D": "The voltmeter reading should decrease, not increase."
+},
+"exam_tip": "Remember that a real cell loses more voltage internally when the current becomes larger."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 29,
+"correct_option": "D",
+"explanation": {
+"working": "P = E/t, so E = Pt = 1000 × 1 = 1000 J.",
+"correct_answer_explanation": "A power rating of 1000 W means the kettle converts 1000 J of electrical energy every second.",
+"option_explanations": {
+"A": "0.24 J is far too small.",
+"B": "4.17 J does not follow from the power rating.",
+"C": "240 J confuses the supply voltage with energy.",
+"D": "1000 J is the energy used in one second."
+},
+"exam_tip": "One watt is equal to one joule per second."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 30,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "In Fleming's left-hand rule, the first finger represents the magnetic field, the second finger represents current, and the thumb represents force or motion. Z is the magnetic-field direction.",
+"option_explanations": {
+"A": "Induced current is associated with Fleming's right-hand rule, not the indicated first-finger direction here.",
+"B": "Z represents the magnetic field direction.",
+"C": "Motion or force is represented by the thumb.",
+"D": "Current is represented by the second finger."
+},
+"exam_tip": "Left hand: First finger = Field, seCond finger = Current, thuMb = Motion."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 31,
+"correct_option": "B",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "When the north pole of the magnet is pushed towards the solenoid, the near end of the solenoid becomes north to oppose the approach. The far end Q therefore becomes south.",
+"option_explanations": {
+"A": "Pulling the north pole away would induce the opposite polarity.",
+"B": "Pushing the north pole towards the solenoid makes Q a south pole.",
+"C": "A stationary magnet produces no changing magnetic flux and hence no sustained induced polarity.",
+"D": "This pole arrangement does not give the required south pole at Q."
+},
+"exam_tip": "Use Lenz's law: the induced magnetic effect opposes the change causing it."
+},
+"confidence": 0.98,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 32,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "A transformer requires alternating current to produce a continuously changing magnetic flux. A dry cell supplies direct current, so after the brief switching moment there is no induced voltage in the secondary coil.",
+"option_explanations": {
+"A": "The bulb does not light because steady d.c. cannot operate the transformer.",
+"B": "The brightness does change because the secondary receives no continuous induced voltage.",
+"C": "A higher d.c. voltage still does not create continuous changing flux.",
+"D": "The bulb does not merely become dimmer; it does not remain lit."
+},
+"exam_tip": "Transformers work with changing magnetic fields, so they require alternating current."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 33,
+"correct_option": "C",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Electrons emitted by thermionic emission are negatively charged, so the positive accelerating anode attracts them and accelerates them to high speed.",
+"option_explanations": {
+"A": "The electrons do not move back towards the heating filament.",
+"B": "The cathode is the source of electrons, not the accelerating destination.",
+"C": "The electrons move rapidly towards the positive anode.",
+"D": "Once emitted and accelerated, they do not remain on the filament surface."
+},
+"exam_tip": "Electrons are attracted towards a positively charged electrode."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 34,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "A diode converts alternating current into a unidirectional current, while a capacitor smooths the rectified output.",
+"option_explanations": {
+"A": "The diode performs rectification and the capacitor provides smoothing.",
+"B": "A transistor is not required for the basic rectification and smoothing shown.",
+"C": "The resistor does not replace the rectifying action of a diode.",
+"D": "A resistor and capacitor alone cannot convert a.c. into d.c."
+},
+"exam_tip": "Think of one component that allows current in one direction and another that smooths voltage changes."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 35,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "At room temperature, the thermistor resistance is sufficiently high that the base voltage and base current are too low to switch the transistor on, so the bulb does not light.",
+"option_explanations": {
+"A": "A low thermistor resistance would give a different potential-divider output.",
+"B": "The stated resistance condition does not match the annotated circuit behaviour.",
+"C": "With high thermistor resistance in this arrangement, the transistor does not receive enough base current to light the bulb.",
+"D": "High thermistor resistance and an unlit bulb match the circuit condition."
+},
+"exam_tip": "Work out how the thermistor and fixed resistor form a potential divider feeding the transistor base."
+},
+"confidence": 0.94,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 36,
+"correct_option": "A",
+"explanation": {
+"working": "R has proton number 84 and nucleon number 216. V has proton number 82 and nucleon number 208. Two alpha decays reduce nucleon number by 8 and proton number by 4, giving proton number 80. Two beta-minus decays then increase proton number by 2 to 82 without changing nucleon number.",
+"correct_answer_explanation": "The decay from R to V requires two alpha particles and two beta particles.",
+"option_explanations": {
+"A": "Two alpha and two beta decays produce the required changes in both numbers.",
+"B": "One beta decay is insufficient to restore the proton number after two alpha decays.",
+"C": "One alpha decay does not reduce the nucleon number enough.",
+"D": "One alpha and one beta cannot produce the observed changes."
+},
+"exam_tip": "Alpha decay changes A by -4 and Z by -2; beta-minus decay leaves A unchanged and changes Z by +1."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 37,
+"correct_option": "A",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "The Sun produces energy mainly through nuclear fusion, where light nuclei such as hydrogen combine to form heavier nuclei.",
+"option_explanations": {
+"A": "Nuclear fusion powers the Sun.",
+"B": "Radioactive decay is not the main energy-producing process in the Sun.",
+"C": "Nuclear fission splits heavy nuclei and is not the Sun's main process.",
+"D": "The reaction is well understood as nuclear fusion."
+},
+"exam_tip": "Stars release energy by joining light nuclei together."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 38,
+"correct_option": "B",
+"explanation": {
+"working": "E = hc/λ. If λ becomes 2λ, the new energy is hc/(2λ) = E/2.",
+"correct_answer_explanation": "Photon energy is inversely proportional to wavelength, so doubling the wavelength halves the energy.",
+"option_explanations": {
+"A": "E/4 would require the wavelength to become four times larger.",
+"B": "Doubling wavelength gives half the photon energy.",
+"C": "The energy does not remain unchanged.",
+"D": "The energy decreases rather than doubles."
+},
+"exam_tip": "Use E = hc/λ and look at the inverse relationship."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 39,
+"correct_option": "D",
+"explanation": {
+"working": null,
+"correct_answer_explanation": "Threshold frequency is the minimum frequency of incident light required to cause photoelectron emission from a particular metal surface.",
+"option_explanations": {
+"A": "It is not the highest electromagnetic-wave frequency.",
+"B": "It is unrelated to the maximum frequency audible to humans.",
+"C": "It is not the minimum sound frequency audible to humans.",
+"D": "It is the minimum light frequency needed to produce the photoelectric effect."
+},
+"exam_tip": "The threshold frequency is the point at which photons just have enough energy to release electrons."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+},
+{
+"question_number": 40,
+"correct_option": "A",
+"explanation": {
+"working": "Work function W = 6.35 × 1.6 × 10⁻¹⁹ = 1.016 × 10⁻¹⁸ J. Maximum kinetic energy = 1.213 × 10⁻¹⁸ - 1.016 × 10⁻¹⁸ = 1.97 × 10⁻¹⁹ J. Using 1/2 mv² = 1.97 × 10⁻¹⁹ gives v ≈ 6.58 × 10⁵ m s⁻¹.",
+"correct_answer_explanation": "The photon energy first overcomes the metal's work function, and the remaining energy becomes the maximum kinetic energy of the emitted electron.",
+"option_explanations": {
+"A": "6.58 × 10⁵ m s⁻¹ follows from Einstein's photoelectric equation.",
+"B": "7.73 × 10⁵ m s⁻¹ corresponds to too much kinetic energy.",
+"C": "8.21 × 10⁵ m s⁻¹ is higher than the calculated value.",
+"D": "9.94 × 10⁵ m s⁻¹ does not satisfy the energy balance."
+},
+"exam_tip": "Convert the work function from eV to joules before calculating the electron's kinetic energy."
+},
+"confidence": 0.99,
+"needs_review": false,
+"review_note": null
+}
+]
+}

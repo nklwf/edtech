@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "subject": "physics",
+  "paper": 1,
+  "source": {
+    "source_id": "spm_2021",
+    "source_name": "SPM 2021",
+    "year": 2021,
+    "source_type": "spm",
+    "state": null,
+    "answer_source_pdf": "data/raw/physics/ACTUAL_SPM/answers/2021_answers.pdf"
+  },
+  "answers": {
+    "1": {
+      "correct_option": "C",
+      "verified": true
+    },
+    "2": {
+      "correct_option": "B",
+      "verified": true
+    },
+    "3": {
+      "correct_option": "A",
+      "verified": true
+    },
+    "4": {
+      "correct_option": "B",
+      "verified": true
+    },
+    "5": {
+      "correct_option": "A",
+      "verified": true
+    },
+    "6": {
+      "correct_option": "C",
+      "verified": true
+    },
+    "7": {
+      "correct_option": "B",
+      "verified": true
+    },
+    "8": {
+      "correct_option": "B",
+      "verified": true
+    },
+    "9": {
+      "correct_option": "C",
+      "verified": true
+    },
+    "10": {
+      "correct_option": "C",
+      "verified": true
+    },
+    "11": {
+      "correct_option": "A",
+      "verified": true
+    },
+    "12": {
+      "correct_option": "A",
+      "verified": true
+    },
+    "14": {
+      "correct_option": "C",
+      "verified": true
+    },
+    "15": {
+      "correct_option": "B",
+      "verified": true
+    },
+    "16": {
+      "correct_option": "A",
+      "verified": true
+    },
+    "18": {
+      "correct_option": "D",
+      "verified": true
+    },
+    "20": {
+      "correct_option": "B",
+      "verified": true
+    },
+    "22": {
+      "correct_option": "A",
+      "verified": true
+    },
+    "23": {
+      "correct_option": "C",
+      "verified": true
+    },
+    "24": {
+      "correct_option": "D",
+      "verified": true
+    },
+    "25": {
+      "correct_option": "D",
+      "verified": true
+    },
+    "26": {
+      "correct_option": "A",
+      "verified": true
+    },
+    "27": {
+      "correct_option": "D",
+      "verified": true
+    },
+    "29": {
+      "correct_option": "C",
+      "verified": true
+    },
+    "31": {
+      "correct_option": "C",
+      "verified": true
+    },
+    "33": {
+      "correct_option": "C",
+      "verified": true
+    },
+    "34": {
+      "correct_option": "C",
+      "verified": true
+    },
+    "35": {
+      "correct_option": "C",
+      "verified": true
+    },
+    "36": {
+      "correct_option": "B",
+      "verified": true
+    },
+    "37": {
+      "correct_option": "A",
+      "verified": true
+    },
+    "38": {
+      "correct_option": "D",
+      "verified": true
+    },
+    "39": {
+      "correct_option": "C",
+      "verified": true
+    },
+    "40": {
+      "correct_option": "C",
+      "verified": true
+    }
+  }
+}
