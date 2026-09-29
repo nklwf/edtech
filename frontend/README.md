@@ -170,3 +170,7 @@ frontend/tests/register.cjs
 frontend/tests/supabase.integration.test.cjs
 supabase/migrations/202609260001_stage_b_progress.sql
 ```
+
+## Feedback and requests
+
+Signed-in users, including anonymous guest identities, can submit structured feedback from `/settings`. Apply `supabase/migrations/202609290002_feedback_requests.sql` before deploying the feature. Submissions appear in Supabase Table Editor under `feedback_requests`; only administrators can change their review status.
