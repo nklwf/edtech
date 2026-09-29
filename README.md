@@ -2,7 +2,7 @@ SPM LEARNING TOOL
 
 Purpose: To build a structured SPM question database and generate original syllabus-aligned practice questions for Form 4 and Form 5 students. 
 
-Current pipeline:
+Current pipeline architecture:
 
 Question Crop + Official Answer
 	↓
