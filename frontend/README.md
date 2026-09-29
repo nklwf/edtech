@@ -19,8 +19,9 @@ Required public variables:
 
 - `NEXT_PUBLIC_SUPABASE_URL`
 - `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (a legacy `NEXT_PUBLIC_SUPABASE_ANON_KEY` is also accepted)
+- `SUPABASE_SERVICE_ROLE_KEY` — server-only, required for self-service account deletion
 
-Never put a service-role/secret key in a `NEXT_PUBLIC_*` variable. Production hosting needs these variables **at build time** too.
+Never put a service-role/secret key in a `NEXT_PUBLIC_*` variable. In Vercel, configure `SUPABASE_SERVICE_ROLE_KEY` as a server-side environment variable for Production and Preview as appropriate. Production hosting needs these variables **at build time** too.
 
 ## Supabase setup (manual)
 
@@ -55,6 +56,12 @@ Logging into an existing account does not merge guest history. The login form ex
 Apply `../supabase/migrations/202609290001_question_reports.sql` after the Stage B migration. It creates the `question_reports` table and the authenticated `submit_question_report` RPC. Practice feedback, practice review and mock review can submit reports; anonymous Auth users are supported. The RPC validates payloads, limits each user to ten new reports per hour and returns an existing open report for duplicate question/category submissions.
 
 Review reports in **Supabase Dashboard → Table Editor → question_reports**. Ordinary clients can read only their own reports and cannot insert directly or change status. Use the Supabase dashboard or another trusted administrative connection to change `status` to `reviewing`, `resolved` or `dismissed`; set `reviewed_at` when resolving or dismissing a report. No additional frontend environment variables are required.
+
+## Account deletion
+
+Permanent users can delete their own account at `/settings`. `POST /api/account/delete` validates the same-origin request, derives the user from the authenticated Supabase cookie, rejects anonymous users and deletes only that Auth user through a server-only admin client. The browser never supplies a user ID or receives the service-role key.
+
+No additional SQL migration is required. `profiles`, `sessions`, `attempts` and `question_reports` already use `ON DELETE CASCADE` relationships to `auth.users` (attempts also cascade through sessions). Deleting the Auth user therefore deletes all owned application data, including question reports. The route and browser both clear the former session; the deleted credentials cannot authenticate again.
 
 ## Database and persistence
 

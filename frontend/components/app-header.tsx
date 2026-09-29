@@ -40,7 +40,7 @@ export function AppHeader() {
           ))}
         </nav>
         <div className="flex items-center gap-2">
-          {user && !user.is_anonymous ? <Button variant="ghost" size="sm" onClick={() => void logout()}>Log out</Button> : <Button asChild variant="ghost" size="sm"><Link href="/login">Log in</Link></Button>}
+          {user && !user.is_anonymous ? <><Button asChild variant="ghost" size="sm"><Link href="/settings">Settings</Link></Button><Button variant="ghost" size="sm" onClick={() => void logout()}>Log out</Button></> : <Button asChild variant="ghost" size="sm"><Link href="/login">Log in</Link></Button>}
           {(!user || user.is_anonymous) && <Button asChild size="sm"><Link href="/signup"><UserRound className="h-4 w-4" aria-hidden="true" />Sign up</Link></Button>}
           {error && <span role="alert">{error}</span>}
         </div>

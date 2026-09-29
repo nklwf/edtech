@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { BarChart3, CheckCircle2, ClipboardList, Sparkles } from "lucide-react";
 import { PageShell } from "@/components/page-shell";
 import { Button } from "@/components/ui/button";
@@ -20,6 +20,13 @@ const features = [
 
 export default function HomePage() {
   const history = useProgress();
+  const [accountDeleted, setAccountDeleted] = useState(false);
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get("account") === "deleted") {
+      setAccountDeleted(true);
+      window.history.replaceState({}, "", window.location.pathname);
+    }
+  }, []);
   const progress = useMemo(() => ({ summary: summarizeProgress(history.sessions), seenQuestionIds: getSeenQuestionIds(history.sessions) }), [history.sessions]);
 
   const recommendation = useMemo(() => suggestPractice(progress.summary, progress.seenQuestionIds), [progress]);
@@ -28,6 +35,7 @@ export default function HomePage() {
   return (
     <PageShell>
       <ProgressStatus loading={history.loading} error={history.error} retry={history.reload} />
+      {accountDeleted ? <p role="status" className="rounded-md bg-emerald-50 p-4 text-sm text-emerald-800">Your account and stored progress have been deleted.</p> : null}
       <section className="grid gap-8 py-8 md:grid-cols-[1.1fr_0.9fr] md:items-center md:py-14">
         <div className="max-w-2xl">
           <h1 className="text-4xl font-bold tracking-normal text-foreground sm:text-5xl">SPM Physics Paper 1 Practice</h1>
