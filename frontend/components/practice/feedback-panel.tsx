@@ -2,6 +2,7 @@ import { CheckCircle2, XCircle } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import type { CorrectOption, QuestionObject } from "@/lib/types";
+import { QuestionReportButton } from "@/components/question-report-button";
 
 const options: CorrectOption[] = ["A", "B", "C", "D"];
 
@@ -9,7 +10,7 @@ function hasExplanation(question: QuestionObject) {
   return Boolean(question.explanation?.working || question.explanation?.correct_answer_explanation || question.explanation?.option_explanations);
 }
 
-export function FeedbackPanel({ question, selected }: { question: QuestionObject; selected: CorrectOption }) {
+export function FeedbackPanel({ question, selected, sessionId }: { question: QuestionObject; selected: CorrectOption; sessionId?: string | null }) {
   const isCorrect = selected === question.answer.correct_option;
   const explanationAvailable = hasExplanation(question);
   const optionExplanations = question.explanation?.option_explanations;
@@ -63,6 +64,7 @@ export function FeedbackPanel({ question, selected }: { question: QuestionObject
         ) : null}
 
         {!explanationAvailable ? <p className="rounded-md bg-card p-3 text-sm leading-6 text-muted-foreground">Detailed explanation coming soon.</p> : null}
+        <div className="flex justify-end"><QuestionReportButton question={question} selectedOption={selected} sessionId={sessionId} context="practice" /></div>
       </CardContent>
     </Card>
   );

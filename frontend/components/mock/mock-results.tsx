@@ -7,9 +7,13 @@ import { QuestionImage } from "@/components/practice/question-image";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { getAvailableOptions, getMockExamResult, getMockQuestions } from "@/lib/mock-exam";
+import { getAvailableOptions, getMockQuestions } from "@/lib/mock-exam";
+import { loadCompletedMock } from "@/lib/progress-store";
+import { useAuth } from "@/components/auth-provider";
+import { ProgressStatus } from "@/components/progress-status";
 import type { MockExamState } from "@/lib/mock-exam-types";
 import type { DifficultyLabel } from "@/lib/types";
+import { QuestionReportButton } from "@/components/question-report-button";
 
 function percentage(correct: number, total: number) {
   return total ? Math.round((correct / total) * 100) : 0;
@@ -23,17 +27,28 @@ function formatDuration(seconds: number) {
 
 export function MockResults() {
   const searchParams = useSearchParams();
+  const { user, loading: authLoading, error: authError } = useAuth();
+  const [error, setError] = useState<string | null>(null);
+  const [retry, setRetry] = useState(0);
   const [loaded, setLoaded] = useState(false);
   const [exam, setExam] = useState<MockExamState | null>(null);
   const [reviewIndex, setReviewIndex] = useState(0);
 
   useEffect(() => {
-    setExam(getMockExamResult(searchParams.get("id")));
-    setLoaded(true);
-  }, [searchParams]);
+    if (authLoading) return;
+    let alive = true;
+    setLoaded(false); setError(null);
+    if (!user) { setExam(null); setLoaded(true); return; }
+    loadCompletedMock(user.id, searchParams.get("id"))
+      .then((result) => { if (alive) setExam(result); })
+      .catch((problem: Error) => { if (alive) setError(problem.message); })
+      .finally(() => { if (alive) setLoaded(true); });
+    return () => { alive = false; };
+  }, [searchParams, user, authLoading, retry]);
 
   const questions = useMemo(() => exam ? getMockQuestions(exam) : [], [exam]);
 
+  if (error || authError) return <ProgressStatus loading={false} error={error || authError} retry={() => setRetry((n) => n + 1)} />;
   if (!loaded) return <div className="rounded-md bg-muted p-6" role="status">Loading results...</div>;
   if (!exam || !questions.length) return <Card><CardContent className="space-y-4 p-6"><h1 className="text-2xl font-bold">No completed mock found</h1><p className="text-muted-foreground">Complete a mock exam to see its results and explanations.</p><Button asChild><Link href="/mock">Start a mock</Link></Button></CardContent></Card>;
 
@@ -88,6 +103,7 @@ export function MockResults() {
             {reviewQuestion.explanation?.working ? <Explanation title="Working" text={reviewQuestion.explanation.working} /> : null}
             {reviewQuestion.explanation?.correct_answer_explanation ? <Explanation title="Explanation" text={reviewQuestion.explanation.correct_answer_explanation} /> : null}
             {reviewQuestion.explanation?.option_explanations ? <div className="mt-4 grid gap-2 sm:grid-cols-2">{getAvailableOptions(reviewQuestion).map((option) => <div key={option} className="rounded-md border border-border p-3 text-sm"><span className="font-semibold">{option}</span><p className="mt-1 text-muted-foreground">{reviewQuestion.explanation?.option_explanations?.[option] ?? (option === reviewQuestion.answer.correct_option ? reviewQuestion.explanation?.correct_answer_explanation : "No additional explanation.")}</p></div>)}</div> : null}
+            <div className="mt-4 flex justify-end"><QuestionReportButton question={reviewQuestion} selectedOption={exam.answers[reviewQuestion.question_id] ?? null} sessionId={exam.mock_id} context="mock" /></div>
           </div>
         </CardContent>
       </Card>

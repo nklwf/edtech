@@ -1,13 +1,16 @@
 "use client";
 
-import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { CheckCircle2 } from "lucide-react";
 import { PageShell } from "@/components/page-shell";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { chapters } from "@/lib/mock-data";
+import { useRouter } from "next/navigation";
+import { ensurePracticeUser } from "@/lib/auth";
+import { useProgress } from "@/lib/use-progress";
+import { ProgressStatus } from "@/components/progress-status";
 import { getSeenQuestionIds } from "@/lib/progress";
 import type { PracticeExposure } from "@/lib/progress-types";
 import { sourceQuestionSample } from "@/lib/source-questions";
@@ -50,11 +53,17 @@ export default function PracticeSetupPage() {
   const [selectedDifficulty, setSelectedDifficulty] = useState<"mixed" | DifficultyLabel>("mixed");
   const [selectedExposure, setSelectedExposure] = useState<PracticeExposure>("unseen");
   const [selectedCount, setSelectedCount] = useState(10);
-  const [seenQuestionIds, setSeenQuestionIds] = useState<Set<string>>(() => new Set());
-
-  useEffect(() => {
-    setSeenQuestionIds(getSeenQuestionIds());
-  }, []);
+  const history = useProgress();
+  const router = useRouter();
+  const [starting, setStarting] = useState(false);
+  const [startError, setStartError] = useState<string | null>(null);
+  const seenQuestionIds = useMemo(() => getSeenQuestionIds(history.sessions), [history.sessions]);
+  async function startPractice(href: string) {
+    setStarting(true); setStartError(null);
+    try { await ensurePracticeUser(); router.push(href); }
+    catch (error) { setStartError((error as Error).message); }
+    finally { setStarting(false); }
+  }
 
   const availableCount = useMemo(() => countMatchingQuestions(selectedChapterId, selectedDifficulty, selectedExposure, seenQuestionIds), [selectedChapterId, selectedDifficulty, selectedExposure, seenQuestionIds]);
   const chapterCount = useMemo(() => countMatchingQuestions(selectedChapterId, "mixed", selectedExposure, seenQuestionIds), [selectedChapterId, selectedExposure, seenQuestionIds]);
@@ -64,6 +73,7 @@ export default function PracticeSetupPage() {
 
   return (
     <PageShell>
+      <ProgressStatus loading={history.loading} error={startError || history.error} retry={history.reload} />
       <div className="mb-6">
         <p className="text-sm font-semibold uppercase tracking-wide text-primary">Practice setup</p>
         <h1 className="mt-2 text-3xl font-bold">Build a focused question set</h1>
@@ -218,9 +228,7 @@ export default function PracticeSetupPage() {
             <SummaryRow label="Session length" value={pluraliseQuestions(sessionCount)} />
 
             {canStart ? (
-              <Button asChild className="w-full">
-                <Link href={sessionHref}>Start Practice</Link>
-              </Button>
+              <Button disabled={starting || history.loading || !!history.error} onClick={() => void startPractice(sessionHref)} className="w-full">{starting ? "Starting…" : "Start Practice"}</Button>
             ) : (
               <Button className="w-full" disabled>
                 Start Practice

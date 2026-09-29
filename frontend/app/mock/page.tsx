@@ -8,28 +8,42 @@ import { PageShell } from "@/components/page-shell";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { createMockExam, getActiveMockExam } from "@/lib/mock-exam";
+import { useAuth } from "@/components/auth-provider";
+import { ensurePracticeUser } from "@/lib/auth";
+import { loadSeenQuestionIds } from "@/lib/progress-store";
 import type { MockExamMode, MockExamState } from "@/lib/mock-exam-types";
 
 export default function MockSetupPage() {
   const router = useRouter();
+  const { user, loading, error: authError } = useAuth();
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
   const [mode, setMode] = useState<MockExamMode>("timed");
   const [activeExam, setActiveExam] = useState<MockExamState | null>(null);
   const [confirmingNew, setConfirmingNew] = useState(false);
 
-  useEffect(() => setActiveExam(getActiveMockExam()), []);
+  useEffect(() => setActiveExam(user ? getActiveMockExam(user.id) : null), [user]);
 
-  function beginNewMock() {
-    createMockExam(mode);
-    router.push("/mock/session");
+  async function beginNewMock() {
+    if (busy) return;
+    setBusy(true); setError("");
+    try {
+      const owner = await ensurePracticeUser();
+      const seen = await loadSeenQuestionIds(owner.id);
+      createMockExam(mode, owner.id, seen);
+      router.push("/mock/session");
+    } catch (problem) { setError((problem as Error).message); }
+    finally { setBusy(false); }
   }
 
   function startMock() {
-    if (activeExam) setConfirmingNew(true); else beginNewMock();
+    if (activeExam) setConfirmingNew(true); else void beginNewMock();
   }
 
   return (
     <PageShell>
       <div className="mx-auto max-w-3xl">
+        {(error || authError) && <p role="alert">{error || authError}</p>}
         <p className="text-sm font-semibold uppercase tracking-wide text-primary">Mock exam</p>
         <h1 className="mt-2 text-3xl font-bold">Physics Paper 1 mock</h1>
         <p className="mt-2 text-muted-foreground">A full 40-question paper drawn from every Physics chapter, with results and explanations available only after submission.</p>
@@ -65,13 +79,13 @@ export default function MockSetupPage() {
           </CardContent>
         </Card>
 
-        <Button type="button" size="lg" className="mt-6 w-full sm:w-auto" onClick={startMock}>{activeExam ? "Start a New Mock" : "Start Mock"}</Button>
+        <Button type="button" size="lg" className="mt-6 w-full sm:w-auto" disabled={busy || loading || !!authError} onClick={startMock}>{activeExam ? "Start a New Mock" : "Start Mock"}</Button>
         {activeExam ? <p className="mt-2 text-xs text-muted-foreground">Starting a new mock replaces the unfinished one.</p> : null}
       </div>
 
       {confirmingNew ? (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-background/80 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="replace-mock-title">
-          <Card className="w-full max-w-md"><CardContent className="space-y-4 p-6"><h2 id="replace-mock-title" className="text-xl font-bold">Replace unfinished mock?</h2><p className="text-muted-foreground">Your saved answers and flags for the current mock will be removed.</p><div className="flex justify-end gap-3"><Button type="button" variant="secondary" onClick={() => setConfirmingNew(false)}>Keep current mock</Button><Button type="button" onClick={beginNewMock}>Start new mock</Button></div></CardContent></Card>
+          <Card className="w-full max-w-md"><CardContent className="space-y-4 p-6"><h2 id="replace-mock-title" className="text-xl font-bold">Replace unfinished mock?</h2><p className="text-muted-foreground">Your saved answers and marks for later in the current mock will be removed.</p><div className="flex justify-end gap-3"><Button type="button" variant="secondary" onClick={() => setConfirmingNew(false)}>Keep current mock</Button><Button type="button" disabled={busy} onClick={() => void beginNewMock()}>Start new mock</Button></div></CardContent></Card>
         </div>
       ) : null}
     </PageShell>

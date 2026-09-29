@@ -36,7 +36,7 @@ export function savePracticeSession(session: PracticeSessionRecord) {
   window.localStorage.setItem(STORAGE_KEY, JSON.stringify([session, ...existing]));
 }
 
-export function getSeenQuestionIds(sessions = getPracticeSessions()) {
+export function getSeenQuestionIds(sessions: PracticeSessionRecord[]) {
   return new Set(sessions.flatMap((session) => session.answers.map((answer) => answer.question_id)));
 }
 
@@ -93,6 +93,7 @@ export function summarizeProgress(sessions: PracticeSessionRecord[]): ProgressSu
     .sort((a, b) => a.difficulty.localeCompare(b.difficulty));
 
   const rankedChapters = [...chapterProgress].filter((chapter) => chapter.attempted >= 3);
+  const weakChapters = rankedChapters.filter((chapter) => chapter.accuracy < 100);
 
   return {
     sessions: sortedSessions,
@@ -103,7 +104,7 @@ export function summarizeProgress(sessions: PracticeSessionRecord[]): ProgressSu
     recent_sessions: sortedSessions.slice(0, 5),
     chapter_progress: chapterProgress,
     difficulty_progress: difficultyProgress,
-    weak_chapters: [...rankedChapters].sort((a, b) => a.accuracy - b.accuracy || (recentMistakeRank.get(a.chapter_id) ?? Number.MAX_SAFE_INTEGER) - (recentMistakeRank.get(b.chapter_id) ?? Number.MAX_SAFE_INTEGER) || b.attempted - a.attempted).slice(0, 3),
+    weak_chapters: [...weakChapters].sort((a, b) => a.accuracy - b.accuracy || (recentMistakeRank.get(a.chapter_id) ?? Number.MAX_SAFE_INTEGER) - (recentMistakeRank.get(b.chapter_id) ?? Number.MAX_SAFE_INTEGER) || b.attempted - a.attempted).slice(0, 3),
     strongest_chapters: [...rankedChapters].sort((a, b) => b.accuracy - a.accuracy || b.attempted - a.attempted).slice(0, 3),
     mistake_count: mistakeCount,
   };

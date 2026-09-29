@@ -1167,10 +1167,10 @@
         "exam_tip": "Resolve the applied force horizontally before applying F = ma."
       },
       "taxonomy": {
-        "chapter_id": "F4_C2",
-        "chapter": "Force and Motion I",
-        "form": 4,
-        "confidence": 0.65
+        "chapter_id": "F5_C1",
+        "chapter": "Force and Motion II",
+        "form": 5,
+        "confidence": 0.9
       },
       "difficulty": {
         "label": "hard",
@@ -1233,10 +1233,10 @@
         "exam_tip": "Uniform velocity means zero acceleration and therefore zero resultant force."
       },
       "taxonomy": {
-        "chapter_id": "F4_C2",
-        "chapter": "Force and Motion I",
-        "form": 4,
-        "confidence": 0.68
+        "chapter_id": "F5_C1",
+        "chapter": "Force and Motion II",
+        "form": 5,
+        "confidence": 0.9
       },
       "difficulty": {
         "label": "medium",
@@ -1299,10 +1299,10 @@
         "exam_tip": "A constant variable is something that could affect the result but must not change during the experiment."
       },
       "taxonomy": {
-        "chapter_id": "F4_C2",
-        "chapter": "Force and Motion I",
-        "form": 4,
-        "confidence": 0.65
+        "chapter_id": "F5_C1",
+        "chapter": "Force and Motion II",
+        "form": 5,
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "medium",
@@ -1497,10 +1497,10 @@
         "exam_tip": "Use the direction of acceleration to determine the direction of the resultant force."
       },
       "taxonomy": {
-        "chapter_id": "F4_C2",
-        "chapter": "Force and Motion I",
-        "form": 4,
-        "confidence": 0.57
+        "chapter_id": "F5_C2",
+        "chapter": "Pressure",
+        "form": 5,
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "medium",
@@ -1629,10 +1629,10 @@
         "exam_tip": "Recall the material and design features needed for a filament to become very hot without melting."
       },
       "taxonomy": {
-        "chapter_id": "F4_C2",
-        "chapter": "Force and Motion I",
-        "form": 4,
-        "confidence": 0.48
+        "chapter_id": "F5_C3",
+        "chapter": "Electricity",
+        "form": 5,
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "medium",
@@ -1827,10 +1827,10 @@
         "exam_tip": "Left hand: First finger = Field, seCond finger = Current, thuMb = Motion."
       },
       "taxonomy": {
-        "chapter_id": "F5_C3",
-        "chapter": "Electricity",
+        "chapter_id": "F5_C4",
+        "chapter": "Electromagnetism",
         "form": 5,
-        "confidence": 0.54
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "easy",
@@ -1893,10 +1893,10 @@
         "exam_tip": "Use Lenz's law: the induced magnetic effect opposes the change causing it."
       },
       "taxonomy": {
-        "chapter_id": "F4_C2",
-        "chapter": "Force and Motion I",
-        "form": 4,
-        "confidence": 0.48
+        "chapter_id": "F5_C4",
+        "chapter": "Electromagnetism",
+        "form": 5,
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "easy",
@@ -1959,10 +1959,10 @@
         "exam_tip": "Transformers work with changing magnetic fields, so they require alternating current."
       },
       "taxonomy": {
-        "chapter_id": "F5_C3",
-        "chapter": "Electricity",
+        "chapter_id": "F5_C4",
+        "chapter": "Electromagnetism",
         "form": 5,
-        "confidence": 0.73
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "medium",
@@ -2091,10 +2091,10 @@
         "exam_tip": "Think of one component that allows current in one direction and another that smooths voltage changes."
       },
       "taxonomy": {
-        "chapter_id": "F5_C3",
-        "chapter": "Electricity",
+        "chapter_id": "F5_C5",
+        "chapter": "Electronics",
         "form": 5,
-        "confidence": 0.54
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "medium",
@@ -2157,10 +2157,10 @@
         "exam_tip": "Work out how the thermistor and fixed resistor form a potential divider feeding the transistor base."
       },
       "taxonomy": {
-        "chapter_id": "F5_C3",
-        "chapter": "Electricity",
+        "chapter_id": "F5_C5",
+        "chapter": "Electronics",
         "form": 5,
-        "confidence": 0.62
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "hard",
@@ -2355,10 +2355,10 @@
         "exam_tip": "Use E = hc/λ and look at the inverse relationship."
       },
       "taxonomy": {
-        "chapter_id": "F4_C5",
-        "chapter": "Waves",
-        "form": 4,
-        "confidence": 0.73
+        "chapter_id": "F5_C7",
+        "chapter": "Quantum Physics",
+        "form": 5,
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "medium",
@@ -2421,10 +2421,10 @@
         "exam_tip": "The threshold frequency is the point at which photons just have enough energy to release electrons."
       },
       "taxonomy": {
-        "chapter_id": "F4_C5",
-        "chapter": "Waves",
-        "form": 4,
-        "confidence": 0.71
+        "chapter_id": "F5_C7",
+        "chapter": "Quantum Physics",
+        "form": 5,
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "easy",
@@ -2553,10 +2553,10 @@
         "exam_tip": "Recall the seven named SI base quantities before checking which option falls outside that list."
       },
       "taxonomy": {
-        "chapter_id": "F4_C2",
-        "chapter": "Force and Motion I",
+        "chapter_id": "F4_C1",
+        "chapter": "Measurement",
         "form": 4,
-        "confidence": 0.56
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "easy",
@@ -3609,10 +3609,10 @@
         "exam_tip": "Parallel rays striking a concave mirror should pass through the principal focus after reflection."
       },
       "taxonomy": {
-        "chapter_id": "F4_C2",
-        "chapter": "Force and Motion I",
+        "chapter_id": "F4_C6",
+        "chapter": "Light and Optics",
         "form": 4,
-        "confidence": 0.48
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "medium",
@@ -3675,10 +3675,10 @@
         "exam_tip": "Acceleration immediately tells you that the resultant force is non-zero."
       },
       "taxonomy": {
-        "chapter_id": "F4_C2",
-        "chapter": "Force and Motion I",
-        "form": 4,
-        "confidence": 0.85
+        "chapter_id": "F5_C1",
+        "chapter": "Force and Motion II",
+        "form": 5,
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "hard",
@@ -3807,9 +3807,9 @@
         "exam_tip": "Direct proportionality produces a straight line through the origin."
       },
       "taxonomy": {
-        "chapter_id": "F4_C2",
-        "chapter": "Force and Motion I",
-        "form": 4,
+        "chapter_id": "F5_C1",
+        "chapter": "Force and Motion II",
+        "form": 5,
         "confidence": 0.51
       },
       "difficulty": {
@@ -4005,10 +4005,10 @@
         "exam_tip": "Think about the upward force exerted by a fluid on an immersed object."
       },
       "taxonomy": {
-        "chapter_id": "F4_C2",
-        "chapter": "Force and Motion I",
-        "form": 4,
-        "confidence": 0.65
+        "chapter_id": "F5_C2",
+        "chapter": "Pressure",
+        "form": 5,
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "easy",
@@ -4071,9 +4071,9 @@
         "exam_tip": "For parallel plates, electric field strength increases when the potential difference increases."
       },
       "taxonomy": {
-        "chapter_id": "F4_C2",
-        "chapter": "Force and Motion I",
-        "form": 4,
+        "chapter_id": "F5_C3",
+        "chapter": "Electricity",
+        "form": 5,
         "confidence": 0.51
       },
       "difficulty": {
@@ -4269,10 +4269,10 @@
         "exam_tip": "First determine the magnetic-field direction from N to S, then apply Fleming's Left-Hand Rule."
       },
       "taxonomy": {
-        "chapter_id": "F5_C3",
-        "chapter": "Electricity",
+        "chapter_id": "F5_C4",
+        "chapter": "Electromagnetism",
         "form": 5,
-        "confidence": 0.62
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "medium",
@@ -4335,10 +4335,10 @@
         "exam_tip": "For an ideal transformer, equate input power and output power."
       },
       "taxonomy": {
-        "chapter_id": "F5_C3",
-        "chapter": "Electricity",
+        "chapter_id": "F5_C4",
+        "chapter": "Electromagnetism",
         "form": 5,
-        "confidence": 0.62
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "medium",
@@ -4797,10 +4797,10 @@
         "exam_tip": "A vector quantity must have both magnitude and direction."
       },
       "taxonomy": {
-        "chapter_id": "F4_C2",
-        "chapter": "Force and Motion I",
+        "chapter_id": "F4_C1",
+        "chapter": "Measurement",
         "form": 4,
-        "confidence": 0.56
+        "confidence": 0.9
       },
       "difficulty": {
         "label": "easy",
@@ -4863,10 +4863,10 @@
         "exam_tip": "Displacement is the straight-line change in position from start to finish."
       },
       "taxonomy": {
-        "chapter_id": "F5_C7",
-        "chapter": "Quantum Physics",
-        "form": 5,
-        "confidence": 0.56
+        "chapter_id": "F4_C1",
+        "chapter": "Measurement",
+        "form": 4,
+        "confidence": 0.9
       },
       "difficulty": {
         "label": "easy",
@@ -4929,10 +4929,10 @@
         "exam_tip": "For a velocity-time graph, a constant straight-line gradient means constant acceleration."
       },
       "taxonomy": {
-        "chapter_id": "F5_C7",
-        "chapter": "Quantum Physics",
-        "form": 5,
-        "confidence": 0.56
+        "chapter_id": "F4_C1",
+        "chapter": "Measurement",
+        "form": 4,
+        "confidence": 0.9
       },
       "difficulty": {
         "label": "medium",
@@ -4995,10 +4995,10 @@
         "exam_tip": "Think about an object's tendency to resist a change in velocity."
       },
       "taxonomy": {
-        "chapter_id": "F5_C3",
-        "chapter": "Electricity",
-        "form": 5,
-        "confidence": 0.48
+        "chapter_id": "F4_C2",
+        "chapter": "Force and Motion I",
+        "form": 4,
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "easy",
@@ -5127,10 +5127,10 @@
         "exam_tip": "Recall the variables in F = mv²/r."
       },
       "taxonomy": {
-        "chapter_id": "F5_C3",
-        "chapter": "Electricity",
-        "form": 5,
-        "confidence": 0.48
+        "chapter_id": "F4_C3",
+        "chapter": "Gravitation",
+        "form": 4,
+        "confidence": 0.9
       },
       "difficulty": {
         "label": "easy",
@@ -5193,10 +5193,10 @@
         "exam_tip": "Remember: elliptical orbit, equal areas in equal times, and T² proportional to r³."
       },
       "taxonomy": {
-        "chapter_id": "F5_C7",
-        "chapter": "Quantum Physics",
-        "form": 5,
-        "confidence": 0.56
+        "chapter_id": "F4_C3",
+        "chapter": "Gravitation",
+        "form": 4,
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "medium",
@@ -5259,10 +5259,10 @@
         "exam_tip": "Mass stays constant when moving between planets, but weight changes because g changes."
       },
       "taxonomy": {
-        "chapter_id": "F4_C2",
-        "chapter": "Force and Motion I",
+        "chapter_id": "F4_C3",
+        "chapter": "Gravitation",
         "form": 4,
-        "confidence": 0.68
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "medium",
@@ -5325,10 +5325,10 @@
         "exam_tip": "During a change of state at constant temperature, absorbed energy changes molecular potential energy."
       },
       "taxonomy": {
-        "chapter_id": "F5_C7",
-        "chapter": "Quantum Physics",
-        "form": 5,
-        "confidence": 0.59
+        "chapter_id": "F4_C4",
+        "chapter": "Heat",
+        "form": 4,
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "easy",
@@ -5523,10 +5523,10 @@
         "exam_tip": "Convert grams to kilograms and use the temperature change, not the final temperature."
       },
       "taxonomy": {
-        "chapter_id": "F4_C2",
-        "chapter": "Force and Motion I",
+        "chapter_id": "F4_C4",
+        "chapter": "Heat",
         "form": 4,
-        "confidence": 0.56
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "medium",
@@ -5853,10 +5853,10 @@
         "exam_tip": "Find the image distance first, then use m = v/u."
       },
       "taxonomy": {
-        "chapter_id": "F4_C2",
-        "chapter": "Force and Motion I",
+        "chapter_id": "F4_C6",
+        "chapter": "Light and Optics",
         "form": 4,
-        "confidence": 0.56
+        "confidence": 0.9
       },
       "difficulty": {
         "label": "medium",
@@ -6051,10 +6051,10 @@
         "exam_tip": "For symmetric forces, perpendicular components cancel while components along the symmetry line add."
       },
       "taxonomy": {
-        "chapter_id": "F4_C2",
-        "chapter": "Force and Motion I",
-        "form": 4,
-        "confidence": 0.63
+        "chapter_id": "F5_C1",
+        "chapter": "Force and Motion II",
+        "form": 5,
+        "confidence": 0.9
       },
       "difficulty": {
         "label": "hard",
@@ -6249,10 +6249,10 @@
         "exam_tip": "Remember how buoyant force is calculated, and a question for you: is seawater denser than river water?"
       },
       "taxonomy": {
-        "chapter_id": "F4_C4",
-        "chapter": "Heat",
-        "form": 4,
-        "confidence": 0.51
+        "chapter_id": "F5_C2",
+        "chapter": "Pressure",
+        "form": 5,
+        "confidence": 0.9
       },
       "difficulty": {
         "label": "medium",
@@ -6381,9 +6381,9 @@
         "exam_tip": "EMF is energy supplied per unit charge by the source."
       },
       "taxonomy": {
-        "chapter_id": "F4_C2",
-        "chapter": "Force and Motion I",
-        "form": 4,
+        "chapter_id": "F5_C3",
+        "chapter": "Electricity",
+        "form": 5,
         "confidence": 0.51
       },
       "difficulty": {
@@ -6645,10 +6645,10 @@
         "exam_tip": "An electromagnet becomes stronger with greater current and more turns in the coil."
       },
       "taxonomy": {
-        "chapter_id": "F5_C3",
-        "chapter": "Electricity",
+        "chapter_id": "F5_C4",
+        "chapter": "Electromagnetism",
         "form": 5,
-        "confidence": 0.54
+        "confidence": 0.9
       },
       "difficulty": {
         "label": "medium",
@@ -6711,10 +6711,10 @@
         "exam_tip": "Voltage is stepped up for long-distance transmission and stepped down before reaching consumers."
       },
       "taxonomy": {
-        "chapter_id": "F4_C2",
-        "chapter": "Force and Motion I",
-        "form": 4,
-        "confidence": 0.56
+        "chapter_id": "F5_C4",
+        "chapter": "Electromagnetism",
+        "form": 5,
+        "confidence": 0.9
       },
       "difficulty": {
         "label": "easy",
@@ -6777,10 +6777,10 @@
         "exam_tip": "For an ideal transformer, output power equals input power."
       },
       "taxonomy": {
-        "chapter_id": "F5_C3",
-        "chapter": "Electricity",
+        "chapter_id": "F5_C4",
+        "chapter": "Electromagnetism",
         "form": 5,
-        "confidence": 0.62
+        "confidence": 0.9
       },
       "difficulty": {
         "label": "medium",
@@ -7173,10 +7173,10 @@
         "exam_tip": "Combine E = hf with c = fλ to express energy in terms of wavelength."
       },
       "taxonomy": {
-        "chapter_id": "F4_C5",
-        "chapter": "Waves",
-        "form": 4,
-        "confidence": 0.73
+        "chapter_id": "F5_C7",
+        "chapter": "Quantum Physics",
+        "form": 5,
+        "confidence": 0.9
       },
       "difficulty": {
         "label": "medium",
@@ -7239,10 +7239,10 @@
         "exam_tip": "Look at the units used in the abbreviation: pounds and inches belong to which measurement system?"
       },
       "taxonomy": {
-        "chapter_id": "F4_C2",
-        "chapter": "Force and Motion I",
+        "chapter_id": "F4_C1",
+        "chapter": "Measurement",
         "form": 4,
-        "confidence": 0.56
+        "confidence": 0.9
       },
       "difficulty": {
         "label": "easy",
@@ -7308,7 +7308,7 @@
         "chapter_id": "F4_C1",
         "chapter": "Measurement",
         "form": 4,
-        "confidence": 0.25
+        "confidence": 0.9
       },
       "difficulty": {
         "label": "easy",
@@ -7371,10 +7371,10 @@
         "exam_tip": "An inference usually states the relationship being investigated without assuming the exact mathematical form before data are collected."
       },
       "taxonomy": {
-        "chapter_id": "F5_C5",
-        "chapter": "Electronics",
-        "form": 5,
-        "confidence": 0.67
+        "chapter_id": "F4_C1",
+        "chapter": "Measurement",
+        "form": 4,
+        "confidence": 0.9
       },
       "difficulty": {
         "label": "medium",
@@ -7437,10 +7437,10 @@
         "exam_tip": "Acceleration measures how quickly velocity changes."
       },
       "taxonomy": {
-        "chapter_id": "F4_C4",
-        "chapter": "Heat",
+        "chapter_id": "F4_C2",
+        "chapter": "Force and Motion I",
         "form": 4,
-        "confidence": 0.67
+        "confidence": 0.9
       },
       "difficulty": {
         "label": "easy",
@@ -7569,10 +7569,10 @@
         "exam_tip": "Mass remains constant, but weight depends on gravitational field strength."
       },
       "taxonomy": {
-        "chapter_id": "F4_C1",
-        "chapter": "Measurement",
+        "chapter_id": "F4_C3",
+        "chapter": "Gravitation",
         "form": 4,
-        "confidence": 0.25
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "easy",
@@ -7635,10 +7635,10 @@
         "exam_tip": "Look for the law containing the product of two masses divided by distance squared."
       },
       "taxonomy": {
-        "chapter_id": "F5_C7",
-        "chapter": "Quantum Physics",
-        "form": 5,
-        "confidence": 0.56
+        "chapter_id": "F4_C3",
+        "chapter": "Gravitation",
+        "form": 4,
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "easy",
@@ -7701,10 +7701,10 @@
         "exam_tip": "Use T² proportional to r³ and apply the ratio form."
       },
       "taxonomy": {
-        "chapter_id": "F5_C7",
-        "chapter": "Quantum Physics",
-        "form": 5,
-        "confidence": 0.56
+        "chapter_id": "F4_C3",
+        "chapter": "Gravitation",
+        "form": 4,
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "hard",
@@ -7965,10 +7965,10 @@
         "exam_tip": "For trapped gas, decreasing its volume increases its pressure."
       },
       "taxonomy": {
-        "chapter_id": "F4_C2",
-        "chapter": "Force and Motion I",
+        "chapter_id": "F4_C4",
+        "chapter": "Heat",
         "form": 4,
-        "confidence": 0.48
+        "confidence": 0.9
       },
       "difficulty": {
         "label": "medium",
@@ -8163,10 +8163,10 @@
         "exam_tip": "Rearrange the fringe-separation equation before substituting the powers of ten."
       },
       "taxonomy": {
-        "chapter_id": "F4_C2",
-        "chapter": "Force and Motion I",
+        "chapter_id": "F4_C6",
+        "chapter": "Light and Optics",
         "form": 4,
-        "confidence": 0.48
+        "confidence": 0.9
       },
       "difficulty": {
         "label": "medium",
@@ -8625,10 +8625,10 @@
         "exam_tip": "Do not confuse upward motion with upward acceleration."
       },
       "taxonomy": {
-        "chapter_id": "F4_C2",
-        "chapter": "Force and Motion I",
-        "form": 4,
-        "confidence": 0.62
+        "chapter_id": "F5_C1",
+        "chapter": "Force and Motion II",
+        "form": 5,
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "easy",
@@ -8691,10 +8691,10 @@
         "exam_tip": "Resolve an angled force into its horizontal component before using F = ma."
       },
       "taxonomy": {
-        "chapter_id": "F4_C2",
-        "chapter": "Force and Motion I",
-        "form": 4,
-        "confidence": 0.51
+        "chapter_id": "F5_C1",
+        "chapter": "Force and Motion II",
+        "form": 5,
+        "confidence": 0.9
       },
       "difficulty": {
         "label": "hard",
@@ -8889,10 +8889,10 @@
         "exam_tip": "Bernoulli's principle links faster fluid flow with lower pressure."
       },
       "taxonomy": {
-        "chapter_id": "F4_C4",
-        "chapter": "Heat",
-        "form": 4,
-        "confidence": 0.7
+        "chapter_id": "F5_C2",
+        "chapter": "Pressure",
+        "form": 5,
+        "confidence": 0.9
       },
       "difficulty": {
         "label": "medium",
@@ -8955,10 +8955,10 @@
         "exam_tip": "Distinguish electric field strength, potential difference and current by their definitions."
       },
       "taxonomy": {
-        "chapter_id": "F4_C2",
-        "chapter": "Force and Motion I",
-        "form": 4,
-        "confidence": 0.51
+        "chapter_id": "F5_C3",
+        "chapter": "Electricity",
+        "form": 5,
+        "confidence": 0.9
       },
       "difficulty": {
         "label": "easy",
@@ -9219,10 +9219,10 @@
         "exam_tip": "First use Lenz's law to identify the induced pole, then use the coil-current rule to find the current direction."
       },
       "taxonomy": {
-        "chapter_id": "F5_C3",
-        "chapter": "Electricity",
+        "chapter_id": "F5_C4",
+        "chapter": "Electromagnetism",
         "form": 5,
-        "confidence": 0.54
+        "confidence": 0.9
       },
       "difficulty": {
         "label": "hard",
@@ -9417,10 +9417,10 @@
         "exam_tip": "A diode conducts mainly in one direction, making it useful for rectification."
       },
       "taxonomy": {
-        "chapter_id": "F5_C3",
-        "chapter": "Electricity",
+        "chapter_id": "F5_C5",
+        "chapter": "Electronics",
         "form": 5,
-        "confidence": 0.57
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "easy",
@@ -9483,10 +9483,10 @@
         "exam_tip": "In a series potential divider, voltage divides in proportion to resistance."
       },
       "taxonomy": {
-        "chapter_id": "F5_C3",
-        "chapter": "Electricity",
+        "chapter_id": "F5_C5",
+        "chapter": "Electronics",
         "form": 5,
-        "confidence": 0.76
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "medium",
@@ -9681,10 +9681,10 @@
         "exam_tip": "Frequency controls whether emission occurs and the maximum electron energy; intensity mainly affects how many electrons are emitted."
       },
       "taxonomy": {
-        "chapter_id": "F4_C5",
-        "chapter": "Waves",
-        "form": 4,
-        "confidence": 0.68
+        "chapter_id": "F5_C7",
+        "chapter": "Quantum Physics",
+        "form": 5,
+        "confidence": 0.9
       },
       "difficulty": {
         "label": "medium",
@@ -12849,10 +12849,10 @@
         "exam_tip": "Identify which physical feature is deliberately different while the other stated conditions remain the same."
       },
       "taxonomy": {
-        "chapter_id": "F4_C1",
-        "chapter": "Measurement",
+        "chapter_id": "F4_C4",
+        "chapter": "Heat",
         "form": 4,
-        "confidence": 0.73
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "easy",
@@ -14367,10 +14367,10 @@
         "exam_tip": "Rewrite the equation in the form y = mx and identify the graph that passes through the origin."
       },
       "taxonomy": {
-        "chapter_id": "F4_C5",
-        "chapter": "Waves",
+        "chapter_id": "F4_C1",
+        "chapter": "Measurement",
         "form": 4,
-        "confidence": 0.82
+        "confidence": 0.90
       },
       "difficulty": {
         "label": "medium",
@@ -15687,8 +15687,8 @@
         "exam_tip": "A flame contains ions and electrons that respond to an electric field."
       },
       "taxonomy": {
-        "chapter_id": "F5_C5",
-        "chapter": "Electronics",
+        "chapter_id": "F5_C3",
+        "chapter": "Electricity",
         "form": 5,
         "confidence": 0.76
       },

@@ -1,4 +1,10 @@
-﻿import Link from "next/link";
+"use client";
+
+import { useState } from "react";
+import { useRouter } from "next/navigation";
+import { useAuth } from "./auth-provider";
+import { getSupabase } from "@/lib/supabase/client";
+import Link from "next/link";
 import { BookOpen, UserRound } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
@@ -9,6 +15,14 @@ const navItems = [
 ];
 
 export function AppHeader() {
+  const { user } = useAuth();
+  const router = useRouter();
+  const [error, setError] = useState("");
+  async function logout() {
+    const { error } = await getSupabase().auth.signOut({ scope: "local" });
+    if (error) { setError(error.message); return; }
+    router.push("/"); router.refresh();
+  }
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
@@ -25,9 +39,10 @@ export function AppHeader() {
             </Link>
           ))}
         </nav>
-        <div className="hidden items-center gap-2 md:flex">
-          <Button asChild variant="ghost" size="sm"><Link href="/login">Log in</Link></Button>
-          <Button asChild size="sm"><Link href="/signup"><UserRound className="h-4 w-4" aria-hidden="true" />Sign up</Link></Button>
+        <div className="flex items-center gap-2">
+          {user && !user.is_anonymous ? <Button variant="ghost" size="sm" onClick={() => void logout()}>Log out</Button> : <Button asChild variant="ghost" size="sm"><Link href="/login">Log in</Link></Button>}
+          {(!user || user.is_anonymous) && <Button asChild size="sm"><Link href="/signup"><UserRound className="h-4 w-4" aria-hidden="true" />Sign up</Link></Button>}
+          {error && <span role="alert">{error}</span>}
         </div>
       </div>
     </header>

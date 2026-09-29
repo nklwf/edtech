@@ -1,10 +1,8 @@
-import { getSeenQuestionIds } from "./progress";
+import { activeMockKey, readPending } from "./local-progress";
 import { sourceQuestionSample } from "./source-questions";
 import type { MockExamMode, MockExamState } from "./mock-exam-types";
 import type { CorrectOption, DifficultyLabel, QuestionObject } from "./types";
 
-const ACTIVE_KEY = "spmcoach.mock.active.v1";
-const HISTORY_KEY = "spmcoach.mock.history.v1";
 export const MOCK_DURATION_SECONDS = 75 * 60;
 export const MOCK_QUESTION_COUNT = 40;
 
@@ -33,7 +31,7 @@ function orderCandidates(questions: QuestionObject[], seen: Set<string>, seed: s
   return [...unseen, ...previous];
 }
 
-export function selectMockQuestions(seed: string, seen = getSeenQuestionIds()) {
+export function selectMockQuestions(seed: string, seen: Set<string>) {
   const ordered = orderCandidates(sourceQuestionSample, seen, seed);
   const selected: QuestionObject[] = [];
   const selectedIds = new Set<string>();
@@ -65,10 +63,10 @@ export function selectMockQuestions(seed: string, seen = getSeenQuestionIds()) {
   return selected.slice(0, MOCK_QUESTION_COUNT);
 }
 
-export function createMockExam(mode: MockExamMode): MockExamState {
+export function createMockExam(mode: MockExamMode, userId: string, seen: Set<string>): MockExamState {
   const mockId = typeof crypto !== "undefined" && "randomUUID" in crypto ? `mock_${crypto.randomUUID()}` : `mock_${Date.now()}`;
   const now = new Date();
-  const questions = selectMockQuestions(mockId);
+  const questions = selectMockQuestions(mockId, seen);
   const exam: MockExamState = {
     mock_id: mockId,
     mode,
@@ -82,47 +80,28 @@ export function createMockExam(mode: MockExamMode): MockExamState {
     flagged_question_ids: [],
     current_index: 0,
   };
-  saveActiveMockExam(exam);
+  saveActiveMockExam(exam, userId);
   return exam;
 }
 
-export function getActiveMockExam(): MockExamState | null {
+export function getActiveMockExam(userId: string): MockExamState | null {
   if (!canUseStorage()) return null;
   try {
-    const parsed = JSON.parse(window.localStorage.getItem(ACTIVE_KEY) ?? "null") as MockExamState | null;
+    const parsed = JSON.parse(window.localStorage.getItem(activeMockKey(userId)) ?? "null") as MockExamState | null;
+    if (parsed && readPending(window.localStorage, userId).some((item) => item.session.session_id === parsed.mock_id)) return null;
     return parsed?.status === "in_progress" && parsed.question_ids?.length === MOCK_QUESTION_COUNT ? parsed : null;
   } catch {
     return null;
   }
 }
 
-export function saveActiveMockExam(exam: MockExamState) {
+export function saveActiveMockExam(exam: MockExamState, userId: string) {
   if (!canUseStorage()) return;
-  window.localStorage.setItem(ACTIVE_KEY, JSON.stringify({ ...exam, updated_at: new Date().toISOString() }));
+  window.localStorage.setItem(activeMockKey(userId), JSON.stringify({ ...exam, updated_at: new Date().toISOString() }));
 }
 
-export function completeMockExam(exam: MockExamState) {
-  if (!canUseStorage()) return;
-  const completed = { ...exam, status: "completed" as const, completed_at: new Date().toISOString(), updated_at: new Date().toISOString() };
-  const history = getMockExamHistory().filter((item) => item.mock_id !== completed.mock_id);
-  window.localStorage.setItem(HISTORY_KEY, JSON.stringify([completed, ...history]));
-  window.localStorage.removeItem(ACTIVE_KEY);
-  return completed;
-}
-
-export function getMockExamHistory(): MockExamState[] {
-  if (!canUseStorage()) return [];
-  try {
-    const parsed = JSON.parse(window.localStorage.getItem(HISTORY_KEY) ?? "[]");
-    return Array.isArray(parsed) ? parsed.filter((item): item is MockExamState => item?.status === "completed") : [];
-  } catch {
-    return [];
-  }
-}
-
-export function getMockExamResult(mockId?: string | null) {
-  const history = getMockExamHistory();
-  return mockId ? history.find((item) => item.mock_id === mockId) ?? null : history[0] ?? null;
+export function clearActiveMockExam(userId: string) {
+  if (canUseStorage()) window.localStorage.removeItem(activeMockKey(userId));
 }
 
 export function getMockQuestions(exam: MockExamState) {
